@@ -6,6 +6,7 @@
 * [[Why Johnny Can't Add]] - Morris Kline
 * [[What Education Is]]
 * [[Education Manifesto]]
+* [[The Case Against Education]] - Bryan Caplan
 
 ## Technique
 
