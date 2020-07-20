@@ -75,6 +75,7 @@
 * [[CSS3]]
 * [[CSS Grid]]
 * [[SVG]]
+* [[Forms]]
 
 ## Text
 

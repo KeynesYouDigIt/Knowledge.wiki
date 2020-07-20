@@ -9,6 +9,39 @@
 * Cold-call _internal_ candidates about open positions to improve retention
 * Job-hunting goes up around anniversaries, birthdays, and big social events like class reunions
 
+## Diversity
+
+* Training needs to be voluntary. Mandatory training makes people resentful and reinforces bias.
+* Testing hires encourages people to cherry-pick results, amplifying bias
+* Performance reviews are easy to game, and only serve as a litigation shield
+* Grievance systems make thingsi worse since it makes people think that broken systems are working when no one uses them
+* For beliefs to change, experiences have to change
+* Choice architecture: Mitigate bias by changing the environment and the data available
+
+Things that work:
+
+* Voluntary college recruitment
+* Mentoring programs
+* Working toward the same goal as equals
+* Self-managed teams (cross-training), intermingling specialties
+* Discussing decisions openly
+
+## Interviewing
+
+* Same questions, same order, every time
+* Score in real-time
+* Be careful about job description language
+
+## How to Negotiate With a Liar
+
+[Original article](https://hbr.org/2016/07/how-to-negotiate-with-a-liar)
+
+* Reciprocity principle: Reveal something of strategic relevance first
+* People have a harder time negating a true statement than affirming a false one
+* Look for dodges by writing your question and their answer
+* Don't overstate confidentiality
+* Have contingency clauses in contracts based on the veracity of what they say
+
 ## The Neuroscience of Trust
 
 [Original article](https://hbr.org/2017/01/the-neuroscience-of-trust)
