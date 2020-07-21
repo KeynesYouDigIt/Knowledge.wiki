@@ -1,16 +1,48 @@
 ## Introduction
 
+> Learning doesn't have to be useful. It doesn't have to be inspirational. When learning is neither useful nor inspirational, though, how can we call it anything but wasteful?
+
 ### Signaling: Why the market pays you to kill time
 
-### Education: Privatae profit, social waste
+Even if what a student learns in school is utterly useless, employers will happily pay extra if their scholastic achievement provides information about their productivity. If you claimed you were skilled but just chose not to graduate, employers wouldn't believe you.
+
+The doesn't reject the human capital theory of education, only human capital purism: all education teaches useful job skills, and these skills are the sole reason why education pays off in the labor market. Certifying the quality of labor is valuable, but could be done in much less time.
+
+### Education: Private profit, social waste
+
+For a single individual, education pays off-- just not for society. One person can see better by standing up at a concert, but if everyone does that it no longer works. If we curtail education, the world would benefit from conversing time and resources. By making education less affordable, the market won't be able to expect everyone to have so much of it. 
 
 ## The Magic of Education
 
+Education definitely pays- ~10% for every additional year.
+
 ### Otherwordly Education
+
+Numeracy and literacy are required for almost any real work. Almost everything else they learn is highly impractical, and mostly suited for preparing for the next level of education. Meanwhile, these things aren't taught at all:
+
+* Compensation and job satisfaction in common occupations
+* Strategies for breaking into industries
+* Sectors with rapidly changing employment
+* Writing resumes
+* Positive mental attitude
+
+Why is the link between curriculum and job skills weak, but the link between academic success and professional success so strong?
 
 ### Making Magic Pay
 
+Academic success is a strong signal of worker productivity.
+
 ### Basics of Signaling
+
+Requirements:
+
+* Different types of people (intelligence, consetientiousness, conformity, etc.)
+* Which person is which type has to be nonobvious
+* Types must visibly differ on average
+
+A signal doesn't have to be perfect, only better than nothing. Employers don't know how to figure out who has what they want, so they rely on signals. Employees learn to send the most desirable signals. For this to work in the market though, it must be easier for people who naturally possess the correct traits to send signals than fakers.
+
+Statistical discrimination: Using true-on-average stereotypes is cheaper and quicker.
 
 ### What Does Education Signal?
 
