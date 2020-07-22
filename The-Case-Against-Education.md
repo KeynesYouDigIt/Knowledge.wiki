@@ -10,7 +10,7 @@ The doesn't reject the human capital theory of education, only human capital pur
 
 ### Education: Private profit, social waste
 
-For a single individual, education pays off-- just not for society. One person can see better by standing up at a concert, but if everyone does that it no longer works. If we curtail education, the world would benefit from conversing time and resources. By making education less affordable, the market won't be able to expect everyone to have so much of it. 
+For a single individual, education pays off-- just not for society. One person can see better by standing up at a concert, but if everyone does that it no longer works. If we curtail education, the world would benefit from conversing time and resources. By making education less affordable, the market won't be able to expect everyone to have so much of it.
 
 ## The Magic of Education
 
@@ -46,13 +46,53 @@ Statistical discrimination: Using true-on-average stereotypes is cheaper and qui
 
 ### What Does Education Signal?
 
+Education signals that someone is intelligent, consetientious, and conformist. Education is a societal expectation, and turning away from it signals that you don't follow expectations. It signals that you're the model modern worker:
+
+* Team players
+* Deferential to superiors, but not slavish
+* Congenial toward coworkers, but put business first
+* Dress and groom conservatively
+* Say nothing remotely racist or sexist, and stay far away from sexual harassment
+* They know and do what's expected of them, even articulating it out loud is embarassing
+
+Employers these traits, and those traits make you successful in school too. More school means an even tighter alignment with those traits.
+
 ### Locked-In Syndrome
+
+Education signals a package of intelligence, consetientiousness, and conformity. If you have a strong signal of one, not going to college implies you must be deficient in the others. Alternative signals end up actively signaling non-conformity.
+
+Since employers think there's a link between education and good workers, conforming people get a lot of education to signal that they're good workers, which makes it seem even more true. This is locked in a loop.
 
 ### Signaling "Simply Doesn't Make Sense"
 
+Addressing common criticisms:
+
+* Signaling doesn't mean 100% signaling- useful things _are_ taught, they're just combined with a lot of things that aren't useful.
+* Education doesn't only signal intelligence- it also signals conformity and consetientiousness.
+* Signaling needs to be costly and grueling- if it can be easily aped, it doesn't work well as a signal
+* The market takes a long time to figure out whether the education signal was accurate, and the signal is needed to get your foot in the door in the first place. Also, many employers are happy to live with subpar performance from a team member they have affection for.
+
 ### Riddle Me This
 
+Higher education is the only product where the consumer tries to get as little out of it as possible.
+
+You can go to any college class right now and get the education for free, if that were truly valuable. No one does this, because without the signal, the education alone isn't worth it.
+
+Failing a class and forgetting the material would have identical career consequences if not for signaling.
+
+> My Spanish teachers' official goal was to teach me Spanish. It was their native language. They failed. Are we really supposed to believe my Spanish teachers successfully taught me something that _wasn't_ on their agenda? Something that's actually useful on the job? If my Spanish teachers couldn't achieve their official goal despite their expertise, you'd have to be awfully gullible to believe they covertly taught me "how to work."
+
+Students work hard to get into elite colleges, and then try to get the easiest A's they can once they get there. Schools have fame, but professors only have local fame- getting an A in a hard professor's class doesn't signal anything meaningful.
+
+If human capital theory were true, schools wouldn't worry about cheaters since the students would only be cheating themselves. Detecting and punishing cheaters protects the value of the school's signal. Even habitual cheaters don't want a worthless diploma.
+
+Students love it when teachers cancel class. Even though they're free to skip anytime they want, they don't want their relative performance to suffer, even if their absolute performance does.
+
 ### Lead Into Gold
+
+Do professors really transform waiters into economic consulants, or merely evaluate whether waiters have the right stuff to be economic consultants?
+
+> Both sculptors and appraisers have the power to raise the market value of a piece of stone. The sculptor raises the market value of a piece of stone by _shaping_ it. The appraiser raises the market value of a piece of stone by _judging_ it. Teachers need to ask ourselves, "How much of what we do is sculpting, and how much is appraising?"
 
 ## The Puzzle is Real: The Ubiquity of Useless Education
 
