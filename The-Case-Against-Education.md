@@ -96,13 +96,46 @@ Do professors really transform waiters into economic consulants, or merely evalu
 
 ## The Puzzle is Real: The Ubiquity of Useless Education
 
+What do students learn?
+
+
 ### The Content of the Curriculum
+
+Over 4/5 of high school students study Geometry, which has few applications outside of school. Meanwhile, only 7.7% of high school students study statistics, which underpins many foolish real-world choices.
+
+You "might need" any number of things you learn in school. Like hoarding though, this doesn't justify the investment.
 
 ### Measured Learning
 
+Students can learn enough to get a good grade once, and then forget everything they were taught without a market penalty. Almost all studies that measure learning completely ignore retention. Humans poorly retain knowledge they don't use.
+
+Most people who take high school algebra forget half of what they learn within 5 years, and everything they learn within 25. Only people who continue on to calculus retain most of their algebra and geometry.
+
+Schools can't be responsible for more than 100% of what someone knows about something. So, even granting schools a 100% benefit of the doubt, retention of history, civics, science, and foreign language are pitiful. Literacy and numeracy is the only thing most adults hold onto.
+
+Half of US adults know that $0.05 per gallon on 140 gallons of oil is $7.00.
+
+After 9 years of school, most dropouts are still functionally illiterate and innumerate. High school graduates are barely any better. Less than a third of college grads could pass an entrance exam back into their own school. 38% of Americans failed a test to become citizens of their own countries. Adults can't recall almost anything about science.
+
+> Most Americans possess basic literacy and numeracy, but only 13% are proficient. For history, civics, science, and foreign language, few Americans grasp the ABCs. The claim that schools "teach these subjects" is an overstatement. Schools only "teach _of_ these subjects." After _years_ of exposure, American adults know history, civics, science, and foreign language exist. That's about it.
+
 ### The Relevance of Relevance
 
+In the best of circumstances, knowledge transfer is weak. Students are generally only capable of learning the things they are explicitly taught. Making surface features dissimilar, time delays, adding irrelevant lessons, and having different people teach subjects negatively affects transfer.
+
+Critical thinking skills move up as students go through school. Shockingly though, they don't improve over the course of education. Students in their 1st and 4th years at the same program perform nearly identically. They just came in much higher.
+
+Students transfered abstract math to concrete physics better than the opposite (Bassok & Holyoak, 1989). Statistics seems to transfer fairly well, but only on easy questions, given to students at an elite university, during peak retention in the final week of class, and less than half of the students actually improved.
+
+> Researchers at Johns Hopkins, MIT, and other well-regarded universities have documented that students who receive honor grades in college-level physics courses are frequently unable to solve basic problems and questions encountered in a form slightly different from that on which they have been formally instructed and tested. (Howard Gardner, 1991)
+
+If what you learn in school lacks obvious real-world applications, you'll probably never apply it and definitely not retain it.
+
 ### Making You Smarter
+
+Test prep makes you better at measured intelligence without improving your genuine intelligence. School improves things like IQ scores in part because teachers often directly teach the kinds of questions that show up on IQ tests. Even training students to sit still and pay attention improve test scores, but aren't actually indicators of intelligence. Education ends up raising "crystallized intelligence," but not "fluid intelligence."
+
+Making someone's IQ higher is easy, but keeping it there is very difficult due to fade out or summer learning loss. Year-round school only fixes this while the students are in school; once they graduate it kicks in all the same.
 
 ### How People Get Good at Their Jobs
 
