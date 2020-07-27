@@ -36,7 +36,7 @@ Academic success is a strong signal of worker productivity.
 
 Requirements:
 
-* Different types of people (intelligence, consetientiousness, conformity, etc.)
+* Different types of people (intelligence, consientiousness, conformity, etc.)
 * Which person is which type has to be nonobvious
 * Types must visibly differ on average
 
@@ -46,7 +46,7 @@ Statistical discrimination: Using true-on-average stereotypes is cheaper and qui
 
 ### What Does Education Signal?
 
-Education signals that someone is intelligent, consetientious, and conformist. Education is a societal expectation, and turning away from it signals that you don't follow expectations. It signals that you're the model modern worker:
+Education signals that someone is intelligent, consientiousness, and conformist. Education is a societal expectation, and turning away from it signals that you don't follow expectations. It signals that you're the model modern worker:
 
 * Team players
 * Deferential to superiors, but not slavish
@@ -59,7 +59,7 @@ Employers these traits, and those traits make you successful in school too. More
 
 ### Locked-In Syndrome
 
-Education signals a package of intelligence, consetientiousness, and conformity. If you have a strong signal of one, not going to college implies you must be deficient in the others. Alternative signals end up actively signaling non-conformity.
+Education signals a package of intelligence, consientiousness, and conformity. If you have a strong signal of one, not going to college implies you must be deficient in the others. Alternative signals end up actively signaling non-conformity.
 
 Since employers think there's a link between education and good workers, conforming people get a lot of education to signal that they're good workers, which makes it seem even more true. This is locked in a loop.
 
@@ -68,7 +68,7 @@ Since employers think there's a link between education and good workers, conform
 Addressing common criticisms:
 
 * Signaling doesn't mean 100% signaling- useful things _are_ taught, they're just combined with a lot of things that aren't useful.
-* Education doesn't only signal intelligence- it also signals conformity and consetientiousness.
+* Education doesn't only signal intelligence- it also signals conformity and consientiousness.
 * Signaling needs to be costly and grueling- if it can be easily aped, it doesn't work well as a signal
 * The market takes a long time to figure out whether the education signal was accurate, and the signal is needed to get your foot in the door in the first place. Also, many employers are happy to live with subpar performance from a team member they have affection for.
 
@@ -139,27 +139,81 @@ Making someone's IQ higher is easy, but keeping it there is very difficult due t
 
 ### How People Get Good at Their Jobs
 
+K. Anders Ericcson:
+
+Novices improve as long as they are:
+
+* Given a task with a well-defined goal
+* Motivated
+* Provided with feedback
+* Provided with ample opportunities for repetition and gradual refinements of their performance
+
+Then, people must do deliberate practice:
+
+* Raise the bar
+* Struggle to surmount it
+* Repeat
+
 ### Discipline and Socialization
+
+The school ethic and the work ethic don't perfectly overlap. Both of them involve follow orders and cooperate with others, only school rewards abstract understanding over practical results and passing exams over winning in the market. Students could also develop a work ethic by working. The socialization provided by school is extremely leisurely, especially when accompanied by grade inflation.
 
 ### Who You Know
 
+You may find some great connections in engineering or education, but most of your lucrative networking happens after you graduate anyway.
+
 ### The False Promises of Education
+
+Most of what schools teach has no value in the market, students fail to learn most of what they are taught, and adults forget most of what they learn.
 
 ## The Puzzle is Real: The Handsome Rewards of Useless Education
 
+Graduating high school pays a 23% premium, a bachelor's pays 73% over high school, and a master's 122% over high school. If education is mostly signal, why is this so?
+
 ### Credit Where Credit Is Due: The Specter of Ability Bias
+
+The labor market pays for the combined effect of education + preexisting ability. This means to get to the real education premium, you need to find workers with equal ability, but unequal education. You aren't a professional athlete but for the kind of practice they put in; you also need to account for their preexisting ability.
+
+Ability bias is a third competeting story with human capital theory and signaling theory, that discredits what education adds to someone's preexisting ability. It says people determine skill, and thus don't need education as a certification of it.
 
 ### Correcting For Ability Bias: What You See Is More Than What You Get
 
+Students are different in many ways before they set foot in a classroom.
+
+* Holding education constant, 1 IQ point raises earnings 1%
+* Holding IQ constant, the education premium shrinks, but never vanishes.
+* Correcting for cogntive bias and non-cognitive bias, the education premium shrinks by about half at each level, but still exists.
+
 ### Labor Economists vs. Ability Bias
+
+Labor economists write-off ability bias because no one can measure all of the abilities that cause career and academic success. That actually means the problem is _worse_ than it appears, not negligle.
 
 ### Wheat vs. Chaff?
 
+This is the theory that curriculum is full of invaluable preparation (numeracy, technical training) and filler (history, Latin). In practice, wheat pays _more_ than chaff, but chaff still pays. Also, correcting for ability bias, math and foreign language pays pretty well, but natural science doesn't. Economics pays as well as engineering, despite making no attempt at training people for jobs.
+
+> Yet the fact remains: Students can major in underwater basketweaving, enjoy a four-year party, and reasonably expect to out-earn peers who said "I'm not going to college because it's a waste of time" by 25%.
+
+To capture the benefit of a "wheat" major, you need to do work that directly uses it. There's a substantial market punishment for not working directly in your vocational field. "Chaff" majors, in contrast, are interchangable, and some even enjoy premiums for working outside their field.
+
 ### Is Credentialism a Creature of the State?
+
+Almost all government employees have graduated high school, which is up from 66% in 1960. Governments tend to overpay their least educated employees, and underpay their most educated workers. On the whole, the private sector values education more highly than the public sector.
+
+Almost 30% of US workers need a government license to legally do their jobs, and many of those licenses require education. You could say that the private sector is valuing education because the government is making them, but if occupational licensing were deregulated, the education premium would still be almost identical.
+
+"IQ laundering": Employers fear high-IQ/low education applicants because they're signaling their lack of consientiousness and conformity. They also value intelligence, but it's effectively illegal to use IQ tests to screen applicants because of disparate impact to minorities. If they hire someone who went to a school, they can get the same benefit, though. The _Griggs_ case also said that employers can't screen based on educational credentials (for the same reason) without a demonstrated business need, but this is not enforced in practice. Also, 10%-30% of large employers admit to using cognitive ability screening tests of some kind, and the total legal burden for this is very small. If employers really cared about just IQ, they would administer the tests and pay out a lawsuit here and there as a cost of doing business and save a bunch of money. Also, if IQ laundering were true, you'd just need to hand over college admissions letters, not diplomas.
 
 ### Underrating the Benefits of Education
 
+* Even though college isn't paying off as well as it used to, it still pays off better than not going to college
+* Errors in measurement are probably underestimating the payoff of college. The real college premium is probably 10% higher than it appears.
+
 ### The Real Rewards of Education
+
+Going to school to certify skill is as lucrative as going to school to enhance skill.
+
+> If archaeology BAs are better workers than high school grads, employers needn't waste time wondering, "What useful skills do archaeology programs really teach?" Instead, they'll skip to the bottom line: "When I pay 25% extra for an achaeologist, I get my money's worth. End of story."
 
 ## The Signs of Signaling: In Case You're Still Not Convinced
 
