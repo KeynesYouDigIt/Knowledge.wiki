@@ -217,13 +217,44 @@ Going to school to certify skill is as lucrative as going to school to enhance s
 
 ## The Signs of Signaling: In Case You're Still Not Convinced
 
+What is the social system behind this phenomenon?
+
 ### The Sheepskin Effect
+
+If you do all the work but don't graduate, does it matter? Human capital theory says no, signaling theory says yes. Labor economists usually treat "years of education" as equal, but usually only the graduation years actually improve earning. Ability bias would suggest that's because people who are capable of graduating usually graduate, but that advantage disappears when controlled for. The diplomas matter way more than the years of education
 
 ### Malemployment and Credential Inflation
 
+Workers are getting educated faster than the need for their education, by a lot. The labor market is an arms race, and every worker is trying to outdo each other. Signaling theory is again confirmed because bartenders with degrees still outearn bartenders who dropped out of high school by 70%-90% more. It could be ability bias, but controlling for that shrinks but never eliminates the education premium. The amount of education you need to get a job has truly risen more than the amount of education you need to do a job.
+
 ### The Speed of Employer Learning
 
+Signaling is a type of statistical discrimination: Using stereotypes that are true-on-average to save time and money. After a while, the employer gets to know you though. If the signal overstated your skill, your employer will pay extra because they fear losing you. If your signal understated your skill, your employer may hope to lose you.
+
+It takes a while though: The sheepskin effect takes about 2 decades to go away completely. Everyone from college dropouts on down gets _no_ ability premium for a decade.
+
+Employers can figure out an employees intelligence relatively quickly, but takes much longer to figure out their consientiousness or conformity. The often never really do- they learn what they can conveniently learn, and then stop looking for more. Also, employers worry about seeming unfair or hurting morale, so they stick to formal pay scales. These max out good workers, and "min out" bad workers. They get stingy with raises and promotions, and eventually dehire the poor performers, and then the cycle starts all over again.
+
 ### The Education Premium: Personal vs. National
+
+An individual can beat the game, but the nation can't. Signaling is zero-sum.
+
+1. **Estimate the effect of a year of personal education on personal income** - ~10% in America and the global average, ~7.4% in most rich countries
+2. **Estimate the effect of a year of national education on national income** - 1%-3% in most countries.
+3. Human capital's share of the credit is national effect / personal effect, everything else is signaling.
+
+As countries get richer, they spend more on education.
+
+| Issue | What pure human capital says | What pure signaling says | Advantage? |
+---
+| Learning-Earning connection | Only job-relevant learning pays | Irrelevant learning pays too, as long it's correlated with productivity | Signaling |
+| Collegiate Exclusion | Colleges prevent unofficial attendance so students actually pay tuition | Colleges ignore unofficial attendance because the market doesn't reward it anyway | Signaling |
+| Failing vs. Forgetting | Employers reward workers only for coursework they still know | Employers reward workers for coursework they used to know | Signaling |
+| Easy A's, canceled classes, and cheating | Students care about only marketable skills, not graduation requirements or grades | Students care only about graduation requirements and grades, not marketable skills. | Signaling |
+| Sheepskin effect | Graduation years won't be especially lucrative | Graduation years may be especially lucrative | Signaling |
+| Malemployment | Degrees required to get a job depend solely on skills required to do a job | Degrees required to get a job rise when those degrees become more common | Signaling |
+| Employer learning | Employers instantly discover and reward true worker productivity | Employers never discover or reward true worker productivity | Signaling |
+|  Personal vs. National returns | Education equally enriches individuals and the nation | Education enriches individuals, but not nations | Signaling |
 
 ### What About Test Scores?
 
