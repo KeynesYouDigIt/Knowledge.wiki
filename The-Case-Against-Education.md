@@ -246,7 +246,7 @@ An individual can beat the game, but the nation can't. Signaling is zero-sum.
 As countries get richer, they spend more on education.
 
 | Issue | What pure human capital says | What pure signaling says | Advantage? |
----
+| --- |
 | Learning-Earning connection | Only job-relevant learning pays | Irrelevant learning pays too, as long it's correlated with productivity | Signaling |
 | Collegiate Exclusion | Colleges prevent unofficial attendance so students actually pay tuition | Colleges ignore unofficial attendance because the market doesn't reward it anyway | Signaling |
 | Failing vs. Forgetting | Employers reward workers only for coursework they still know | Employers reward workers for coursework they used to know | Signaling |
