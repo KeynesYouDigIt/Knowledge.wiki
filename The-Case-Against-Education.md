@@ -247,7 +247,7 @@ As countries get richer, they spend more on education.
 
 | Issue | What pure human capital says | What pure signaling says | Advantage? |
 | --- | --- | --- | --- |
-| Learning-Earning connection | Only job-relevant learning pays | Irrelevant learning pays too, as long it's correlated with productivity | Signaling |
+| Learning-Earning connection | Only job-relevant learning pays | Irrelevant learning pays too, as long as it's correlated with productivity | Signaling |
 | Collegiate Exclusion | Colleges prevent unofficial attendance so students actually pay tuition | Colleges ignore unofficial attendance because the market doesn't reward it anyway | Signaling |
 | Failing vs. Forgetting | Employers reward workers only for coursework they still know | Employers reward workers for coursework they used to know | Signaling |
 | Easy A's, canceled classes, and cheating | Students care about only marketable skills, not graduation requirements or grades | Students care only about graduation requirements and grades, not marketable skills. | Signaling |
@@ -258,19 +258,92 @@ As countries get richer, they spend more on education.
 
 ### What About Test Scores?
 
+Education doesn't generally improve test scores in the long run. High "value-added" teachers can inspire their students go to college at higher rates and make more money. Correlations between high test scores and national prosperity can be explained by high intelligence.
+
 ### Labor Economists vs. Signaling
+
+Labor economists take anything that looks like it supports human capital theory at face value, but try to perform stats gymnastics to discredit anything that points to signaling. It also may well be that academics fall in love with the current education model and rush to defend it.
 
 ## Who Cares If It's Signaling? The Selfish Return to Education
 
+Selfishly, it's irrelevant if education pays off because of human capital or signaling; just follow the money. Socially, it matters a lot. If it's human capital, education benefits mankind. If it's signaling, it's a incinerator for time, money, and brains in a futile attempt to make everyone look special.
+
 ### The Selfish Return to Education: A Primer
+
+When you weigh the value of education, you don't just need to know the returns, you also need to know the timing. Economists put a price tag on the amount you would spend for a benefit and the amount that you would spend to avoid something, and generate a rate of return.
+
+> A cynic isn't someone who puts a price on the sacred; a cynic is someone who puts a _low_ price on the sacred.
+
+* Education premium- The amount education raises your wage
+* Tuition- What you pay for the education
+* Foregone earnings- The extra income you would have earned if you had not gone to school
+
+Return rates:
+
+| Inflation-adjusted Rate of Return | Quality |
+| --- | --- |
+| 10% | Excellent |
+| 7% | Very good (average for stocks) |
+| 5% | Pretty good |
+| 3% | So-so |
+| 2% | Poor |
+| <1% | Awful |
 
 ### The Selfish Return to Education: Counting Everything that Counts
 
+You have to avoid double-counting- higher income and the things the higher income buys aren't two different benefits, they're two perspectives on the same benefit.
+
 ### The Selfish Return to Education: The Case of the Good Student
+
+A good student:
+
+* Man or woman
+* Full-time student or worker
+* 73rd percentile cognitively
+* Single and childless
+* All local schools
+
+Compensation: Correcting for ability bias, about half of the education premium is genuine, and because of the sheepskin effect graduation years are way more valuable
+Employment: Unemployment falls with more years of education. With a BA, it hits the average of 3.4%.
+Taxes and transfers: Apply the tax rate and add in $300 a week as the average unemployment benefit
+Job satisfaction: Increased education has little/no effect on job satisfaction
+Happiness: Education actually reduces happiness (when correcting for double-counting), perhaps because of inflated expectations
+"Agony and Ecstasy of Learning": 59-66% of high school and college students are bored every day. 2% are never bored. People who talk about feasts of the mind are either outliers or liars. As long as work is worse though, it's still a premium. It's not though- work happiness is generally higher than education happiness.
+Health: Education improves health and longevity to the value of $100 a year.
+Tuition: $3,662 a year, for public school list price - scholarships.
+Foregone earnings: Equal to the amount they would have made without education. Students sometimes have part-time jobs, but the pay is low and many of them are internships, so this offsets only about 10% of the loss.
+Experience: The job experience premium is worth about 2.5%.
+Completion probability: A good student has 92.3% chance at finishing high school in 4 years, 43.5% to finish a bachelor's degree in 4 years.
+
+> Overall dropout or "noncompletion" rates are high at all levels of American education. About 25% of high school students fail to finish in four years. About 60% of full-time college students fail to finish in four years. Half of advanced degree students never finish at all.
+
+Total: The returns are pretty good for every year (except the first year of a master's program). The return on a high school diploma is 16%, the return on a BA is 21%, and the return on a master's 8%. Failing to account for the full benefits and costs gives the astronomical numbers (29%, 41%, 22%) that are generally advertised.
 
 ### The Selfish Return to Education: The Case of the Everyone Else
 
+Doing the equation for three other profiles:
+
+* Excellent (typical master's student)
+* Fair (typical high school only grad)
+* Poor (typical high school dropout)
+
+Everyone gets good returns on high school. Owing to their large failure rate, fair and poor students get pretty bad returns out of college. Degree returns for electrical engineering and business are 5%-11% for good and excellent students, but only 1%-5% for poor and fair students. Fine arts returns -2%-2%. All of them technically raised compensation, but these are the returns adjusted for all other factors.
+
+College pedigree has good returns, as long as the money is the same. You will probably see the best returns going to the best school that will accept you. That said, there is a substantial difference in return paying list price vs. getting scholarships. Excellent students from poor families should apply to the most selective schools, then go with the lowest bidder.
+
+* High school is a good deal for everyone
+* College is a good deal for excellent and good students
+* Excellent students are well served by master's degrees
+
+Consider also that college raises your chances of meeting and marrying someone who will _also_ make more money.
+
 ### Practical Guidance for Prudent Students
+
+* Go to high school unless you're a terrible student- you'll see 5% returns
+* College is a good deal for excellent and good students as long as:
+  * You pick a "real" major
+  * Go to a respected public school
+  * Work full-time after you graduate
 
 ### Doubts
 
