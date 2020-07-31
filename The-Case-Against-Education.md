@@ -344,8 +344,14 @@ Consider also that college raises your chances of meeting and marrying someone w
   * You pick a "real" major
   * Go to a respected public school
   * Work full-time after you graduate
+* Don't get a master's degree unless the stars align- right major, right circumstances, and you're an excellent student
 
 ### Doubts
+
+* Some models are simplified
+* Associates degrees aren't valued by markets very much, and have very low completion rates
+* PhDs have high returns, but even higher wash out rates (for people that have been at the top of their class their entire academic careers, no less)
+* Professional degrees have high returns and high completion rates, but brutal admissions standards
 
 ### The Spreadsheet of You
 
