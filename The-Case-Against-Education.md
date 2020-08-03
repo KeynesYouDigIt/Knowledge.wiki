@@ -355,25 +355,71 @@ Consider also that college raises your chances of meeting and marrying someone w
 
 ### The Spreadsheet of You
 
+You can edit any of these values.
+
 ## We Care If It's Signaling: The Social Return to Education
+
+Once employers know enough to rank job candidates, further signaling is pure redistribution.
 
 ### The Social Return to Education: A Primer
 
 ### The Social Return to Education: Recounting Everything that Counts
 
+* Some benefits are purely social (like reduction in violence), so we can't just tweak the selfish numbers.
+
+Selfish returns focus on compensation, but social returns have to focus on producitivity. In human capital terms, productivity == compensation. Signaling allows for them to be true _on average_, but not for every individual. Strong credentials means you earn more than someone of your ability, weak credentials mean you earn less than someone of your ability.
+
+To measure society's gain, you need to know why education raises pay. If education raises someone's productivity, then the worker's gain is society's gain. If education reveals someone's productivity, then society gains a lot less.
+
+What share of education is signaling? Subtracting only the sheepskin effect from the annual return of education is 38%/59%/74% for HS/BA/MS. If we _also_ attribute some of the annual benefit to signaling, we get 80% across the board.
+
+The social cost of education is what you fail to produce while you're in school, and the benefit is what you produce afterward. If 80% of the value of education is signaling, then in a $5000 raise, $1000 is benefit to society and $4000 is just wealth transfer. 80% of your drop in unemployment rate is zero-sum (your employment is someone else's unemployment). That you need less welfare is just zero-sum transfers. The life satisfaction that comes from increased education is almost entirely based on status, which is zero-sum. Education has health benefits, but those are also just status benefits. The average social financial cost of a year of K-12 education is ~$11k, college is ~$8279 after discounts.
+
 ### The Social Return to Education: Purely Social Benefits
+
+There are no demonstrable improvements in living standards or economic growth from education. Even if you discount the data, you still have to contend with the other-worldliness of the curriculum.
+
+Crime goes down with education, but it's not causal. Sheepskin effects still hold, which means that it's easier to find legal work with a diploma.
+
+There is strong evidence that success (educational and otherwise) is strongly genetic. Upbringing has no effect on grades.
 
 ### Crunching Society's Numbers: Cautious Signaling
 
+With "the Good Student":
+
+* The social return for a "good student" for high school is 3.4%, BA is 2%, master's is -4%.
+* The social return for "poor student" for high school is 6.1%. Mildly curbing their criminality more than pays for itself.
+* Master's students are an abysmal return across the board
+
+There is little value in the combined benefits, so the return is low.
+
 ### Crunching Society's Numbers: Reasonable Signaling
+
+If you grant that signaling is 80% of education, the social returns are 0.2% for weak students for high school, and negative for everyone else at every level. Students are still improving at school, but they die well before society recoups their investment.
 
 ### Crunching Society's Numbers: You Call That Reasonable?
 
+At different estimates of signaling, high school can be a good deal for most, college for some, master's are a bad deal for society overall. High school's only clear social dividend is curbing poor student's high propensity for crime.
+
 ### Searching For Social Returns
+
+If you try to find any social returns for education:
+
+* The most qualified students studying the most lucrative majors remain burdens to society overall
+* Even STEM majors rarely apply their skills directly in their job
+* Women show the least societal benefit because they commit virtually no crime to begin with and are less likely to use their education on the job
 
 ### Doubts
 
+* Outstanding research could walk signaling down to 60% or up to 90%
+* Social returns hinge on workforce participation, but there is not enough research on how ability bias affects that
+* The full social cost of crime is difficult to calculate
+
 ### The Educational Drake Equation
+
+> For workers, education's social benefit equals the observed dropout-engineer gap, times the probability of successfully completing the education, times the fraction of the gap _not_ due to preexisting ability differences, times the fraction of the gap not due to signaling.
+
+Other schools of thought usually assign 100% certainty to these terms: Everyone who goes to school finishes, none of the gap is due to ability bias, none of the gap is signaling, and everyone works.
 
 ## The White Elephant in the Room: We Need Lots Less Education
 
