@@ -423,15 +423,74 @@ Other schools of thought usually assign 100% certainty to these terms: Everyone 
 
 ## The White Elephant in the Room: We Need Lots Less Education
 
+Every country in the world subsidizes education, and it enjoys extreme bipartisan support.
+
+Bad arguments:
+
+* "Nothing is more important than education!" - Food is, and we rely on markets for that
+* "We need to invest in people!" - We rely on markets for all kinds of investments
+* "Even the poorest students deserve a good education" - We can use means-tested vouchers and other solutions that don't involve the government running schools or subsidizing education for kids who aren't poor
+
+No one can determine when education spending would be too much.
+
 ### The Best Pro-Education Arguments: What's Wrong with Them
+
+In a free market, evaluating the value for proeducation policies would be straight-forward. Estimate the social return, and see if it exceeds the selfish return. If it doesn't, doing nothing is better than doing something. The entire world is overeducated.
+
+#### Irrationality
+
+The market fails to convince people to selfishly invest in education. The subsidies make it too hard to ignore.
+
+* Equate selfish and social returns
+
+#### Credit Constraints
+
+The market fails to provide enough opportunities for people to selfishly invest in themselves. Kids don't have any collateral to put up, so even a sound return could be a bad investment. Students leave school too early, shortchanging themselves and us.
+
+* Equate selfish and social returns
+
+#### Externalities
+
+Claim that people won't invest selfishly in something that primarily provides a social return. We need them to benefit society, so we need to entice them to stay in school.
 
 ### Schoolcraft as Soulcraft?
 
 ### How Big Is Your Elephant?
 
+* School spending ($1.1T) far outstrips defense spending ($700B)
+* Like a rich uncle, government helps us waste
+* Measuring the amount of government spending on education is difficult, because it's easy to double and triple count
+* 12% of student loans are subsidized with tax dollars
+
 ### Cutting Education: Why, Where, How
 
+* Discovering wasteful spending does not magically reveal constructive alternatives. We can cut without redirecting.
+
+#### Cut the fat from curriculum
+
+* For littles, replace low-value topics with more playground or library time
+* Stop requiring useless coursework
+* Stop subsidizing useless coursework
+* Start with obvious waste, then consider and evaluate everything else
+
+#### Cutting subsidies for education
+
+* Shift the costs from taxpayers to students and families
+* Raise tuition for public schools
+* Cut subsidies
+* Turn grants into loans
+* Charge borrowers market rates
+* Impose some tuition for high school
+
+Attendance needs to fall dramatically. We could cut college attendance ~20% by raising the real annual cost $5k-$10k.
+
+Rich societies can afford to waste trillions, but we have so many other opportunities- curing cancer, driverless cars, and ending world hunger.
+
 ### The Hidden Wonder of High Tuition and Student Debt
+
+* If too many people already go to college, reducing the cost exacerbates the problem
+* Tuition rarely varies by field, but just increasing costs across the board lowers the return of useless majors first
+* "Bennett Hypothesis": Expanding access with loans enriches colleges as they restrict access with tuition
 
 ### Raising Completion Rates?
 

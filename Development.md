@@ -62,6 +62,7 @@
 ## OOP
 
 * [[The Object-Oriented Thought Process]]
+* [[Practical Object-Oriented Design]] - Metz
 
 ## Ember
 
