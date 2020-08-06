@@ -494,15 +494,33 @@ Rich societies can afford to waste trillions, but we have so many other opportun
 
 ### Raising Completion Rates?
 
+They still primarily reflect past academic success. They don't make poor students perform like fair students. The only realistic way to raise completion rate is to slash academic standards, which defeats the purpose.
+
 ### Signaling and Social Justice
+
+If schools were primarily about teaching skills, raising tuition costs would increase inequality. Since it's mostly signaling, it just turns into credential inflation. They're only valuable because they're costly- if they were cheap, they lose their value as signals. Society is as unequal as before, but everything is more expensive.
+
+If most people can't afford to go to college, college loses power as a signal. It becomes ineffective to ignore applicants who can't afford college. If everyone can afford college, it becomes a good signal again. When most Americans didn't finish high school, high school dropouts faced very little stigma in the market.
 
 ### What I Really Think
 
+Government should stay out of education entirely. Voucher systems may increase quality, but the problem is quantity- there's too much education. State-sponsored religion has a poor track record- the solution isn't to minimize the connection, but to eliminate it. The data is scarce on the returns for K-8 education, but when Britain made education compulsory in in 1880, 95% of 15 year olds were already literate.
+
 ### Why Not Tax Education?
+
+Education still has some skill creation, and it violates the libertarian principles of leaving people alone.
 
 ### The False Savior of Online Education
 
+Online education is great at building skills, but poor at sending signals. Technophiles shouldn't predict an online testing revolution until they can explain why there wasn't an offline testing revolution. The online schools aren't signaling consientiousness and conformity.
+
 ### The Politics of Social Disirability Bias
+
+People are responsive with their own resources- groups of people are frequently foolish with their collective resources. Once an idea becomes politically popular, it tends to stay politically popular even if it's demonstrably false.
+
+People believe false things in the first place because they don't like expressing or believing ugly truths. We gratitate toward things that "sound good." This is called social desirability bias.
+
+>It's not a lie if you believe it, and if you avoid calm deliberation, you can believe almost anything.
 
 ## 1 > 0: We Need More Vocational Education
 
