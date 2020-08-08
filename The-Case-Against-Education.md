@@ -558,23 +558,72 @@ Work is vocational education in its purest form.
 
 ## Nourishing Mother: Is Education Good For The Soul?
 
+Education _can_ be good for the soul, but existing education isn't.
+
 ### Meritorious Education
+
+To qualify as a merit good, education must meet 3 criteria:
+
+* Worthy content
+* Skillful pedagogy
+* Eager students
+
+None of which are met. There are pockets of greatness surrounded by insipid busywork. Most teachers are boring, and most sudents are worse. While the education may provide _some_ good, that doesn't automatically justify unlimited expense.
+
+>Modern education's staunchest fans don't nourish their souls by watching YouTube videos of average teachers.
+
+Since anyone can access any information from experts for free on the internet, the case for government subsidized enrichment collapses. This is doubly so because the fact that so few people avail themselves of free high culture on the internet is evidence that most people just don't want it.
 
 ### The Soulful Fallback
 
+Education could shape society in two ways:
+
+* Leadership: Teachers ideas are planted in students' heads. This changes society.
+* Peer Effects: Students influence each other's choices. This reshuffles society. College students are less religious than the rest of society, so a new college student might become less religious to fit in. The rest of society is (by definition) more religious than college students, so non-college students feel pressure to become _more_ religious.
+
+Peer effects likely outweigh leadership. Even in areas where it leadership seems obvious, the effects on existing attitudes and behaviors is mild. Like signaling, boosting an individuals education can change their worldview, boosting a society's education rarely changes theirs.
+
 ### High Culture Falls on Deaf Ears
+
+Educators push high culture, but rarely pop culture.
+
+Education can't be responsible for more than 100% of society's pop culture consumption. Most American families spend 5 times as much on alcohol as they do on reading. Literature teachers have failed to convince their captive audience. If you like high culture, you may have had a teacher that opened your eyes to it- that's an abnormal experience, though, and there's no reason to believe you would have never found it otherwise.
 
 ### The Paper Tiger of Political Correctness
 
+While there are certainly lots of ingredients to suggest that liberal professors are brain-washing students, the measured impact on political alignment is fairly small. Overall, it makes students very slightly more socially liberal and economically conservative. Issue by issue though, professors are as likely to repel students as attract them.
+
+Knowledge of history should make people more consientious about contemporary issues. The problem is that people don't actually learn history, and even if they did their ability to transfer the patterns is very weak.
+
+>If a world of historical ignorance is scary, you should be scared already, but that's where we live. Second, humans' ability to transfer knowledge from one domain to another--such as from history to policy--is poor. When Bush Invaded Iraq, was he ignoring the lesson of the Vietnam War or heeding the lesson of the Korean War? So even if citizens knew the details of history, it is far from clear they'd fruitfully apply their knowledge.
+
 ### Getting Out the Vote
+
+Education makes people more likely to vote, but it makes non-educated people less likely to vote. It redistributes democracy, rather than growing it.
 
 ### The Modern Lifestyle
 
+* Increasing education makes people less theologically religiously, but raises things like church attendance. Students also understand their own religions poorly enough that they aren't even able to recognize when an idea might be challenging. The only kind of education that has demonstrably undercut religion is the education in former communist countries, which was harshly athiestic.
+* Little effect on marriage and divorce after statistical corrections
+* Education does lower fertility rates across the board
+
 ### Broadening Horizons
+
+Kids are close-minded, and schools can help broaden their horizons. They don't though- they replace the narrow-mindedness of students with the narrow-mindedness of the teachers. If educators really wanted to broaden horizons, they'd show what the world has to offer instead of just repeating what they were taught. The subjects being offered are still taught in the same stale way. True broadening might involve Japanese graphic novels, films from the 1980s, reading random wikipedia articles, etc. Expose boys to nursing, expose strong math students to insurance. Tell upper middle-class kids what plumbers and electricians do and earn.
+
+>To live the adage "Do what you love, and you'll never work a day in your life," students must learn what lovable jobs are available.
 
 ### The Merit of Play
 
+School isn't the only thing that enriches the soul. There's little reason to favor a dominant role for education over a dominant role for play. As K-12 packed on the hours, it came at the expense of things like recess or open library time. In contrast, one of the biggest benefits of college is how much open time you have to discover new passions.
+
 ### The Cynical Idealist
+
+Eager students, passionate educators, and wise deciders are hopelessly outnumbered. Meritorious education survives, but it does not thrive. Motivating conscripts is difficult, and conscripts are what teachers have in the classroom.
+
+>I don't hate education. Rather I love education too much to accept our Orwellian substitute.
+
+>Most humans intrigued by abstract ideas and high culture are working adults. Instead of lamenting youthful apathy, passionate educators should redirect their energy to humans who are _ready_ for enlightenment.
 
 ## Five Chats on Education and Enlightenment
 
@@ -588,9 +637,25 @@ Work is vocational education in its purest form.
 
 ### Chat #4: Education vs. Enlightenment
 
+>If schools don't teach poetry, outliers will go extinct.
+
+>No we won't. Remember: plenty of ideas and culture receive _no_ taxpayer support. Public schools don't teach religion, yet religion endures. Few schools public or private push rock-and-roll, but rock-and-roll thrives. When I was growing up, I explored my many interests at the library. Today's kids enjoy the divine bounty of the internet.
+
 ## Conclusion
+
+* Education is overrated from a social point of view. Students forget most of what they learn after the final exam.
+* Educated is better from a selfish point of view, but it's still overrated. Most people shouldn't go to college, and most college students shouldn't go to college. This is true because of ability bias and completion probability.
+* Education is grossly overrated from a humanist point of view. Despite heroic effects, adult consumption of high culture is low.
+* Ergo, cut education budgets and shift the financial burden from taxpayers to families.
 
 ### If You See Something, Say Something
 
+>Count the times your peers asked "Will this be on the test"-- but never "Will this be on the job?"
+
+The facts are obvious, but the truth is unlikely to be embraced because of Social Desirability Bias.
+
 ### The Punch Line
 
+Students spending fewer years in the classroom won't be "deskilling", it will be credential deflation.
+
+> Even bad students are more sinned against than sinning. If adults had voted for educational austerity, adulthood would start years earlier. "Move out and pay your own way" would then be a viable option instead of a cruel taunt.
