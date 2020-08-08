@@ -518,19 +518,43 @@ Online education is great at building skills, but poor at sending signals. Techn
 
 People are responsive with their own resources- groups of people are frequently foolish with their collective resources. Once an idea becomes politically popular, it tends to stay politically popular even if it's demonstrably false.
 
-People believe false things in the first place because they don't like expressing or believing ugly truths. We gratitate toward things that "sound good." This is called social desirability bias.
+People believe false things in the first place because they don't like expressing or believing ugly truths. We gratitate toward things that "sound good." This is called social desirability bias. Leaders have a strong incentive to be crowd pleasers, so they reinforce this.
 
 >It's not a lie if you believe it, and if you avoid calm deliberation, you can believe almost anything.
 
 ## 1 > 0: We Need More Vocational Education
 
+You could treat the signaling revelation as a prescription- how can we turn schools from time sinks to skill factories?
+
+Until uncoached adults score better on reading, writing, and matah tests, we should presume basic skills remain static.
+
 ### Why Vocational Education Rules
+
+Vocational education revolves around teaching specific job skills and learning-by-doing, not learning-by-listening. Vocational students, when compared with similar students who didn't go to vocational schools, their selfish returns are great. The signal vocational ed sends is _weak_ (~k40%), but not _bad_. Social returns are ~7%. Why? Status is zero-sum, skill is not.
 
 ### What's Wrong With Child Labor?
 
+>Civilized adults recoil at the name [child labor]. Children with joy in their hearts don't belong in gray workshops, toiling all day long, cogs in the machine. They're kids, not robots! Well, unless the gray workshop is called a "school" and the cogs earn zero wages.
+
+Child labor has a dark side, but so does education (eg. corporal punishment). Early job experience boosts post-graduation earnings by 5%-20% for at least a decade. It also lowers crime by not sticking work-oriented students in school.
+
+Doing any job teaches you how to have a job better than any school. Unpaid internships are a good way to learn and have benefits to the business, but only if the law isn't enforced. It rarely is for college grads, but always is for low-wage jobs. Working enthusiastically has higher returns than studying apathethically.
+
 ### Misvocational Education, or 1 > 0
 
+Liberal arts education teaches people how to do 0 jobs. Vocational education teaches people how to do 1 job. In 12 years, it's reasonable to prepare students for at least 1 job.
+
+Traditional liberal arts isn't a broad education; it's a hyper-narrow technical one in rare professions. STEM is general training for quants and scientists, not general training for workers. Liberal arts education is easy for educators; teach your students what your teachers taught you. Vocational education requires staying on top of the market. It's easy to imagine that all students start as academics and then switch to vocational if it doesn't work out. Most students who wash out of academics are too embittered to switch though.
+
 ### Youth Reimagined
+
+>I always thought there was something ill-fated about the promise of three million "shovel ready jobs" made to a society that no longer encourages people to pick up a shovel.
+
+As society evolves, teaching students different occupations makes sense. Teaching them no occupations doesn't.o
+
+Work is vocational education in its purest form.
+
+>Instead of fearing a dystopian future, we should gawk at our dystopian present.
 
 ## Nourishing Mother: Is Education Good For The Soul?
 
