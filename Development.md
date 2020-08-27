@@ -41,6 +41,7 @@
 
 ## Agile
 
+* [[Agile]]
 * [[Lean and Agile Management]] - The University of Colorado
 * [[User Stories Applied]] - Mike Cohn
 * [[Definition of Done]]
