@@ -12,3 +12,62 @@
   * Build healthy, respectful workplaces where we honor and benefit from our differences in pursuit of a shared vision
 4. Caring self-management could lead to a creative revolution
   * You can't change the world- the most you can hope for is to get some people thinking. The best way to do this is to start with yourself
+
+## Inside Out Insights That Can Change Your Life
+
+1. Get to know yourself
+  * You can only start trusting your gut when you have awareness about what inspires you, shuts you down, or triggers your anger.
+  * It's worth investing time in this
+  * Monitoring techniques
+    * 360 reviews
+    * Decision logs (tracking the long-term effectiveness of your choices)
+    * Schedule regular sessions of reflection to track your emotional swings
+    * Monitor your mental state throughout the day, try to find triggers
+    * Go to counseling
+    * Check the relevant data
+2. Honor your emotions
+  * Emotional data is data
+  * You can't selectively turn off your emotions
+  * Don't make decisions as responses to emotions ("When you're drunk and near a cliff, sit down")
+  * When you get angry, just watch your anger- don't repress it or encourage it. "Just as night becomes day if you can wait a little, in the same way anger becomes compassion."
+  * The same way people manipulate the boss and know what you mood to look for when pitching a new idea, you should develop that same level of awareness about yourself
+  * In (touch with how you're feeling)/out (express your feelings)/up (engage with your emotions)/down (own and manage your emotions)
+  * Many emotions demand no action at all
+3. Start with Self-Respect
+  * If you talked to other people the way you talk to yourself, you'd expect yourself to quit
+  * People absorb your internal attitudes to yourself
+  * "I have to", "I can't", and "I should" are phrases that surrender your freedom
+4. Live Your Values
+  * Burnout comes from working for an organization that doesn't share your values
+5. Skillfully Schedule Time and Resources
+  * Success means you get better problems, like having to choose between more awesome things than you have time to do
+  * Balance your time between working on yourself, working on the business and working in the business
+  * Teach self-management to others
+6. Write a Vision
+  * "What will it look like and feel like when we're doing a great job as leaders?"
+  * Law of attraction
+7. Get In Touch With Your Gut
+  * If you don't act on your insights, you'll stop having them
+  * Journaling will help you separate unhelpful gut reactions from instructive ones
+8. Manage Your Energy
+  * If you're not managing your own energy, who will?
+  * Staying positive encourages positivity from others
+  * 3 types of energy: Physical, mental/emotional, "vibrational" (what other people perceive)
+  * When your energy starts going negative, compliment 3 people
+9. Ask For Help
+  * Asking for help makes you vulnerable, which is why you don't want to do it
+  * It balances the insights of others with your own
+10. Get Around The Right People (Don't Stay Down With The Joneses)
+  * When you move up, your friends sometimes want to keep you down. This is because they value your relationship, and know that it will change if you're not the same anymore.
+  * A good idea is a network- they don't magically conjure themselves out of nowhere
+11. Be Willing To Work Harder Than You Have To Just To Get By
+  * Putting in a little extra to polish your craft is what makes the difference
+12. Be Willing To Embrace The Uncomfortable
+  * If you're truly strong, there's no need to emphasize that to yourself or others. If you're strong, direct your attention to where you fear most to look.
+  * You'll never be "ready"- just dive in
+
+| What I used to say to myself | What I say to myself now |
+| --- | --- |
+| "That is so stupid! How could you have done that?" | "Wow, that didn't work out that well. You did your best though. It's gonna be OK." |
+| "Man, what an idiot. Why did you shoot your mouth off like that?" | "Man, that wasn't very productive thing to say. Get centered and see if you can't get back on course. It takes time to master the way you manage yourself." |
+| "I can't believe you did it again. You're never gonna get it, are you?" | "Well, I didn't get it right this time. Take a couple deep breaths. You're gonna be fine. You're gonna figure this out." |
