@@ -46,6 +46,7 @@
 * [[The Remedy]] - Pascal Dennis
 * [[Tattoos On The Heart]] - Greg Boyle
 * [[Stoicism]]
+* [[Managing-Ourselves]] - Ari Weinzweig
 
 ## Career Advice
 
