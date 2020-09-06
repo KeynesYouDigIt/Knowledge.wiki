@@ -71,3 +71,14 @@
 | "That is so stupid! How could you have done that?" | "Wow, that didn't work out that well. You did your best though. It's gonna be OK." |
 | "Man, what an idiot. Why did you shoot your mouth off like that?" | "Man, that wasn't very productive thing to say. Get centered and see if you can't get back on course. It takes time to master the way you manage yourself." |
 | "I can't believe you did it again. You're never gonna get it, are you?" | "Well, I didn't get it right this time. Take a couple deep breaths. You're gonna be fine. You're gonna figure this out." |
+
+## It's All About Free Choice
+
+Learn to choose choice. No one can make you do anything. You don't have to go to parties, or meetings, or work. You choose to. You will feel more fulfilled and less stressed if you accept this. The traditional work world has always been based on making people forget this-- follow orders. Your choices have consequences, but you get to own those too.
+
+| What I Used To Say | What I say now |
+| --- | --- |
+| "I have to" | "I'm going to", "I will" |
+| "I should" | "I'm going to", "I'm thinking about" |
+| "I can't" | "I'm not going to", "I hear you that this is important, but given my other obligations right now I'm going to turn down the offer." |
+| "I need to" | "I want to", "I'm going to" |
