@@ -13,6 +13,10 @@
 * When there are no more references to an object, it gets deleted in the next round of garbage collection
 * Constructors have no return type (not even void), and don't use `static`
 * `this` is optional inside instance methods
+* Avoid `null`- give variables values on initialization, make separate signatures for optional values, using the `Optional` API. They're only OK as attributes in classes because they're unlikely to leak out.
+* Just assign properties in constructors. If you have more work to do, use a factory.
+* Gradle, maven, and bazel are build tools
+* Rely on enums instead of booleans
 
 ## Vocab
 
@@ -60,7 +64,17 @@ Wrapper classes: `Integer`, `Boolean`, `Character`, `Long`. Give methods to prim
 * `BigDecimal`
 * `Point` - From `java.awt.Point`, has x/y coordinates, can calculate distance
 * `StringBuilder` - More efficient than concatenating separate strings (use `.append()`)
-* `ArrayList` - `ArrayList<Type>`. Contains `.add(item)`, `.remove(index)`, `.get(index)`, `.size()`, and `.isEmpty()`
+
+Collections:
+
+* `List` - Ordered collections with stable indexing order.
+  * `ArrayList` - `ArrayList<Type>`. Contains `.add(item)`, `.remove(index)`, `.get(index)`, `.size()`, and `.isEmpty()`
+  * `LinkedList`
+* `Map` - Key:Value relationships, only unique keys.
+  * `HashMap` - Unordered
+  * `LinkedHashMap` - Ordered
+  * `TreeMap` - Sorted
+  * `Set` - Only the keys
 
 ### Arrays
 
@@ -120,6 +134,8 @@ try {
 
 ## Testing
 
+* JUnit has a display name generator that take snake-cased long names and prints them with spaces
+
 ```java
 import junit.framework.TestCase;
 
@@ -131,6 +147,8 @@ public class SomeTest extends TestCase {
 ```
 
 ## JavaDoc
+
+Use for classes, interfaces, fields, and methods.
 
 ```java
 /**
@@ -145,9 +163,26 @@ public class SomeTest extends TestCase {
 */
 ```
 
+## JVM
+
+Ways to crash the JVM:
+
+* Not enough RAM
+* Not enough disk space
+* Too many file descriptors open
+* Creating too many threads
+* Tweak a `.class` file
+* `kill -9` the PID
+* Open too many sockets
+* Run code without verifying it
+* Use the `Unsafe` class to tweak memory, etc.
+
 ## Questions
 
 * Why are some types uppercase and others lowercase?
   * It's whether they are primitives or objects
 * How is an `ArrayList` different than an array?
 * Can a class be anything other than public?
+* What are streams?
+* What are checked exceptions, and why do Java devs hate them so much?
+* How do annotations work?
