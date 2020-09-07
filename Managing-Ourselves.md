@@ -82,3 +82,45 @@ Learn to choose choice. No one can make you do anything. You don't have to go to
 | "I should" | "I'm going to", "I'm thinking about" |
 | "I can't" | "I'm not going to", "I hear you that this is important, but given my other obligations right now I'm going to turn down the offer." |
 | "I need to" | "I want to", "I'm going to" |
+
+## Mindfulness Matters
+
+Mindfulness is the practice of observing your inner experiences in a way that is fully aware but non-judgmental. You stand outside your own mind, observing the spontaneous thoughts and feelings that the brain throws up, observing all this as if it were happening to someone else.
+
+* Start with deep breaths
+* Tune in to tiny details- they enrich your life and bring joy out of even mundane tasks
+* Take a few minutes every morning to get centered, then just try to hold onto it throughout the day
+* Viktor Frankl: "Between stimulus and response, there is a space. In that space lies our freedom and power to choose our response. In our response lies our growth and freedom." Mindfulness is spending as much time in that space as possible.
+* Try to imagine what it must be like for the people around you, tune in to what they're experiencing, fearing, anticipating. Neglecting this allows anger and rage to take over as you imagine others being out to get you.
+
+Mindfulness Techniques:
+
+1. Being mindful of myself- Try to monitor your own mood, energy, etc. around the clock
+2. Being in the moment- Fully feel your feelings
+3. Paying attention to positive details- the more you focus on good things, the more they tend to happen. Compliment others. Write down your blessings.
+4. Actively seeking balance- own the pain and the positives, don't block out your emotions.
+  * Freedom from the tyranny of your emotions without losing track of them
+  * Your emotions will swing more extremely than reality
+5. Breathing deeply
+  * A dozen breaths will recenter you
+  * Ask yourself how you're feeling, listen to the answer, and respond kindly
+6. Exercising
+  * "When middle-aged men begin a program of jogging, th ey become more emotionally stable, calm, self-sufficient, and imaginative."
+  * Gives you deep breaths
+  * Gives you time without external mental inputs to be alone with your thoughts
+7. Appreciating solitude
+  * Jogging can give you solitude
+  * "In order to understand the world, one has to turn away from it on occasion."
+8. Journaling
+  * 3 "morning pages" daily
+  * The format doesn't matter. It dumps your thoughts, gives you some insight into how you're feeling, generates ideas.
+  * It helps stave off reactive decision-making
+9. Debriefing with friends
+  * Build deep relationships with friends. Be a good listener and a good talker.
+10. Cooking and calming
+  * Could be anything sensory- a hobby or task that helps you reconnect with your senses
+11. Knowing your history and your vision
+  * You have a lot to learn from knowing who you have been 
+  * Having a vision is calming, because you don't have to spend moment-to-moment energy deciding where you're going
+12. Always remember the vase
+  * Appreciate something's present beauty, and also look at it as already broken so that you can't be hurt by losing it.
