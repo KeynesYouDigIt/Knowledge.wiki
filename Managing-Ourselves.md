@@ -120,7 +120,7 @@ Mindfulness Techniques:
 10. Cooking and calming
   * Could be anything sensory- a hobby or task that helps you reconnect with your senses
 11. Knowing your history and your vision
-  * You have a lot to learn from knowing who you have been 
+  * You have a lot to learn from knowing who you have been
   * Having a vision is calming, because you don't have to spend moment-to-moment energy deciding where you're going
 12. Always remember the vase
   * Appreciate something's present beauty, and also look at it as already broken so that you can't be hurt by losing it.
