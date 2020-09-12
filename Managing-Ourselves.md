@@ -124,3 +124,79 @@ Mindfulness Techniques:
   * Having a vision is calming, because you don't have to spend moment-to-moment energy deciding where you're going
 12. Always remember the vase
   * Appreciate something's present beauty, and also look at it as already broken so that you can't be hurt by losing it.
+
+## Schein On, You Crazy Diamond
+
+You need to adapt leadership styles to stages of an organization. This is also true of managing ourselves.
+
+### Stage 1: Creating
+
+Lots of chaos. Requires:
+
+* Huge amounts of positive energy
+* Very high stamina
+* A willingness to shoulder a huge share of work and stress
+* An ability to make good intuitive decisions (even/especially when receiving conflicting feedback)
+
+Leaders are the personality of the organization at this point. Their strengths/weaknesses will become the organizations.
+
+Signs it's time for stage 2:
+
+* You're in business after a year
+* You take time to breathe
+* You realize just how incredibly drained you are
+* Everyone's actually getting paid, including you
+* You start to think about what might come next
+* You're increasingly frustrated with everyone around you for not seeing what's so incredibly obvious to you
+
+If you're not clear on what to do next, you may have achieved a vision and need a new one.
+
+### Stage 2: Building
+
+Focus shifts from the leader to the team, and the leader's focus shifts to developing people.
+
+* Staff needs to share the vision, and be OK with not having much spotlight. The people who need that are better suited to starting their own thing, or going to a bigger organization that can carve out a bigger space for them to own.
+* Lots of artisan shops can happily stop at this stage of growth
+
+Signs it's time for stage 3:
+
+* You're arguing about having too many meetings
+* It's getting harder to make big decisions because the leader is bottlenecking them
+* It's piling up on the boss's back
+* You cycle through flavor-of-the-day management
+* Effort is high, but results fall short
+  * Leaders can no longer score enough points on their own, but they also don't have enough highly skilled performers to carry the day
+* You're increasingly annoyed with others' inability to see what's obvious to you
+
+### Stage 3: Maturing/Operating In Prime
+
+Systems development and effective & consistent processes.
+
+* Organization is more important the founder
+* Less need for leadership heroics
+* You need to bring in outside experts, and it takes 6 months+ to find out whether or not they're any good
+  * Sometimes they just want to be on the winning team, and will immediately start working to sabotage the idea that they claimed to be interested in originally
+  * "Like bringing an abused dog into a happy home"
+  * Without a lot of upfront support, they'll come in and turn your culture into the ones they're used to
+  * "Before we move forward, if things aren't going well, how would you like to me to tell you about my concerns?"
+* You need to delegate ownership instead of tasks
+* The change needs to be worked into your culture, which may take many years
+
+Signs it's time for stage 4:
+
+* Sales are up, but profits are down (often from finally paying people appropriately)
+* There's no longer an inspiring, strategically sound vision that shows the business becoming something special
+* 12 natural laws of business fall from the forefront
+* Systems subvert creativity instead of supporting it- People still work, but their passions moves outside the business
+
+### Stage 4: Changing
+
+Taking the company in a new direction. It's like stage 1, except you have burned out people who liked the old ways and want stability. The things that made you successful in the past have gotten stale or aren't competitive anymore.
+
+### Keys For Success At Any Level
+
+* Acceptance. The stages exist whether you want them to or not, and your leadership needs to match the needs of the stage.
+* Vision, both for yourself and for the organization.
+* Commitment to learning new skills.
+
+Empower different people at different times, and let emergent leadership rise.
