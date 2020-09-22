@@ -200,3 +200,102 @@ Taking the company in a new direction. It's like stage 1, except you have burned
 * Commitment to learning new skills.
 
 Empower different people at different times, and let emergent leadership rise.
+
+## The Power of Personal Visioning
+
+Law #1: An inspiring, strategically sound vision leads the way to greatness (especially if you write it down!)
+
+>The master of the art of living makes little distinction between his work and his play, his labor and his leisure, his mind and his body, his education and his recreation, his love and his religion. His simply pursues his vision of excellence in whatever he does, leaving others to decide whether he is working or playing. To him, he is always doing both. -Lao Tzu
+
+* Zingerman's vision is 7 pages long
+* Visioning isn't about locking down, it's about letting our desires out
+* Go really wild and aggressive in your first draft
+* If you get stuck, you can start figuring out what you _don't_ want
+* Divine it, don't try to build it intellectually
+* The struggle is to dream, but stay present enough to write down your insights
+* Write narrative prose, not bullet points
+
+Abraham Maslow was asking his students what they would do to become great psychologists. They were uncomfortable with the question.
+
+>You must have wanted to be a first-class psychologist, meaning the best, the very best you are capable of. If you deliberately plan to be less than you are capable of being, then I warn you that you'll be deeply unhappy for the rest of your life. You will be evading your capacities, your own possibilities.
+
+### Ingredients for effective visioning
+
+* Belief in the process
+* Your gut
+* Some time (~half an hour?)
+* Willingness to make yourself vulnerable
+* Readiness to do something great
+* You've gotta wanna
+* The willingness to stick with the process
+
+### Process
+
+1. You're writing about your life
+2. Pick a timeframe- 3-10 years out from now
+3. Put together a list of "prouds" to get yourself in a positive mindset. This can include facts and feelings.
+4. Write a first draft.
+  * Go big, from the heart, with passion
+  * Get in the future- write these things as if they've already happened
+  * Go quickly, don't edit
+  * Use a "hot pen"- don't stop for 30 minutes
+  * Get personal- use adjectives, names, places, tastes, smells that mean something to you
+  * Open with the format, "It's (target date), and my life has become exactly what I want it to be."
+5. Review and redraft. Set it aside for a few days and come back to it.
+6. Get input from people you respect
+7. Start living the vision
+
+## Making the Most of Our Lives
+
+Open book finance is based on the belief that most of the people playing the game of business don't know the rules of the game, rarely know the "score", have no understanding of how their "team" is doing, and even if their team wins have little idea what they might have personally done to affect the outcome. They come up with bad stories for why things happen, and measure success incorrectly.
+
+>The system makes its morons, and then despises them for their ineptitude.
+
+2. **Successful people engage in compelling activities**. They are passionate about what they do, they do unusual things, and that makes other people feel interested in engaging in them too. They have a grounded, calming energy that others want to emulate. You're continually trying to re-earn trust and respect. When you compete against others, no one wants to help you; when you compete against yourself, everyone wants to help you. Your values will ground against conflicting advice.
+3. **Without good finances, you fail**. Generate enough money for the things you want to do. Define what financial success means to you.
+4. **People do their best work when they're part of a really great organization**. Our thoughts shape our spaces, and our spaces return the favor. Surround yourself with great people, and you'll find it much easier to be great yourself. Positive energy will help you stay positive
+5. **If you want to be successful, start with a service mindset**. Giving makes you feel better. The courtesy and respect with which we treat ourselves and those around us is the cap on our ability to lead and succeed. Internal rudeness translates to others through vibrational energy as disrespect and dissonance.
+6. **Be clear about expectations and give yourself the tools to help meet them**. Learning helps you recreate yourself. Learn how you are, learn how to get where you want to go. Manage your energy effectively.
+7. **Successful people do the things that others know they should... but generally don't**. Practice more. Develop internal discipline. Picking up stray napkins won't guarantee you success, but every successful person does something like that.
+8. **To get to greatness you've got to keep getting better all the time**. Continuous improvement. Everyone else is getting better; if you aren't, you're getting worse by contrast.
+9. **Success means you get better problems**. Problems never go away; successful, rich, whatever people still have problems. They've just put themselves in a position where they have problems they like more. Some of this is a matter of perspective, too. Good problems energize, bad problems enervate.
+10. **Whatever your strengths are, they will likely lead straight to your weaknesses**. Virtues carried to extremes become vices. High standards lead to impatience. Your dark shadow is what you hate in yourself.
+11. **It generally takes a lot longer to make something great happen than people think**. For a business, 2 years to equillibrium, 4 years to be good, 6 years to start going for greatness, 8 years to have a shot at getting there. 10,000 hours theory.
+12. **Successful people are appreciative, laugh more, and have more fun**. Assholes can be successful by strip-mining their spirit and those of others, but it's surface-level and never sustainable. Purpose and laughter go together. Optimists believe their problems are temporary, changeable, and local. Try to get what you want in life, but make sure to also enjoy it.
+
+## Five Characteristics of Constructive, Sustainable Systems Design
+
+* Assist people in becoming and being themselves
+* Ensure that everyone who's supposed to be on the same page is clear on what that page looks like
+* Constructively push each of us to be creative and think for ourselves within an agreed-upon framework of vision and values
+* Allow the people who are doing the work to influence and help design the process of which they're a part
+* Encourage great results for all involved in a sustainasble and supportive way
+
+### Three Steps to Great Service
+
+1. Find out what the customer wants
+  * Eye contact and smile at 10 feet, greet at 4
+2. Get it for them accurately, politely, and enthusiastically
+3. Go the extra mile
+
+In your personal life:
+
+1. Have a vision, smile when you see yourself, live mindfully.
+2. Follow through on your commitments and treat yourself with dignity.
+3. Find small, unexpected ways to enhace the quality of your days. List things that you love doing. Try to reward yourself with them on a regular schedule.
+
+### Five Steps to Effectively Handling a Complaint
+
+1. Acknowledge what the customer is saying
+2. Apologize
+3. Make things right
+4. Thank them for complaining
+5. Write down the experience
+
+In your personal life:
+
+1. Accept yourself as you are and own your feelings
+2. Give yourself the benefit of the doubt instead of berating yourself
+3. While still living in the moment, do what you need to do to be at peace in an ethically sound way
+4. Accept that the problems the world presents you with come for a reason and provide opportunities to learn
+5. Journal to transcribe what you've learned
