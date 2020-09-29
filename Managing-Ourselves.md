@@ -299,3 +299,109 @@ In your personal life:
 3. While still living in the moment, do what you need to do to be at peace in an ethically sound way
 4. Accept that the problems the world presents you with come for a reason and provide opportunities to learn
 5. Journal to transcribe what you've learned
+
+## Time Management for Lapsed Anarchists
+
+### Historical Perspective on Time
+
+* For most of history, all that mattered was days and the rough position of the sun. People had a general sense of morning and evening, moon cycles, harvesting cycles, etc. There was little use for tracking minutes.
+* Clocks appear in the middle east in the 8th and 9th centuries. China had water clocks in the 11th century, and Arabs developed mercury clocks in the 13th. All clocks were highly inaccurate until the pendulum clock in the 17th century.
+* Minutes showed up in the 16th century
+* "Afternoon" didn't show up until the 19th century
+* School started at sunrise
+* Peasants today will still measure distance with time (2 cigarettes, 3 rice cookings)
+* The concept of selling one's time came out of industrialization. Wristwatches made it easy to measure time, factory managers traded whips and weapons for clocks. As slaves worldwide were freed, they sold their time to make ends meet.
+* This was exacerbated by 19th century morality and the sin of "wasting time." Punctuality became exalted as the highest virtue in schools.
+* Time is neutral, but we charge it with assumptions- 9-5 jobs, day shift vs. night shift, working Sunday is worse than working Monday, which days are holidays. This is another form of control.
+
+Machines reduce unnecessary labor, mechanical time makes it easier to coordinate. Neither should dominate men's lives as they have. We can't change time, but time is very constant and we can change our expectations of it. Don't complain about getting older, be grateful you get to.
+
+### Three Kinds of Time
+
+* Cosmic Time: A circle, sun rising and setting, seasons coming and going.
+* Historical Time: A line, years coming and going. Unique and unrepeatable, visitable only in memory.
+* Existential Time: A point, moments that feel like eternities. It can't be externally measured. Creative acts take place in existential time.
+
+A rich life means creating and maximizing your existential time. Mindfulness helps you stay there longer, by being present.
+
+### Devote Meaningful Time to Time
+
+If you just treat your relationship with time as unimportant, it probably won't be good. Take time to reflect on what your actions have attained. Have you been spending your time well? What do you need to erase from your to-do list to give yourself a good shot at what you still need want to do? Is there anything you need to add to the list?
+
+### Draft a Positive Vision of the Future
+
+When your relationship to time is as close to ideal as possible, what will it look like?
+
+1. Write down all the positive supports you have in your life that will help make your relationship with time a rewarding one.
+2. Pick a time frameframe (a year or two in the future). Write with a hot pen in the present tense.
+
+Talk about where you feel tension with time. Acknowledge your limitations with it. Talk about what you want your time to get you. What do you not want to spend time doing? Take ownership of your choices with time- watch your language about what you "have" to do. Demonstrate your respect for time, not your dominance over it.
+
+Try doing this for a day, or a week.
+
+### Make the Most of Every Minute
+
+This doesn't mean cram every minute as full as possible- just that you should be happy with how you spend your time. Time is a non-renewable resource. Misappropriating a little here and there won't hurt too much, but you can do better than spend years on things you don't care about.
+
+How much time (proportionally) do you spend each week working in your department, on your department, and on yourself? Most people shortchange themselves. Try to find ways to do all 3 at the same time.
+
+### Be Appreciative-- Make Every Day a Holiday
+
+Treat every day as special, and try to bring out the best in it. How can you be a kid on Christmas morning? Appreciate your people every day.
+
+* End meetings with appreciations
+* 4 parts praise to 1 part criticism
+* Say thanks whenever you can
+* Write thank you notes
+* When in doubt or distress, Stop, Breathe, Appreciate
+
+### 15 Tips for making better use of your time
+
+1. Get organized
+  * When you write stuff down, you can let it go.
+  * See where you stand, where you've been, where you're going
+  * Be careful of thinking that things that look organized are efficient
+2. Budget your time
+  * Make sure you're spending your time the way you want to
+3. Write effective to-do lists
+  * Separate long from short term. Break long-term stuff into tasks that you can do today
+  * Keep "follow up" lists to remind you to follow up on stuff you passed to other people
+  * Note things that have lingered for a long time
+4. Just do it- the quicker you get to something, the less time it takes
+5. Tackle the tough stuff first
+  * Free your mind for more interesting things
+6. Move forward mindfully, not carelessly
+  * Keep your pace steady and sustainable
+  * Be mindful of your feelings
+7. Make it easy to maximize your time
+  * Keep things with you that you can work on in off minutes (books, notebooks)
+8. Make your meetings as effective as possible
+  * Agendas in advance
+  * Get clear on objectives up front
+  * Assign homework in advance
+  * Clarify roles
+  * Document specific commitments made during the meeting (so you don't waste time trying to remember them later)
+    * Follow up on these
+  * End with appreciations
+  * If the meeting is with a fair number of people, it should have an hour of planning in it
+9. Don't let perfectionism slow you down
+  * Drive for long-term perfectionism
+  * Perfectionism isn't a quest for the best- it's a pursuit of the worst in yourself, that you're not good enough
+10. Remember that poor quality will cost you
+  * 55/05 rule- open 5 minutes early, close 5 minutes late. In service, it's not actual accuracy that matters, it's the customer's perception. Their clocks might not match yours.
+11. Honor your commitments
+  * Keep track of your own commitment success rate (similar to "on-time deliveries", etc.)
+12. Hold others--courteously and considerately--to their commitments
+  * Don't enable
+13. Learn to say no
+  * But don't be an obstructionist
+14. Avoid time-wasters
+  * Find productive reasons to get away from them
+15. Finish up by putting things in writing
+  * It helps clear up misunderstandings
+16. Plan for the unexpected
+  * Have lots of padding in your day for headroom
+
+Live every day as if you have a couple of years left to live.
+
+Hourly pay is awful, but enshrined in law. The law says you need to pay people for anything "work-related", but in a holistic approach _everything_ is work-related. You're also not allowed to pay line-level folks salary.
