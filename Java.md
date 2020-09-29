@@ -186,3 +186,4 @@ Ways to crash the JVM:
 * What are streams?
 * What are checked exceptions, and why do Java devs hate them so much?
 * How do annotations work?
+* What is a bean?
