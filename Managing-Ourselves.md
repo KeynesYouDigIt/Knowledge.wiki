@@ -405,3 +405,29 @@ Treat every day as special, and try to bring out the best in it. How can you be 
 Live every day as if you have a couple of years left to live.
 
 Hourly pay is awful, but enshrined in law. The law says you need to pay people for anything "work-related", but in a holistic approach _everything_ is work-related. You're also not allowed to pay line-level folks salary.
+
+## Thinking About Thinking
+
+* Writing quickly without filtering engages your creativity. Writing isn't transcribing your existing thoughts, it _is_ a way to think. You stumble across previously unrecognized connections and patterns.
+* Capitalism and anarchism don't seem related, but they're both fundamentally about the same kind of freedom. You only stumble across this connection with a sincere interest in both. Reengaging with old favorites with a new context allows you to see different things.
+* If you want to create an anarcho-capitalist organization, you need to manage your brain in an anarcho-capitalist way as well. How positive or critical you are permeates all your interactions and becomes the character of yourself and your organization. Your thoughts, actions, and desires need to be congruent. Being "half here, half there" will kill you after a while.
+* Write out what you want your organizational culture to be, and see how those qualities do or don't relate to the way you think or operate in other ways.
+* It's not enough to set a goal, you need to craft a vision and bond with it, create an identity with it.
+* Transformation takes a lot of time and practice
+* You can also create a negative identity
+* How can you build more opportunities to be positive in your life?
+* The "Losada ratio": Businesses with a > 2.9:1 ratio for positive:negative statements do well, those with lower ratios do poorly. 5:1 is needed for a loving relationship. (disputed)
+* Welcome new ideas openly- you might be leaving intellectual money on the table
+* You can indulge in a weird intellectual fantasy without being committed to action
+* "If you've been out of contact with your imagination, you will have to be patient and clever to lure it back." It's a frightened child that's been told no too many times.
+* It's easy to impose a hierarchy on things that don't require them. The 4 levels of the conscious/competent grid aren't better or worse- consciously competent puts you in a better place to actively learn new things, unconsciously competent frees you up to do other things. But it's easy to think of them as a hierarchy. They all have a positive place in the process.
+* Individual thinking in a group setting is not the same as groupthink- you're creating a fertile ground for your ideas to flourish. Build a constructive community to grow with.
+* If you get a good idea from someone else (or them from you), that doesn't diminish you. It's not zero-sum.
+* "The most effective people are those who can 'hold' their vision while remaining committed to seeing current reality clearly."
+* Diversity exposes you to more ideas- aim for shared values
+* If you never act on your intuition, you have no data with which to evaluate which intuitions are good or not
+* Before someone's work or words can inspire you, you have to be ready to be inspired
+
+> "Anarchism's goal is the freest possible expression of all the latent powers of the individual, which is only possible in a state of society where man is free to choose the mode of work, the conditions of work, and the freedom to work. One to whom the making of a table, the building of a house, or the tilling of the soil, is what the painting is to the artist and the discovery to the scientist-- the result of inspiration, of intense longing, and deep interest in work as a creative force." --Emma Goldman
+
+^^ Swap out "Anarchism" for "Capitalism", and it still works.
