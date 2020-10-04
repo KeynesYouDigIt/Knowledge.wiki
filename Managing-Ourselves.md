@@ -431,3 +431,123 @@ Hourly pay is awful, but enshrined in law. The law says you need to pay people f
 > "Anarchism's goal is the freest possible expression of all the latent powers of the individual, which is only possible in a state of society where man is free to choose the mode of work, the conditions of work, and the freedom to work. One to whom the making of a table, the building of a house, or the tilling of the soil, is what the painting is to the artist and the discovery to the scientist-- the result of inspiration, of intense longing, and deep interest in work as a creative force." --Emma Goldman
 
 ^^ Swap out "Anarchism" for "Capitalism", and it still works.
+
+## Creating Creativity
+
+### Connections, missed and made, and a quick look at the contemporary creativity crisis
+
+#### Connecting compliments
+
+#### Calling for creativity
+
+#### Why good work creates a creative culture
+
+#### Everyone is creative
+
+#### Unconsciously competent creativity
+
+#### How hierarchical thinking hurts creativity
+
+#### Anarchist insight
+
+#### Intellectual and emotional atrophy: The antithesis of anarchist creativity?
+
+### Restoring the spirit: Keys to creating an environment conducive to creativity
+
+#### Get around creative people
+
+#### Live the natural laws of business and life
+
+#### Why startups are so conducive to creativity
+
+#### Share lots of information within your organization
+
+#### Bring in lots of information from the outside
+
+#### Systemically and culturally support connection
+
+#### Creative acts and innovation-- Forward, sideways, and back
+
+##### Creativity that moves forward
+
+##### Creativity that shifts sideway
+
+##### Creativity in reverse
+
+#### Push down and turn
+
+#### Building change and innovation, one patient, thoughtful, creative layer at a time
+
+#### Think differently
+
+#### Cultivate the "Crazy"-- Think like an anarchist
+
+#### Teaching staff to break the rules
+
+#### Make solitude part of your routine
+
+#### Act really confident (or constructively crazy)
+
+#### If you want to write
+
+#### Take notes
+
+#### The theory of relevantivity
+
+#### Sound systems and structure yield creativity
+
+#### Time for hunching season? Getting good at gathering gut feelings
+
+#### Consider problem swaps
+
+#### Get in, and out, of context
+
+#### Quit worrying!
+
+#### Pairing the productive use of stress with high performance
+
+#### Open your mind to connection
+
+#### Don't focus (too much)
+
+#### Brainstorming, Zingerman's style
+
+#### Get emotional
+
+#### Be patient: Intuitive insights and ideas take time to play out
+
+#### Do it: From insight to implementation
+
+#### Thinking about implementation
+
+#### Go wild-- Fill in your own way to get creative!
+
+#### Two reasons why we had no recipe for creativity, and one reason why I don't want one
+
+##### You can't force it
+
+##### The more often you make something, the less you need a recipe
+
+##### Plus, even if you had a recipe, it won't really work
+
+### Transforming the Ecosystem of Business?
+
+#### Altering our own ecosystem
+
+#### The big-time benefit of ZingTrain
+
+#### Why community giving trumps corporate profit in pushing creativity
+
+#### Conclusion: A quick look at leaders and creativity
+
+### List of things to do to increase creativity
+
+* Brainstorm
+* Read something new
+* Read something old
+* Run, walk, row
+* Listen to new music, go to a poetry reading, admire amazing art
+* Travel, either in person or online
+* Open up your meetings
+* Move
+* Reflect
