@@ -434,109 +434,83 @@ Hourly pay is awful, but enshrined in law. The law says you need to pay people f
 
 ## Creating Creativity
 
-### Connections, missed and made, and a quick look at the contemporary creativity crisis
+* Creativity can come from finding the common theme between two seemingly unrelated things
+* It's not about having a formula, or setting aside time to be creative, or teaching classes about it, or having a specialist.
+* Doing a "good job" means following orders correctly. Doing "good work" is enjoying what you do and feeling fulfilled and rewarded by it. You can't help but do good work in this environment.
+* Everyone starts creative and then gets the creativity trained out of them.
+* "Anarchism is the spirit of youth against outworn tradition."
 
-#### Connecting compliments
+#### Traditional business the opposite of creative
 
-#### Calling for creativity
+* The stages of competency operate in reverse with creativity- you start unconsciously competent and grow into being unconsciously uncompetent.
+* Old-school organizations tend to isolate creativity to departments, and expect everyone else to implement the ideas the elites come up with. These kinds of organizations filter out a lot of experience and insights from the front-lines, so they work with pretty limited real-world data.
+* The role of a creative leader isn't to have all the ideas, it's to create an environment where everyone can have ideas and feel like they're valued
+* If ideas are your business, you can't afford to condemn the people in your organization to be machines programmed by someone else
+* You can't play it safe for a decade and then suddenly demand creativity out of everyone
+* The creative muscle atrophies if not used
 
-#### Why good work creates a creative culture
+### How to be creative
 
-#### Everyone is creative
-
-#### Unconsciously competent creativity
-
-#### How hierarchical thinking hurts creativity
-
-#### Anarchist insight
-
-#### Intellectual and emotional atrophy: The antithesis of anarchist creativity?
-
-### Restoring the spirit: Keys to creating an environment conducive to creativity
-
-#### Get around creative people
-
-#### Live the natural laws of business and life
-
-#### Why startups are so conducive to creativity
-
-#### Share lots of information within your organization
-
-#### Bring in lots of information from the outside
-
-#### Systemically and culturally support connection
-
-#### Creative acts and innovation-- Forward, sideways, and back
-
-##### Creativity that moves forward
-
-##### Creativity that shifts sideway
-
-##### Creativity in reverse
-
-#### Push down and turn
-
-#### Building change and innovation, one patient, thoughtful, creative layer at a time
-
-#### Think differently
-
-#### Cultivate the "Crazy"-- Think like an anarchist
-
-#### Teaching staff to break the rules
-
-#### Make solitude part of your routine
-
-#### Act really confident (or constructively crazy)
-
-#### If you want to write
-
-#### Take notes
-
-#### The theory of relevantivity
-
-#### Sound systems and structure yield creativity
-
-#### Time for hunching season? Getting good at gathering gut feelings
-
-#### Consider problem swaps
-
-#### Get in, and out, of context
-
-#### Quit worrying!
-
-#### Pairing the productive use of stress with high performance
-
-#### Open your mind to connection
-
-#### Don't focus (too much)
-
-#### Brainstorming, Zingerman's style
-
-#### Get emotional
-
-#### Be patient: Intuitive insights and ideas take time to play out
-
-#### Do it: From insight to implementation
-
-#### Thinking about implementation
-
-#### Go wild-- Fill in your own way to get creative!
-
-#### Two reasons why we had no recipe for creativity, and one reason why I don't want one
-
-##### You can't force it
-
-##### The more often you make something, the less you need a recipe
-
-##### Plus, even if you had a recipe, it won't really work
+1. Get around creative people, be a part of a creative ecosystem
+2. Live the natural laws of business and life- living in sync makes you h happier, and happier people are more creative
+3. Share lots of information within your organization
+  * Most organizations safeguard information- walls, patents, DRM, silos
+  * Sharing encourages insight
+  * Encourage everyone to pick up a "+1"- an extra area of responsibility in the organization
+4. Bring in lots of information from the outside
+  * Industry benchmarking
+  * Traveling
+  * Reading
+5. Systemically and culturally support connection
+  * You need the capacity to make new connections with as many elements as possible, and promote a randomizing element to encourage collisions with as many elements in the system as possible
+  * A meeting with the general manager and the new kid is more likely to yield creative output than a meeting of the same 6 managers who talk to each other every week
+  * Everything new is usually just an added layer on top of the last innovation
+6. Think differently
+  * You can't just do what someone else is doing
+  * Be first or last in a market, but don't get stranded in the middle
+7. Cultivate the "Crazy"-- Think like an anarchist
+  * The extreme thing is generally the true thing
+  * Whether something is practical has to do with whether it can sustain itself, not whether it can sustain the old guard
+8. Make solitude part of your routine
+  * Groups help you work out thoughts, get new insights, and revise
+  * Solitude helps you generate ideas
+  * Alternate between the two
+9. Act really confident (or constructively crazy)
+  * You probably won't get the support you need right away, especially if you're on-track
+  * Cultivate self-esteem and confidence to get you through this part
+  * Impassioned energy dies out of us young because we replace it with dry obligation
+10. Take notes
+  * "Commonplacing" is the practice of writing down all your ideas in the moment so that you can later examine them fresh and possibly connect them to something else
+11. Sound systems and structure yield creativity
+  * Anarchists are opposed to externally imposed structures
+  * Build structures that encourage people to bring their creative selves to the fore- and empower those people to change those structures as needed
+  * Systems (like "5 steps to handling a complaint") never give you an answer, and they require you to think. They just tap into tried-and-true wisdom and get you in the ballpark.
+  * Come up with these structures for yourself in your life
+12. Consider problem swaps
+  * It's often easier to tell what someone else should be doing than to solve your own problems, so trade places with them
+13. Get in, and out, of context- put yourself in different roles and circumstances
+14. Quit worrying! - You create stress and pressure to make dumb decisions prematurely to end the stress
+15. Pairing the productive use of stress with high performance
+  * Pinching the garden hose
+  * Stay in the zone of proximal development
+16. Open your mind to connection- Innovation is really recombination
+17. Don't focus (too much)
+  * Deep focus reduces the odds of making creative connections
+  * Take long showers, walks, running, rowing, etc. to let your mind wander
+18. Get emotional- People get creative when they're feeling emotionally charged (positive or negative)
+19. Be patient: Intuitive insights and ideas take time to play out
+20. Do it: From insight to implementation
+  * Unimplemented ideas have little value, don't just be a day-dreamer
+  * Where in the process of bringing a new idea to life do you get the most and least energy from? Be mindful of that, and partner with people who can help boost you in low periods
+21. Go wild-- Fill in your own way to get creative!
 
 ### Transforming the Ecosystem of Business?
 
-#### Altering our own ecosystem
-
-#### The big-time benefit of ZingTrain
-
-#### Why community giving trumps corporate profit in pushing creativity
+* Because of the theory of relevantivity, when you change yourself, you change your ecosystem too
+* There are good ideas, and ideas that make it easier to have more good ideas
+* Creativity isn't profit-driven, it comes straight from your soul
+* Collaborative innovations created for communities have been more impactful than any other type
+* People with learned helplessness just take pain and make no attempt to escape
 
 #### Conclusion: A quick look at leaders and creativity
 
@@ -551,3 +525,57 @@ Hourly pay is awful, but enshrined in law. The law says you need to pay people f
 * Open up your meetings
 * Move
 * Reflect
+
+#### Why startups are so conducive to creativity
+
+* It's only as we gain success and grow and then start to separate staff into areas of specialty where people become bonded to the status quo that creativity so often starts to erode.
+
+#### Creative acts and innovation-- Forward, sideways, and back
+
+* Creativity that moves forward (eg. technology)
+* Creativity that shifts sideway (eg. insights from other cultures and industries)
+* Creativity in reverse (eg. rediscovering old methods)
+* Figure out something that might work for your organization, and adapt it to your circumstances
+
+#### Teaching staff to break the rules
+
+Zingerman's has 4 exceptions:
+
+* Don't come to work in a chemically altered state
+* Never be rude to a coworker or guest
+* Don't steal
+* Don't be rude to the food
+
+Outside of that, staff is encouraged to break the rules.
+
+#### The theory of relevantivity
+
+* Everything is connected to everything else
+
+#### Brainstorming, Zingerman's style
+
+Brainstorming isn't supposed to generate solutions. It's supposed to:
+
+* Get people engaged
+* Get people's brains moving
+
+Rules:
+
+* Initiator picks a topic
+* Pick a time-frame (3-15 minutes)
+* Quantity counts more than quality
+* Get someone to transcribe the storm
+* No judging
+* Work silently for a couple of minutes before working out loud
+* Piggybacking and repetition are encouraged
+* Spelling doesn't count
+* The time-keeper announces when time is up
+* The finished list is given to the initiator to do whatever they want with it
+
+#### Two reasons why we had no recipe for creativity, and one reason why I don't want one
+
+* You can't force it, you can only increase the odds of it happening
+* The more often you make something, the less you need a recipe
+  * How often something shows up in a cookbook is inversely related to how common it was in kitchens of the era
+  * In highly-regulated controlled environments wild mushrooms are likely to be plowed under before they ruin the cash crop
+* Plus, even if you had a recipe, it won't really work- the more you focus on a problem and whether or not you're creative, the lower your creativity is going to be
