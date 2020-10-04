@@ -512,8 +512,6 @@ Hourly pay is awful, but enshrined in law. The law says you need to pay people f
 * Collaborative innovations created for communities have been more impactful than any other type
 * People with learned helplessness just take pain and make no attempt to escape
 
-#### Conclusion: A quick look at leaders and creativity
-
 ### List of things to do to increase creativity
 
 * Brainstorm
