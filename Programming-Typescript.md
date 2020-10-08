@@ -342,7 +342,75 @@ class APIPayload {
 }
 ```
 
+### Factory Pattern
+
+* Union types increase safety
+
+```ts
+let Shoe {
+  create(type: 'boot' | 'sneaker' | 'dress'): Shoe {
+    switch(type){
+      case 'boot': return new Boot
+      case 'sneaker: return new Sneaker
+      case 'dress: return new DressShoe
+    }
+  }
+}
+```
+
+### Builder Pattern
+
+```ts
+class RequestBuilder {
+  private url: string | null = null
+  private data: object | null = null
+
+  setURL(url: string): this {
+    this.url = url
+    return this
+  }
+  setData(data: object): this {
+    this.data = data
+    return this
+  }
+}
+
+new RequestBuilder()
+  .setUrl("google.com")
+  .setData({})
+```
+
 ## Advanced Types
+
+* If something is a subtype, you can use it anywhere the supertype is required
+  * `never` is a subtype of everything, and a supertype of nothing
+  * `any` is a subtype of everything
+* Figuring out this relationship is trickier once generics get involved.
+
+For purposes of the book:
+
+* `A <: B` means "A is a B or a subtype"
+* `A >: B` means "A is a B or a supertype"
+
+4 types of variance:
+
+* Invariance: You want exactly a `T`
+* Covariance: You want `<:` a `T`
+* Contravariance: You want `>:` a `T`
+* Bivariance: You want either `>:` or `<:` a `T`
+
+Typescript always expects you to use types that are the same or subtypes of the ones you declare ("covariance"), except function parameters, which expect the same or supertypes of what you declare ("contravariance").
+
+### Function Variance
+
+A function is a subtype of another function if:
+
+* Same or lower arity
+* Its `this` type isn't specified or is `>:`
+* Each of its parameters are `>:`
+* Its return type is `<:`
+
+The reason the parameters need to be _broader_ for it to be subtype is that if you're going to swap the subtype function anywhere a supertype function is expected, you can't have things in the function that the supertype might be able to pass in.
 
 ## Handling Errors
 
