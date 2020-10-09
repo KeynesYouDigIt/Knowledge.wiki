@@ -412,6 +412,158 @@ A function is a subtype of another function if:
 
 The reason the parameters need to be _broader_ for it to be subtype is that if you're going to swap the subtype function anywhere a supertype function is expected, you can't have things in the function that the supertype might be able to pass in.
 
+### Assignability
+
+For non-enums, something is assignable if it's `<:`, or the type is `any`. For enums, something is assignable if it's in the enum, or if it's a number and one of the members of the enum is a number. This is kind of dangerous, so enums are best avoided.
+
+### Type Widening
+
+If you use `const`, the type is the literal value. If you use `let`, it's the base type for the value. You can explitly annotate to narrow it. Reassigning a type from `const` to `let` widens it. `null` and `undefined` are widened to `any`, but given definite types when they leave the scope (like by invoking a function). You can opt out of type widening (recursively!) with `as const`.
+
+```ts
+let a = 1 // number
+const b = 1 // 1
+let c: 1 | 2 = 1 // 1 | 2
+let d = { a: { b: "c" }} as const // { readonly a: { readonly b: "c" }}
+```
+
+### Excess Property Checking
+
+TS will catch if you add a property to an object that wasn't on the type.
+
+### Refinement
+
+TS does "flow-based type inference", which means it follows the logic of your app and narrows things like union types to their specific types.
+
+#### Discriminated Unions
+
+Flow-based type inference will pick out specific types, but has limits to its logic:
+
+```ts
+type a = {a: number, b: string}
+type b = {a: array, b: boolean}
+type aOrB = a | b
+
+function (someparameter: aOrB){
+  if (typeof someParameter.a === "number"){
+    someParameter.a // number
+    someParameter.b // string | boolean, uh oh
+  }
+}
+```
+
+To fix this, add an extra artificial property that discriminates between them:
+
+```ts
+type a = {type: "a", a: number, b: string}
+type b = {type: "b", a: array, b: boolean}
+type aOrB = a | b
+
+function (someparameter: aOrB){
+  if (someParameter.type == "a"){
+    someParameter.a // number
+    someParameter.b // string
+  }
+}
+```
+
+### Totality
+
+Also called "exhaustiveness checking." TypeScript checks for unhandled cases and code paths that don't return values.
+
+### Keying In Operator
+
+Pull out types from (for example), an API response:
+
+```ts
+type Owner = {
+  name: "Kyle",
+  dogs: [{
+    name: "Bixby",
+    breed: "Chow"
+  }]
+}
+
+type Dogs = Owner["dogs"]
+type Dog = Owner["dogs"][number] // Keys into an array
+```
+
+Dot notation doesn't work for this.
+
+### `keyof` Operator
+
+Make a union of all of an object's keys:
+
+```ts
+type someObject = {
+  a: 1,
+  b: 2,
+}
+
+type someObjectKeys = keyof someObject // "a" | "b"
+```
+
+### Mapped Types
+
+These allow you to map through the keys of an object and transform their types:
+
+```ts
+type Readonly<T> = {
+  readonly [K in keyof T]: T[P]
+}
+
+type ReadOnlyDog = Readonly<Dog>
+```
+
+#### Record Types
+
+These allow you to type keys and all values, for things like dictionary lookups.
+
+```ts
+type ProductID = string
+type AvailabilityTypes = 'sold_out' | 'in_stock' | 'pre_order'
+
+interface Availability {
+  availability: AvailabilityTypes
+  amount: number
+}
+
+const store: Record<ProductID, Availability> = {
+  '0d3d8fhd': { availability: 'in_stock', amount: 23 },
+  '0ea43bed': { availability: 'sold_out', amount: 0 },
+  '6ea7fa3c': { availability: 'sold_out', amount: 0 },
+}
+```
+
+#### Other mapped types
+
+* `Partial<Object>` - Makes every field optional
+* `Required<Object>` - Makes every field required
+* `Readonly<Object>` - Makes every field read only
+* `Pick<Object, Keys>` - Returns a subtype of the object with only the given keys
+
+### Companion Objects
+
+Since types and variables have different namespaces, you can name an object and a type the same thing. It also lets you import then both at the same time:
+
+```ts
+// Currency.ts
+
+type Currency = {}
+class Currency extends Currency {
+  static exchange(){}
+}
+
+export Currency Currency
+
+// App.ts
+
+import { Currency } from "./Currency"
+
+const someMoney: Currency = {}
+const exchangedCurrency = Currency.exchange("USD")
+```
+
 ## Handling Errors
 
 ## Asynchronus Programming, Concurrency, and Parallelism
