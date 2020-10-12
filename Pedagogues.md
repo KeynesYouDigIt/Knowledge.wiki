@@ -1,0 +1,7 @@
+* [John Dewey](https://en.wikipedia.org/wiki/John_Dewey)
+* [Jean Piaget](https://en.wikipedia.org/wiki/Jean_Piaget)
+* [Maria Montessori](https://en.wikipedia.org/wiki/Maria_Montessori)
+* [David Kolb](https://en.wikipedia.org/wiki/David_A._Kolb)
+* [Madeline Cheek Hunter](https://en.wikipedia.org/wiki/Madeline_Cheek_Hunter)
+* [Georgi Lozanov](https://en.wikipedia.org/wiki/Georgi_Lozanov)
+* [Howard Gardner](https://en.wikipedia.org/wiki/Howard_Gardner)

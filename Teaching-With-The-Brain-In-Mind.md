@@ -1,0 +1,104 @@
+* Kids spend 13,000 hours in front of teachers from K-12
+
+Recent neuroscience discoveries relevant to the classroom:
+
+* The brain grows new neurons which are tightly corelated with memory, and this process can be regulated
+* There is no stable baseline for stress. Most of the body's system return to healthy levels after trauma (homeostasis)- under extended periods of stress, your body just develops a new, less healthy baseline.
+* Emotional state and cognition are related
+* Exercise is strongly correlated with increased brain mass, better cognition, mood regulation, and new cell growth
+
+## Meet Your Amazing Brain
+
+### The Raw Material
+
+* Cerebral cortex is about a thick as an orange peels, folds maximize surface area.
+* Neurons have multiple inputs (dendrites) and one output (axon)
+* Glial cells carry nutrients, speed repair, provide myelin, help build new neurons, form their own communication network
+* Humans have large amounts of uncommitted cortex, which means lots of potential for learning
+
+Lobes:
+
+* Occipital: Vision
+* Temporal: Hearing, memory, language
+* Frontal: Purposeful activities: Creativity, problem solving, planning, short-term memory
+* Parietal: Processing higher sensory and language
+
+Connecting occipital + temporal = being able to visualize what you hear
+
+Middle brain parts (limbic system):
+
+* Hippocampus
+* Thalamus
+* Hypothalamus
+* Cingulate
+* Basal Ganglia
+* Fornix
+* Striatum
+* Amygdala
+
+Joseph LeDoux (1996) contends that there is no "limbic system", just individual processing centers.
+
+### Adaptability: The Constantly Changing Brain
+
+* Brains don't start small, get big, stay the same, and then decline when you get old
+* Environment can literally change your genes, which changes everything else about your life- even the most frustrating students can improve
+* Your brain is constantly respecializing- rehearsal reallocates parts of your brain to make it more efficient
+* Stress inhibits growth, exercise encourages it
+
+### Integration: How Brain Structures Cooperate and Compete
+
+* Brains are integrated by:
+  * Neurons
+  * Send messages through glial cells
+  * Blood stream:
+    * Neurotransmitters: Serotonin, dopamine, acetylchoine
+    * Neuromodulators: Cortisol, adrenaline
+  * Immune system
+  * Neuropeptides
+* Hemispheres communicate through a nerve bundle called the corpus collosum
+* The hemispheres have different functions, but there is no "logical" or "creative" hemisphere. Both of those are very complex things that use the whole brain.
+  * Right is usually as a whole, random order, within a spatial context
+  * Left is usually in parts, sequenced, using language and text
+  * Activities like music can migrate with experience- beginners mostly process on the right, experts mostly process on the left
+
+#### Competition
+
+Whichever activities:
+
+  * Occur first
+  * Happening most frequently 
+  * Are most coherent
+
+Will get more brain real estate.
+
+### Sophistication: How the Brain Learns
+
+1. Input comes from senses or is activated by thinking about a memory
+  a. Buffered for 5-20 seconds in short-term memory, in the frontal lobes
+2. Routing
+  a. Information is routed to the thalamus for initial processing
+  b. Simultaneously, the information is routed to the appropriate cortex for further processing
+  c. Simultaneously, the information is routed to the appropriate subcortical structures (like the amygdala)
+    iii. If the situation is an emergency, the amygdala hijacks everything
+3. Information is sent to the hippocampus for more subtle evaluation, and is held over time
+  a. Over time, the hippocampus organizes and distributes memories with the appropriate cortexes for long-term storage
+
+### The Mechanics of Learning
+
+* As neurons fire together more frequently, it takes less energy and inital stimulus to make them fire (long-term potentiation, Hebb's law)
+  * Long-term depression means that something _shouldn't_ have fired, and requires more energy to make something fire. This happens when you make a mistake and learn from it.
+  * Learning involves both exciting and inhibiting neurons
+* Information flow in the cortex is always bidirectional- the neurons talk back to each other for things like error-correction
+* Electrical activity triggers chemical activity in a synapse, which turns back into electrical activity on the other side
+* An excited synapse excites other nearby synapses- one firing makes the others fire too
+* An individual neuron may be connected to tens of thousands of others through synapses
+* There's no causal relationship between number of neurons and learning or intelligence.
+* Even when learning is stored correctly, it needs the correct "state activation" and chemical mix for retrieval. Being calm will increase learning and recall.
+
+Learning takes place when:
+
+* Existing neural connections are strengthened, weakened, or reprogrammed to new neurons
+* Synapses are eliminated through competition and pruning
+* New connections are built (synaptogenesis), which is new learning
+* Retention of exuberant connections: Connections that should be eliminated aren't due to trauma, drug use
+* Compensatory reorganization: When something gets traumatized, your brain may migrate it to an unusual area of the brain
