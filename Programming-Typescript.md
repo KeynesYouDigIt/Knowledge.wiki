@@ -564,6 +564,141 @@ const someMoney: Currency = {}
 const exchangedCurrency = Currency.exchange("USD")
 ```
 
+### Improving Type Inference for Tuples
+
+Ordinary tuples infer pretty wide:
+
+```ts
+let a = [1, true] // (number | boolean)[]
+```
+
+Make function that spreads the arguments, and they'll get typed by position:
+
+```ts
+function tuple<T extends unknown[]>(...types: T): T {
+  return types
+}
+
+let a = tuple([1, true]) // [number, boolean]
+```
+
+### User-Defined Type Guards
+
+Type refinement only works within the scope you're in. So this won't work:
+
+```ts
+function isString(a: unknown): boolean {
+  return typeof a === "string"
+}
+
+function someFunction(a: string | number){
+  if (isString(a)){
+    a.toUpperCase() // Error, can't call that on numbers
+  }
+}
+```
+
+To fix that, you can use the `is` keyword. This means that the return value is boolean, and the parameter you passed in should be refined. You can only use this with one parameter.
+
+```ts
+function isString(a: unknown): a is string {
+  return typeof a === "string"
+}
+```
+
+### Conditional Types
+
+Types with ternaries. If something is a subtype, assign to A, otherwise to B.
+
+```ts
+type IsString<T> = T extends string
+  ? true
+  : false
+```
+
+#### Distributive Conditionals
+
+Distributive property applies.
+
+```ts
+(string | number) extends T ? A : B
+
+// is the same as
+
+(string extends T ? A : B) | (number extends T ? A : B)
+```
+
+#### The `infer` keyword
+
+A way to do a generic parameter.
+
+```ts
+type SomeType<T> = T extends (infer U)[] ? U : T
+```
+
+#### Built-in Conditional Types
+
+* `Exclude<T, U>` - Get the types `T` that are not in `U`
+* `Extract<T, U>` - Get the types `T` that are assignable to `U`
+* `NonNullable<T>` - Exclude `null` and `undefined` from `T`
+* `ReturnType<F>` - Calculate a function's return type
+* `InstanceType<C>` - Get the instance type of a class constructor
+
+### Escape Hatches
+
+Use rarely.
+
+#### Type Assertions
+
+Tell Typescript to assign a related type:
+
+```ts
+let someVariable: string | number = "hi"
+someFunction(someVariable as string)
+someFunction(someVariable as any) // Super unsafe
+```
+
+#### Non-Null Assertions
+
+You can tell the typechecker that you're confident that something isn't null or undefined with `!`:
+
+```ts
+type Something = {
+  id?: string
+}
+
+let something: Something = { id: 2 }
+
+find(something.id!)
+```
+
+This is usually a sign that you need some refactoring to multiple types.
+
+#### Definite Assignment Assertions
+
+Tell the typechecker that something will definitely have a value before it's used:
+
+```ts
+let userId!: string
+
+assignId()
+
+userId.toUpperCase()
+```
+
+### Simulating Nominal Types
+
+A technique called "type branding":
+
+```ts
+type SpecificTypeOfID = string & { readonly brand: unique symbol }
+function SpecificTypeOfID(id: string){
+  return id as SpecificTypeOfID
+}
+```
+
+Rare to use, but keeps different kinds of IDs from getting accidentally interchanged in a large system and causing logic errors.
+
 ## Handling Errors
 
 ## Asynchronus Programming, Concurrency, and Parallelism
