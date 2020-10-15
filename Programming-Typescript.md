@@ -701,6 +701,92 @@ Rare to use, but keeps different kinds of IDs from getting accidentally intercha
 
 ## Handling Errors
 
+Ways to handle errors:
+
+* Return `null`
+  * Doesn't tell you _why_ something failed
+  * It's awkward to check for null every time
+* Throw exceptions
+  * Tells you why something failed
+  * Types can't ensure that all exceptions are accounted for
+* Return exceptions and make return type a union of the happy path and each exception
+  * Tells you why something failed
+  * Forces developers to handle exceptions
+  * Verbose
+* `Option` type
+  * Allow you to chain operations if one of them might fail
+  * Doesn't tell you _why_ something failed
+  * Not interoperable with code that doesn't use monads
+
+### Returning errors
+
+```ts
+function somethingThatCouldError(): boolean | SomeException | SomeOtherException {
+  //
+}
+
+const result = somethingThatCouldError()
+if (result instanceof SomeException) // do something
+if (result instanceof SomeOtherException) do something
+```
+
+### Options
+
+Instead of returning a value, you return a container that might have a value or might not. The container has some methods that let you chain an operation or return a value.
+
+Examples:
+
+* `Try`
+* `Either`
+* `Option` / `Maybe` - What we're doing
+
+```ts
+interface Option<T> {
+  flatMap<U>(someFunction: (value: T) => None): None
+  flatMap<U>(someFunction: (value: T) => Option<U>): Option<U>
+  getOrElse(value: T): T
+}
+
+// A successful operation that resulted in a value
+class Some<T> implements Option<T> {
+  constructor(private value: T){}
+
+  // Overloaded signature
+  flatMap<U>(someFunction: (value: T) => None<U>): None
+  flatMap<U>(someFunction: (value: T) => Some<U>): Some<U>
+  flatMap<U>(someFunction: (value: T) => Option<U>): Option<U> {
+    return someFunction(this.value)
+  }
+  getOrElse(): T {
+    return this.value
+  }
+}
+
+// An operation that failed and doesn't have a value
+class None implements Option<never> {
+  flatMap<U>(): None{
+    return this
+  }
+  getOrElse<U>(value: U): U {
+    return value
+  }
+}
+
+// Overloaded signature
+function Option<T>(value: null | undefined): None
+function Option<T>(value: T): Some<T>
+function Option<T>(value: T): Option<T> {
+  return (value == null)
+    ? new None
+    : new Some(value)
+}
+
+let result = Option(someValue)
+  .flatMap(someFunction)
+  .flatMap(someOtherFunction)
+  .getOrElse("Whoops")
+```
+
 ## Asynchronus Programming, Concurrency, and Parallelism
 
 ## Frontend and Backend Frameworks
