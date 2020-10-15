@@ -66,7 +66,7 @@ Joseph LeDoux (1996) contends that there is no "limbic system", just individual 
 Whichever activities:
 
   * Occur first
-  * Happening most frequently 
+  * Happening most frequently
   * Are most coherent
 
 Will get more brain real estate.
@@ -102,3 +102,21 @@ Learning takes place when:
 * New connections are built (synaptogenesis), which is new learning
 * Retention of exuberant connections: Connections that should be eliminated aren't due to trauma, drug use
 * Compensatory reorganization: When something gets traumatized, your brain may migrate it to an unusual area of the brain
+
+## Preparing the Brain for School
+
+**Conception to birth**: Fetuses are sensitive to stress and chemicals due to being in an enclosed environment without any buffer for toxins
+**Birth to age 2**: Lots of development happens here. This is sometimes called a "critical" period, but it's more like a "sensitive period." Lots of things like fine motor skills become foundational for later skills (scaffold effect), and something that can be put off will be put off (mañana effect). The also learn their emotional skills here, and if those aren't learned they generally aren't learned later in life. You need to supply lots of learning nutrients: Proteins, unsaturated fats, complex carbs, sugars.
+**Age 2 to 5**: Kids aren't naturally primed for things like language- there are mechanisms that allow children to appear as if they're doing things by instinct that they actually just learned.
+**Age 5 to teenager**: Things kids don't do get aggressively pruned. Reasoning and abstract concepts like hope and liberty develop from 6-12, and have large growth spurts on either side of it. Teenagers have bizarre behavior, make bad choices, and then lie to cover them up. A lot of brain reorganization happens during this time, and sleep becomes critical for consolidating new memories. During this reorganization, the brain is very inefficient. They're highly receptive to new information, but struggle to use it well.
+
+Teaching teenagers:
+
+* Be succinct
+* Use concrete models
+* Be a coach- help them see lots of options
+* Be understanding- teens have reduced ability to recognize emotions from faces
+* Be tactful- Students have a hard time with nuance until 16-18
+* Cut them slack- go easy on punishment
+* Just let them sleep
+* Be careful of substance abuse- their brains are especially sensistive to addiction from 12-19
