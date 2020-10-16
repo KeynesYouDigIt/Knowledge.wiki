@@ -789,6 +789,44 @@ let result = Option(someValue)
 
 ## Asynchronus Programming, Concurrency, and Parallelism
 
+Promise types: `Promise<ResolvedValue, ErrorType>`
+
+You can handle emitters by overloading the signature:
+
+```ts
+type RedisClient = {
+  on(event: "ready", f: () => void): void
+  on(event: "error", f: (e: Error) => void): void
+  on(
+    event: "reconnecting",
+    f: (params: { attempt: number, delay: number }) => void
+  ): void
+}
+```
+
+By having the event type narrowly typed, we can further narrow the function signature. You can also do this with mapped types:
+
+```ts
+type Events = {
+  ready: void
+  error: Error
+  reconnecting: { attempt: number, delay: number }
+}
+
+type RedisClient = {
+  on<E extends keyof Events>(
+    event: E,
+    f: (arg: Events[E]) => void
+  ): void
+  emit<E extends keyof Events>(
+    event: E,
+    arg: Event[E]
+  ): void
+}
+```
+
+This is common, terse, non-repetitive, and good.
+
 ## Frontend and Backend Frameworks
 
 ## Namespaces.Modules
