@@ -120,3 +120,53 @@ Teaching teenagers:
 * Cut them slack- go easy on punishment
 * Just let them sleep
 * Be careful of substance abuse- their brains are especially sensistive to addiction from 12-19
+
+## Rules We Learn By
+
+* About 50% of learning and intelligence is genetic, half of it is through education
+* Learning can be explicit (what we read, write, and talk about) or implicit (habits, games, experiences)
+
+Learning something means a student can:
+
+* Identify or predict the relevant associations among variables in the learning situation
+* Predict and express accurately the appropriate concepts or actions
+* Store, retrieve, and apply that prediction in context next time
+
+Better learning = better prediction, even with complex variables.
+
+Some factors in learning are external (support from peers, temperature in the room, relationship with the teacher), an others are internal:
+
+* **Engagement**: Goal-oriented attention and action
+  * Not a _requirement_ for learning- 90% of what we learn is unconscious
+  * Attention is hard to maintain- you compete with biological pressures against embarassment, failure, or harm. You need to engage and maintain the correct neural network, and exclude/suppress distractors.
+  * Engagement activates more pleasure centers than memorization
+  * Focused attention happens when:
+    * Students choose relevant, meaningful learning
+    * Students can hear well, above random noises
+    * Students have enough sleep and aren't on drugs
+    * Students don't have attention or processing disorders
+  * Brain factors related to attention:
+    * Attention, learning, and memory require enormous amounts of glucose- allow for snacks and gum
+    * You can't focus if you don't feel safe
+    * You can have a student's attention, or they can be making meaning, but never both at the same time. Meaning happens internally, and takes time.
+  * Be brief: Limits to attention for direct instruction:
+    * K-2: 5-8 minutes
+    * 3-5: 8-12 minutes
+    * 6-8: 12-15 minutes
+    * 9-12: 12-15 minutes
+    * Adults: 15-18 minutes
+  * Use compelling, relevant tasks: Students should set and share goals, so they're have emotional stakes in the outcome. You can have students group and regroup material, categorize stuff, critiqueing, analyzing, resequencing, and retelling.
+  * When getting student attention, students will habituate, so you need new ways of getting attention frequently.
+  * Raise amine levels by change, small movement, small learning risks, artificial urgency, surprises, cliff-hangers, or excitement.
+    * Have students stand a moment
+    * Switch to an active game or energizer
+    * Take the class outside
+    * Have them walk with a partner
+    * Lead stretching, dancing, or marching
+  * Balance active learning, passive learning, and settling time
+* **Repetition**: Priming, reviewing, revising
+* **Input quantity**: Capacity, flow, chunk size
+* **Coherence**: Models, relevance, prior knowledge
+* **Timing**: Time of day, interval learning
+* **Error Correction**: Mistakes, feedback, support
+* **Emotional States**: Safety, state of dependency
