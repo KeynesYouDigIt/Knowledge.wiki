@@ -199,6 +199,19 @@ After Learning:
 
 ### Input quantity: Capacity, flow, chunk size
 
+You can teach more fast, but students will just forget more faster. Your hippocampus is a "surge protector" that learns quickly, but has a low capacity.
+
+* 3-7 chunks can be held in short-term memory before all new incoming information is ignored.
+* For explicit learning, synapses are built in 15 minutes, and continues to strengthen for the next hour.
+* For implicit learning, synapses take about 6 hours.
+* If a synapse is disturbed before it's "set", the memory is lost.
+* Sleep is needed for the hippocampus to redistribute the learning to the appropriate cortexes.
+* Brains need lots of short sessions and rest intervals, as well as frequent sleep.
+* Association and integration with other neural networks starts happening 3-30 days after initial learning.
+* Consolidating and associating memory can _only_ occur during downtime.
+
+In practice: Learn, discuss, talk a walk. Reviewing or journaling is a good way to elaborate on learning, but it is _not_ settling time. Settling time is "no new learning." How much settling time is needed is driven by how novel and/or complex the material is to the learner. Teach new, complex material may take 2-5 minutes of processing for every 10-15 minutes of instruction.
+
 ### Coherence: Models, relevance, prior knowledge
 
 ### Timing: Time of day, interval learning
