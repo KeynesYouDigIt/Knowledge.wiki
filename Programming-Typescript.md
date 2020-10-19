@@ -829,6 +829,42 @@ This is common, terse, non-repetitive, and good.
 
 ## Frontend and Backend Frameworks
 
+* Add the support you need to your `tsconfig.json` (eg. `"compilerOptions": { "lib": ["dom", "es2015"] }`)
+  * This doesn't add any extra code, just tells the compiler what things it should let go
+* TSX = JSX with TS support
+  * Enable with `compilerOptions: { "jsx": "react" }` (compiles to a `.js` file)
+  * Can also do "react-natve" and "preserve" (typecheck, but leave the file alone)
+* TS ensures that JSX is well-formed and the required parts are being passed in
+* You can't type SQL, but you can type your ORM calls
+
+React:
+
+```js
+import React from "react"
+
+// Functional
+type Props = {
+  isDisabled?: boolean
+  someOtherProp: string
+}
+
+export default function SomeComponent(props: props){
+  return ()
+}
+
+// Class
+type Props = {
+  isDisabled?: boolean
+  someOtherProp: string
+}
+type State = {
+  isActive: boolean
+}
+
+export default class SomeComponent extends React.Component<Props, State>{
+}
+```
+
 ## Namespaces.Modules
 
 ## Interoperating With JavaScript
