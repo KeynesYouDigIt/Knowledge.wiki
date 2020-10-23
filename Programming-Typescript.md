@@ -898,5 +898,165 @@ TypeScript has a namespaces feature built-in, but should be avoided in favor of 
 
 ## Interoperating With JavaScript
 
+### Type Declarations
+
+* A file that ends with `.d.ts`
+* Can only have types, no values
+* Only for code that's visible to consumers (otherwise you could just use the TS code directly). You can compile your code and include type declarations, and now other TS projects don't need to also compile your code. They also provide hinting for editors.
+* Can be generated with `tsc -d some-file.ts`
+* Can declare that types exist somewhere (eg. globals, imported modules)
+* Can be use to generate "ambient types" that don't need to be imported every time
+  * Useful for models
+* Use `types.ts` for ambient types in a TS project, `filename.d.ts` for JS files
+
+```ts
+declare let process: {
+  env: {
+    NODE_ENV: 'development' | 'production'
+  }
+}
+
+declare module 'some-module' {
+  export type MyType = number
+  let myDefaultExport = MyType
+  export default myDefaultExport
+}
+declare module 'unsafe-module'
+declare module 'something-with-wildcards*'
+
+//
+
+import someModule from "some-module" // Typed!
+import unsafeModule from "unsafe-module" // All types are `any`
+import something from "something-wild-wildcards-like-this"
+```
+
+### Steps to Migrate from JS to TS
+
+1. Add TSC to your project
+  * With `{ "compilerOptions": { "allowJs": true}}`
+  * It won't typecheck, but it will transpile it
+2. Start type-checking existing JS code
+  * With `{ "compilerOptions": { "checkJs": true}}`
+  * You may also want to allow implicit `any`s with `{ "compilerOptions": { "noImplicitAny": false}}`
+  * If this generates too many errors, you can throw `// @ts-check` at the top of a file to check just that file
+  * You can ignore a particularly noisy file with `// @ts-nocheck`
+  * You can typecheck individual functions with JSDoc
+3. Migrate JS to TS, one file at a time
+  * Either do each file one by one, or mass-rename and use toggling `strict` mode to find errors
+4. Install type declarations for your dependencies
+  * If the types are included by the authors, use them
+  * Otherwise, install the community types from DefinitelyTyped (`npm i @types/module-name`)
+  * You can whitelist an untyped module once with `// @ts-ignore` which will type it as `any`
+  * You can whitelist an untyped module always by making an empty ambient module declaration
+  * You can create an accurate ambient module declaration
+  * You can contribute your ambient module declaration to DefinitelyTyped
+5. Turn on `strict` mode
+  * Disable JS
+
+```ts
+/**
+  * @param word { string } An input string to convert
+  * @returns { string } The converted string
+  */
+export function someFunction(word){
+  return word.toLowerCase()
+}
+```
+
+### Type Lookup Steps for JS files
+
+1. Look for a sibling `.d.ts` file with the same name as the JS file
+2. Otherwise try to infer the types and use JSDoc annotations
+3. Otherwise, treat the whole module as `any`
+
 ## Building and Running TypeScript
 
+### TS artifacts:
+
+* `.js` files
+* `.js.map` - Source maps
+  * Links each line of your generated code to the appropriate line of its TS source
+* `.d.ts` - Type declarations
+  * Lets others use your types
+* `.d.ts.map` - Declaration maps
+  * Speeds up compilation when you're using references
+
+### tsconfig.json
+
+* Compile targets: Transpilation is done for many things, but not regex flags, object getters/setters, and BigInts.
+* Lib: A list of types that TS can bring in (eg. `dom`, `es2015`, `es2015.array.includes`)
+* Include source maps (not emitted by default) for easier debugging
+
+### Project References
+
+As the app gets bigger, you can TS compile parts of it separately with project references:
+
+```json
+{
+  "compilerOptions": {
+    "composite": true, // Part of a larger project
+    "declaration": true, // Generate declarations
+    "declarationMap": true, // Build source maps for the declarations
+    "rootDir": "." // Compiled relative to this folder
+  },
+  "include": [
+    "./**/*.ts"
+  ],
+  "references": [{
+    "path": "../myReferencedProject", // A dependency of this project
+    "prepend": true
+  }]
+}
+```
+
+Make a root `tsconfig.json` that brings together all your projects that aren't referenced by anything else (or they'll go in twice) and references them:
+
+```json
+{
+  "files": [],
+  "references": [{
+    "path": "./SomeProject"
+  },{
+    "path": "./SomeOtherProject"
+  }]
+}
+```
+
+Build everything with `tsc --build` or `tsc -b`. You can also make json files that extend other files to share settings.
+
+`.gitignore` your generated artifacts, and `.npmignore` your source code. Put a `types` key in your `package.json` that indicates where the generated types are.
+
+## Appendix: Type Operators
+
+| Type operator      | Syntax                  | Use on                                   |
+| ------------------ | ----------------------- | ---------------------------------------- |
+| Type query         | `typeof`, `instanceof`  | Any type                                 |
+| Keys               | `keyof`                 | Objects                                  |
+| Property lookup    | `O[K]`                  | Objects                                  |
+| Mapped type        | `[K in O]`              | Objects                                  |
+| Add/Sub Modifier   | `+`/`-`                 | Objects                                  |
+| Read-only Modifier | `readonly`              | Objects, Arrays, Tuples                  |
+| Optional Modifier  | `?`                     | Objects, Arrays, Tuples, Function Params |
+| Nonnull Assertion  | `!`                     | Nullable types                           |
+| Generic Default    | `=`                     | Generic types                            |
+| Type assertion     | `as`, `<>`              | Any type                                 |
+| Type guard         | `is`                    | Function return types                    |
+
+## Appendix: Type Utilities
+
+| Type utilities           | Used on                 | Description                                            |
+| ------------------------ | ----------------------- | ------------------------------------------------------ |
+| `ConstructorParameters`  | Class constructors      | Tuple of parameter types                               |
+| `Exclude`                | Union types             | Exclude a type from another type                       |
+| `Extract`                | Union types             | Select a subtype that's assignable to another type     |
+| `InstanceType`           | Class constructors      | The type you get from newing a constructor             |
+| `NonNullable`            | Nullable types          | Exclude null and undefined from a type                 |
+| `Parameters`             | Function types          | Tuple of a function's parameter types                  |
+| `Partial`                | Object types            | Make all properties in an object optional              |
+| `Pick`                   | Ojbect types            | A subtype of an object type, with a subset of its keys |
+| `Readonly`               | Arrays, objects, tuples | Make all properties or keys readonly                   |
+| `ReadonlyArray`          | Any type                | Make an immutable array of the type                    |
+| `Record`                 | Object types            | Map from a key type to a value type                    |
+| `Required`               | Object types            | Make all properties in an object required              |
+| `ReturnType`             | Function types          | A function's return type                               |
