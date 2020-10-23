@@ -214,6 +214,29 @@ In practice: Learn, discuss, talk a walk. Reviewing or journaling is a good way 
 
 ### Coherence: Models, relevance, prior knowledge
 
+For simple learning (a stove is hot, definitions), you don't need a strategic model. For everyting else, content is more likely to get your attention if it is:
+
+* Emotional (not bland)
+* Specific (not general)
+* Novel (not familiar)
+
+That content is likely to become meaningful if you can:
+
+* Relate it to prior information
+* Be both active and reflective with it
+* Learn it in context
+
+#### Prior Knowledge
+
+* Students always have _something_
+* Prior knowledge is personal, complex, and highly resistant to change
+* Any piece of knowledge can be connected to anything else
+* Students fail to learn something often because they have competing, conflict, and unreliable prior knowledge. You can't erase these- you have to work with them.
+
+#### Mental models
+
+Our mental models (or schemas) affect how we interpret new events. Physiologically, they are simplified networks that often form very quickly.  Students need help consciously constructing their own mental models for things. Find out what students know already, and then help them connect that to a new, more accurate model. Have students structure their existing beliefs explicitly. Help them structure things hierarchically. Link new learning to prior learning. Allow your students to physically build their mental models. Give them tools for testing their mental models against new facts, and revising if necessary.
+
 ### Timing: Time of day, interval learning
 
 ### Error Correction: Mistakes, feedback, support
