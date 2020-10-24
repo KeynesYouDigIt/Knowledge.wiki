@@ -239,6 +239,14 @@ Our mental models (or schemas) affect how we interpret new events. Physiological
 
 ### Timing: Time of day, interval learning
 
+Your ultradian rhythm lasts throughout the day. If you have an energy peak, you will likely have an energy dip about 45 minutes later. This cycles can be overridden with caffeine, exercise, novelty, or emergencies. These are relatively consistent day to day, so if you do the same activities at the same time, you may be consistently getting someone at their peak or valley. Additionally, your brain becomes alternately better at verbal or spatial processing every ~90 minutes.
+
+* Estrogen facilitates automatic verbal representations in memory
+* Low (for men) testosterone results in better performance on spatial tasks, high testosterone hurts performance
+  * Opposite for women, since low testosterone in men is about about normal for women
+
+At any given point in class, some of your students will be stronger spatially or verbally, and some students will be at high energy or low energy. Students should understand this; it's not an excuse, but something they will have to adapt to. Try alternating the times you do certain activities. Allow students to stand and do cross-lateral stretches at the back of the room when they're feeling drowsy. Taking lots of breaks increases productivity. This will affect test scores too, so allow students some choice in the assessment process, and favor portfolio-style testing.
+
 ### Error Correction: Mistakes, feedback, support
 
 ### Emotional States: Safety, state of dependency
