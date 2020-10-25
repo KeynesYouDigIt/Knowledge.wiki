@@ -249,5 +249,97 @@ At any given point in class, some of your students will be stronger spatially or
 
 ### Error Correction: Mistakes, feedback, support
 
+Our nervous systems figure out what's going on and then what to do about it. Your brain doesn't get things the first time because:
+
+* You get massive amounts of sensory input, most of it isn't important, and you're not sold on the importance of the input you're getting
+* The new material exceeds your short-term memory capacity
+* Your hippocampus has overloaded and is rejecting all new information
+
+Direct instruction is appropriate for:
+
+* Core, rules-based strategies within a time constraint.
+* Things that are counter-intuitive and difficult to learn through experience
+
+When you lecture, you have no idea whether or not your students have acquired the information until you use another strategy to check:
+
+* Group discussions
+* Case studies
+* Self-scoring
+* Game simulations
+* Writing assignments
+* Student rubrics
+
+You can't memorize every fact you'll need in the future, but you can eliminate some of the more costly mistakes (looking both way s before crossing the street).
+
+There's a part of your brain called the anterior cingulate that activates when there's a discrepancy between what you expect and what happens (it's also activated by pain). This is specifically designed to help us learn from trial and error. Neural connections get stronger through repetition and more efficient through feedback loops.
+
+Reasons why learning doesn't happen:
+
+* Damage: Fetal alcohol exposure, brain injury, autism
+* Prior learning and mental models get in the way
+* No reflection work was done to create a clear mental model
+
+Trial and error alone isn't enough- you also need:
+
+* Feedback loops
+* Consistent activities where students can try hypotheses and make mistakes
+* Opportunities to make mistakes they can get immediate feedback about
+* Feedback that allows students to evaluate, reflect, and change their behavior
+
+Active learning examples:
+
+* Call/response
+* Discussion
+* Games
+* Answering questions
+* Problem-solving
+* Building
+* Debating
+
+Students should actively be building a mental model, not reading about how to build one. Since active learning involves motion, it takes more neurons which gives it more focus. The encoding also goes deeper than semantic (word-based learning).
+
+Feedback needs to be high-quality, actionable, positive, and timely. Students may have anxiety about receiving feedback, so allow them some agency in the timing and resolution of it. Aim for feedback-driven activities that rely on less of the teacher:
+
+* Model building
+* Peer editing
+* Doing gallery walks
+* Pair-sharing
+* Student presentations with audience feedback
+* Playing competitive games
+* Using mirrors and self-recordings
+* Checklists and rubrics
+
 ### Emotional States: Safety, state of dependency
 
+The more intense the emotional state, the more likely we are to remember that event. Negative emotions are remembered longer and they affect more of the brain. Anything potentially threatening is detected by the amygdala, and it tells the hypothalamus to take over your brain. Your frontal lobes then monitor the event at a heightened state of awareness. Neuromodulators are modulating activity at the synapses, which can enhance the formation of memories.
+
+Moderate (not high!) levels of cortisol are helpful to encode learning, but not in retrieving it.
+
+Dopamine can also enhance the formation of memories.
+
+One amygdala processes more general aspects of a situation, the other processes more details of a situation. Males are generally stronger in the general amygdala, females are generally stronger with the detail amygdala.
+
+You can create emotional activities by introducing:
+
+* Risk
+  * Public speaking
+  * Pair-sharing
+  * Having to role-model something
+  * Meeting new people
+* Excitement
+  * Halfway between fun and scary. Will be exciting for 80% of your students, boring or too scary for 20%- don't over-rely on them and change them up.
+  * Public performance
+  * Science fair
+  * Debates
+  * Field trips
+  * Relay races
+* Urgency
+  * Needs to be perceived as worth accomplising
+  * Needs to have appropriate resources to make it happen
+  * Needs a reasonable deadline
+  * Otherwise, learned helplessness
+* Pleasure
+  * Finishing on time
+  * Having less than the expected amount of homework
+  * Taking home something you built
+  * Sitting with friends
