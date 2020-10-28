@@ -76,7 +76,7 @@ EXPOSE 8080
 CMD npm run serve
 ```
 
-* `sudo docker build -t my-image`
+* `sudo docker build -t my-image .`
 * `sudo docker tag my-image kylecoberly/my-image`
 * `sudo docker push kylecoberly/my-image`
 
