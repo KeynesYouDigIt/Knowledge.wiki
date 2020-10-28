@@ -343,3 +343,22 @@ You can create emotional activities by introducing:
   * Having less than the expected amount of homework
   * Taking home something you built
   * Sitting with friends
+
+## Movement and Learning
+
+Cognition, emotions, and movement are interrelated, not separate compartments.
+
+* Your cerebellum is most responsible for movement, and has almost half the brain's neurons. It's wired into most of the other cortexes, but most of its connections are outbound.
+* We predict our movements and their outcomes before we execute them so that we can control them better- this why the cerebellum is so wired into the rest of your senses
+* This makes the cerebellum the part of your brain that's best at prediction and correction
+* Oxygen is essential for brain function, and regular exercise increases the oxygen transported to the brain. It also increases the baseline of neuron growth and connections between neurons.
+* All kinds of play improve cognition
+* Exercise improves your stress response by training your body to recover from adrenaline quickly
+* Feeling like you want to move around or express emotions while they're thinking is an integration of mind and body.
+* Integrate movement into your lessons- even "purely" academic subjects like math
+  * Drama and role plays
+  * Energizers
+  * Quick games (like QAQ)
+  * Do cross-lateral movement
+  * Stretch
+  * Have physical breaks that last for 30-40 minutes- integrate with lunch?
