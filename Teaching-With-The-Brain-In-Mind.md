@@ -362,3 +362,75 @@ Cognition, emotions, and movement are interrelated, not separate compartments.
   * Do cross-lateral movement
   * Stretch
   * Have physical breaks that last for 30-40 minutes- integrate with lunch?
+
+## Emotional States
+
+Emotions drive attention, create meaning, have their own memory pathways, regulate behaviors, and help us organize our world.
+
+Built-in biological emotions: Joy, fear, surprise, disgust, anger, sadness
+
+You also have fleeting experiences called "states." Not all states are emotional, but all emotions are states. Everything you do is dependent on states. If a student is not in the appropriate state for the behavior you want, you won't get it. States aren't who you are, they're something you experience. That said, your body normalizes to certain states as "home" if a person is allowed to persist there.
+
+Physical states: Soreness, fatigue, pain
+Feeling states: Curiosity, craziness, supportiveness, love, optimism
+Emotional states: Your experience of joy/fear/surprise/disgust/anger/sadness
+
+These are caused by a variety of chemicals present in the brain, which is why you can't just turn them off once they happen.
+
+Emotional events receive preferential processing in the brain. Emotions make your brain more activated and chemically stimulated, so things are recalled faster and more explicit memories are formed. These are likely to have increased future value for us.
+
+### Fear/Threat
+
+* Fight
+* Flight
+* Freeze - No escape or they are unlikely to win
+
+Things that cause threat response:
+
+* Peer pressure
+* Serious deadlines with consequences
+* Being forced to stay after school
+* Making reparations
+* Giving public apologies
+
+Brief stress (especially that the student is in control of) enhances hippocampal learning (explicit memories). You want stress right up until loss of appetite. Prolonged stress ("distress") impairs cognition, damages the brain, and makes it harder to sort out what's important from what's not.
+
+Distress:
+
+* Heightened arousal
+* Perception of the event as adverse
+* Loss of controllability
+
+Women respond to stress by increasing nuturing behavior. Men respond to stress repond to stress by withdrawal and sarcasm.
+
+### Joy/Pleasure
+
+Dopamine increases focus, feature recognition, and suppression of the irrelevant.
+
+### Sadness/Disappointment
+
+Pain and sadness are experienced more moderately, but longer than joy. We remember negative experiences longer and more vividly, which leads to avoidness of the behaviors that caused it.
+
+### Anticipation/Curiosity
+
+Highly motivating states that drive people toward goals.
+
+### Emotional Chemicals
+
+| Name        | Type              | Function | Mnemonic   |
+| ----------- | ----------------- | -------- | ---------- |
+| Cortisol    | Hormone           | Energy   | "Uh oh"    |
+| Dopamine    | Neurotransmitter  | Pleasure | "Yahoo!"   |
+| Serotonin   | Neurotransmitter  | Calm     | "Ahhh..."  |
+| Epinephrine | Hormone           | Alert    | "Yikes!"   |
+
+
+### Tips
+
+* Ask compelling questions that evoke emotions
+* Get emotional and excited about what you're teaching
+* Have celebrations that show off student work
+* Use physical activity to release dopamine
+* Engineer controversy with a debate
+* Use intentional physical rituals (like clapping)
+* Have students connect with the material personally with things like blogs
