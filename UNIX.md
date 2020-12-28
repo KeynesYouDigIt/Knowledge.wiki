@@ -63,6 +63,7 @@
 * `export <variable_name>` - Makes a shell variable an environment variable
 * `export <variable_name>=<value>` - Set an environment variable
 * `echo $<variable_name>` - Show a variable
+* `alt`+`.` - Pull up the final argument of the last command. Keep pressing for previous commands. Useful when you have to do several things to the same file. Requires this in vi-mode: `bindkey "\e." insert-last-word`.
 
 ## Prompts
 
