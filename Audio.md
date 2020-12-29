@@ -6,3 +6,4 @@
 * [[Reverb]]
 * [[Plug-Ins]]
 * [[Synthesizers]]
+* [[Studio One]]
