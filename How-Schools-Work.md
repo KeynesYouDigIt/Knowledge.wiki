@@ -24,3 +24,9 @@ When Arne Duncan started working for Chicago Public Schools, he checked out hund
 * Lowering standards doesn't help students, it helps everyone else
 * What are the actual goals, what are the biggest levers you can push with limited resources?
 * Swarm on students at critical moments
+
+## We Need The Carrot
+
+People have a vested interest in the status quo; no one wants their lives upside down. Different groups have different fears around standards, curriculum, and assessment, which are tightly interrelated. They will often use a different group's fear of change in one of them to block change in any of them.
+
+In Race To The Top, schools were incentivized to share standards with at least one other state. This made future reuse much easier. They committed to doing multiple rounds to keep states trying to improve their proposals. They issued cut scores blindly.
