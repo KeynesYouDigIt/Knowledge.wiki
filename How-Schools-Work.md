@@ -8,3 +8,12 @@ When Arne Duncan started working for Chicago Public Schools, he checked out hund
 
 * He used basketball as an ice-breaker with kids (I could use pairing on something with teachers and students?)
 * He was told a lot things were "rules" that actually weren't. He was told engineers had to be present in the buildings at all times, but it was actually just any principal's designee. This is a kind of cultural "knowledge" that's actively harmful.
+
+## 0.2
+
+* Good teachers don't want to work with bad teachers
+* Ending your failures redirects resources to other people who need them
+* People will hide systemic failures behind aggregated data
+* People don't want to look at bad data. It forces you to take action on it.
+* If you help chase after every missing kid, it's all you'll ever do and you won't be able to help lots of others that need your help
+* The angriest parents are just trying to advocate for their kids. They often don't know how badly they're being failed. Don't run away from angry parents, run to them. They can be your biggest allies.
