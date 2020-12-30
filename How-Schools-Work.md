@@ -17,3 +17,10 @@ When Arne Duncan started working for Chicago Public Schools, he checked out hund
 * People don't want to look at bad data. It forces you to take action on it.
 * If you help chase after every missing kid, it's all you'll ever do and you won't be able to help lots of others that need your help
 * The angriest parents are just trying to advocate for their kids. They often don't know how badly they're being failed. Don't run away from angry parents, run to them. They can be your biggest allies.
+
+## The Consortium
+
+* "Tight on means, loose on means"
+* Lowering standards doesn't help students, it helps everyone else
+* What are the actual goals, what are the biggest levers you can push with limited resources?
+* Swarm on students at critical moments
