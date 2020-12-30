@@ -8,6 +8,7 @@
 * [[Education Manifesto]]
 * [[The Case Against Education]] - Bryan Caplan
 * [[Pedagogues]]
+* [[How Schools Work]] - Arne Duncan
 
 ## Technique
 
