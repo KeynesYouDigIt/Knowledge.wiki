@@ -20,7 +20,7 @@ When Arne Duncan started working for Chicago Public Schools, he checked out hund
 
 ## The Consortium
 
-* "Tight on means, loose on means"
+* "Tight on means, loose on goals"
 * Lowering standards doesn't help students, it helps everyone else
 * What are the actual goals, what are the biggest levers you can push with limited resources?
 * Swarm on students at critical moments
