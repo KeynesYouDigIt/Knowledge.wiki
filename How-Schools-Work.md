@@ -30,3 +30,35 @@ When Arne Duncan started working for Chicago Public Schools, he checked out hund
 People have a vested interest in the status quo; no one wants their lives upside down. Different groups have different fears around standards, curriculum, and assessment, which are tightly interrelated. They will often use a different group's fear of change in one of them to block change in any of them.
 
 In Race To The Top, schools were incentivized to share standards with at least one other state. This made future reuse much easier. They committed to doing multiple rounds to keep states trying to improve their proposals. They issued cut scores blindly.
+
+## One Blue, One Red
+
+Build understanding and trust by visiting the places that rarely get visited. A company called Southwire made an arrangement with a school district to have kids do unskilled labor for a few hours, then school for a few hours. A school in Massachusetts put business in the school and let kids intern at them.
+
+## Strange Bedfellows
+
+There is never a good time for deep, fundamental change. Poor communication can turn a natural ally into an enemy. Great tools are worthless unless you have great teachers.
+
+## 25 Pounds of Apples
+
+Practice, repetition, trust, frustration, failure, success: This is what good teaching and learning look like. Teachers need to demonstrate that they're always learning too. Students need to feel like someone cares about them. Be genuine with them.
+
+Raj Chetty published research in 2014 that indicated that standardized test scores were an effective measure of teacher ability (at least to raise test scores), and may be more effective when combined with principal evaluations. It also found that exceptional teachers raise their student's standard of living substantially. Replacing a poor teacher with an average one raises lifetime earnings of a classroom by $250,000.
+
+In 1970 teaching colleges shifted to focusing on theory instead of practice, which has deeply hurt students. 2/3 of teachers self-report being unprepared to teach in their first year.
+
+If you were really racist, you'd leave the system as it is. If you don't care about teachers, you keep the system as it is.
+
+## We Matter!
+
+Use reformed people to authentically inform you and communicate and coach for you.
+
+## How Schools Work
+
+A good lesson feels like a conversation where everyone is engaged. It should be intense and intentional. You want them to feel like "I've got so much support behind me, this is my chance!" You need to accept everything students being to school with them, including their trauma. You need educators with the same vision and same level of buy-in. Let everyone know where they stand, at all times.
+
+How we can have better asset utilization within our buildings? Can we support student (paid) projects with resource support, if they source the project? The work could be used as evidence of mastery. It's not possible to have a great school without a great principal.
+
+>Any of us can learn. We just need consistent behavior and no violence. Care for the children. Care for the parents. Be open. It works.
+
+People who are hustling hard can do amazing things if you wrap around them.
