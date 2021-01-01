@@ -30,3 +30,31 @@ The cure for exhaustion isn't only rest. It's wholeheartedness. It's tiring to s
 
 >You have talent, are original, and have something important to say. It is good work. Work with love and like it when you do it. It is a privilege to get to do this. Be bold, be free, be truthful.
 - Brenda Ueland
+
+## Fixing the Energy Crisis in the American Workplace
+
+Acceptance is the first step to recovery.
+
+Harris poll of US employees:
+
+* 37% know the company's goal
+* 20% were enthusiastic about them
+* 20% saw how they could support it
+* 15% feel enabled to work toward them
+* 20% trust their company
+
+If this was a football team:
+
+* 4 people know the goal they're working toward
+* But only 2 care
+* When they break the huddle, only 2 people know where they're supposed to be
+* Only 2 people feel like what they do will make a difference
+* Everyone but 2 will be just as likely to be rooting for the opposite team
+
+Businesses pay people to work at 15-37% of their capacity.
+
+Chaotic businesses may also have fertile soil and good culture. Tidy corporations may look organized, but they're mono cropped in tidy rows. A healthy company looks more like a jungle.
+
+Energy: Are people smiling, laughing, and learning?
+
+People shut down in order to survive. It's initially uncomfortable, but it feels good to turn on your brain and your feelings. People get trained in most jobs to stay safely in their shells, not show emotions, not share insights or ideas, not make suggestions, and act like they like don't care.
