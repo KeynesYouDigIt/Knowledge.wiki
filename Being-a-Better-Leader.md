@@ -58,3 +58,28 @@ Chaotic businesses may also have fertile soil and good culture. Tidy corporation
 Energy: Are people smiling, laughing, and learning?
 
 People shut down in order to survive. It's initially uncomfortable, but it feels good to turn on your brain and your feelings. People get trained in most jobs to stay safely in their shells, not show emotions, not share insights or ideas, not make suggestions, and act like they like don't care.
+
+## Raising the Energy Bar
+
+* Bad energy is distracting. Good energy is fast-paced, but calm. Choose which energy you're bringing into a situation.
+* Good energy is attracted to good energy, bad to bad. Good energy flees bad energy.
+* Good energy == fun
+* You directly influence the energy of everyone in your team, which affects their efficacy
+* Notice the energy in different businesses you visit. What does it feel like?
+* Having good energy can be learned
+* Raise your energy by knowing what energizes you and make sure you're doing a lot of it. Know when you want to tackle tough stuff: Morning? Lunch? Not late in the day. Minimize your time around people who drain your energy. If they're in your organization, help them fix their energy or find another place to work.
+* Check your energy before you enter the room and make sure it matches what you want to bring.
+* These things drain energy:
+  * Looking unhappy
+  * Tired body language
+  * Bad acting
+  * Gossip and being overly sarcastic
+* Don't over celebrate- the energy needs to be based in something real
+* If you can turn a group's negative energy around in a moment, you can generate tremendous productivity
+
+### Assess energy
+
+* Assess your energy at the beginning, middle, and end of an interaction (1-10)
+* Assess your team's energy (1-10) every day and see what patterns you notice. Who sets the pace?
+* Have everyone in a group do a self-assessment and share what they learned.
+* Have everyone in a group assess the group's energy, and write why they think that
