@@ -83,3 +83,24 @@ People shut down in order to survive. It's initially uncomfortable, but it feels
 * Assess your team's energy (1-10) every day and see what patterns you notice. Who sets the pace?
 * Have everyone in a group do a self-assessment and share what they learned.
 * Have everyone in a group assess the group's energy, and write why they think that
+
+## Defining Positive Energy
+
+An organization needs to have shared terminology- use the same words the same way. There can be a difference between what someone personally defines something as (eg what food they like) and what the organization defines something as (what high quality food is). Zingerman's defines fun as "positive energy."
+
+Positive energy is:
+
+* Physical. Marked by pace. Quick and calm, hustle don't hurry.
+* Mental or emotional. When people are feeling grounded, centered, and appreciative. It comes from learning and new experiences. You can be physically exhausted, but emotionally engaged.
+* Vibrational energy. Flow, the zone, vibes. It's not the energy you think you're bringing, it's the energy others experience from you. It can only be assessed by others.
+
+Measure energy from "zero to zen".
+
+### 4 steps to effective energy management:
+
+* Read it. Take your emotional pulse.
+* Vision it. At the end of the period, what do you want your energy to be like?
+* Manage it. What do you need to make that happen? A break? A joke?
+* Repeat it. Do this throughout the period to maintain your energy.
+
+What do you have to do to maintain an 8-10 throughout the day?
