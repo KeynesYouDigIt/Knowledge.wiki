@@ -104,3 +104,32 @@ Measure energy from "zero to zen".
 * Repeat it. Do this throughout the period to maintain your energy.
 
 What do you have to do to maintain an 8-10 throughout the day?
+
+## We're All Leaders
+
+People at the top need all the help and insight they can get, and people at the bottom make or break the success of the organization. Old school leaders pretended this work was brainless, but it usually involves a ton of decision-making.
+
+Leadership is teaching others to be leaders. If you want your customers to buy premium products, you need to help them get like leaders. If they don't feel like leaders, they are unlike to care about niche, premium products. This is also true of your staff. Leadership is part of everyone's work. If a manager would be expected to wash dishes if needed, the dishwasher should be expected to step up if needed too.
+
+A leadership role is given to you by followers.
+
+Don't just "empower" people to give great service. It's part of the responsibilities. Educate people on service. Educate people on finance, and make it everyone's responsibility to pay attention to it.
+
+A goal can only be reached if it is already reflected in the means; if you want others to be great leaders, you need to be one yourself. Then, help people figure out how to achieve greatness in their lives. Model what good followership is like, and give them the opportunity to become leaders.
+
+>The same task performed in freedom may be a work of art; under the lash of domination, it is an ignominious burden.
+
+The opposite of leading isn't following; those are mutually supportive activities. The opposite of leadership is victim mentality- that the solution is outside of you. It's comforting because it gives you certainty. The more you embrace the inherent uncertainty of the world, the less you lash out at it and the more you can be effective.
+
+Having everyone in your organization lead also makes the entire thing self-similar enough that you don't have to stress about succession plans or picking the right people for the right roles.
+
+The people above you will be concerned about their status. Good leadership is building leaders though, it's not zero-sum. The people in the frontline may be hesitant as well. They have a lot to gain though that will last them their entire careers.
+
+### Pushback
+
+* **If everyone's in charge, who does the work?** This question means you're stuck in command/control hierarchy where everyone orders each other around.
+* **What if someone doesn't want to be a leader?** Don't hire them or help them find a new place to work.
+* **What if people don't agree on where we're going.** This means your vision lacks clarity.
+* **Isn't this anarchy?** Anarchy is chaos, anarchism is the free collaboration of good people.
+* **What happens if the leaders make bad decisions?** What happens if you do? Use values, and principles, and frameworks to help guide everyone's decision-making.
+* **What if the boss screws up and sets a bad example?** This is one of the reasons you want the whole team to take responsibility for leadership.
