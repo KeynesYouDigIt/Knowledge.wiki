@@ -24,6 +24,7 @@
 * [[Resignations]]
 * [[Noise]] - HBR
 * [[Training]]
+* [[Shape Up]]
 
 ## Accounting & Finance
 
