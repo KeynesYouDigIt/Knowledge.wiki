@@ -6,3 +6,5 @@
 * [[Reverb]]
 * [[Plug-Ins]]
 * [[Synthesizers]]
+* [[Studio One]]
+* [[Arturia Synths]]

@@ -24,6 +24,7 @@
 * [[Resignations]]
 * [[Noise]] - HBR
 * [[Training]]
+* [[Shape Up]]
 
 ## Accounting & Finance
 
@@ -46,7 +47,8 @@
 * [[The Remedy]] - Pascal Dennis
 * [[Tattoos On The Heart]] - Greg Boyle
 * [[Stoicism]]
-* [[Managing-Ourselves]] - Ari Weinzweig
+* [[Managing Ourselves]] - Ari Weinzweig
+* [[Being a Better Leader]] - Ari Weinzweig
 
 ## Career Advice
 
