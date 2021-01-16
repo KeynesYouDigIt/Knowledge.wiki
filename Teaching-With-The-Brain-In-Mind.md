@@ -434,3 +434,13 @@ Highly motivating states that drive people toward goals.
 * Engineer controversy with a debate
 * Use intentional physical rituals (like clapping)
 * Have students connect with the material personally with things like blogs
+
+## Physical Environments for Learning
+
+* Seating needs to be adjustable and support good posture
+* Row seating provides better focus, clustered seating is more conducive to group work. Seating and tables should be movable. You should also allow people to stand, sit on the floor, on exercise balls, or anything else that helps them.
+* Cooler is better than warmer. 70 degrees is about right. Temperatures that are too high decrease cognition and increase aggression.
+* Avoid fluorescent lighting- the flicker and hum is awful for brains. Ideal is natural sunlight, both for quality of light and mood regulation.
+* Persistent noise is awful for focus
+* Ideal colors are warm yellows for the 3 walls students face, a light blue for the wall the teacher faces, contrasting accent colors on the wall the students face. Use red and yellow to stimulate, light blue to calm. Use warm golden-grey for carpets.
+* Teachers need a place they can be away from students
