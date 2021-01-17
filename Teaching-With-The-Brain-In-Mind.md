@@ -545,3 +545,79 @@ Students don't automatically have any of these:
 * Showing persistence and follow-through in the face of adversity
 
 To develop them, students need motivation, role modeling, either direct instruction or an opportunity to use the skill, time for trial/error, practice, and debriefing, and time to use and strengthen the skill in multiple contexts.
+
+## Memory and Recall
+
+Memories are dynamic, not fixed. They are the probability of a particular neural pattern firing. The memory network can have multiple potential activation sites. Learning is the result of strengthening the connection between two neurons (by reducing the threshold for firing), and it can be modulated by other hormones like stress. Memories are encoded in many places at multiple speeds, they're maintained through retrieval (implicit memories are harder to alter than explicit memories), and retrieved. Not all memories can be retrieved, and we're better at retrieving memories that relate to our survival. Memories are encoded in the part of the brain that originally processed them. We're very good at storing memories about important locations, how to do essential things, emotional experiences, and conditioned responses. Skills are stored in the cerebellum and striatum ("automated habit preserver").
+
+Types of memories:
+
+### Semantic
+
+* Facts, figures, words & pictures.
+* Semantic memory has the weakest retrieval. Student who attended lectures only knew 8% more than people who skipped (Rickard, Rogers, Ellis, Beidlman, 1988)
+* Items go into working memory for 5-30 seconds before either disappearing or being reactivated by being attached to meaning
+* The capacity limit for your working memory has a lot to do with how related the items are and how many of them there are. It's low though- only a couple (not 7 +/-2 like the Miller study claimed)
+* Items are better stored in "chunks" rather than unconnected ideas
+* Very little semantic memory will be retained long-term unless the student is intrinsically motivated to do so
+
+### Episodic
+
+* Declarative (explicit). Autobiographical.
+* You have to have been there yourself
+* Storage is motivated by curiosity, novelty, and expectations and enhanced by sensory input
+* Unlimited capacity and activates effortlessly
+* You process "where" and "what" separately
+* Your episodic memories can become contaminated when you have too many "whats" stored for a single "where." Incorporate multiple locations, different seating locations, etc. to get around this.
+
+### Reflexive
+
+* Non-Declarative (implicit).
+* Reflexive memories come from intense emotion or lots of repetition (like flash cards)
+* Deep emotional responses (like celebrations) help embed memories
+
+### Procedural
+
+* Non-Declarative (implicit).
+* Unlimited storage, needs little/no maintenace, and no intrinsic motivation
+* Activated by physical movement, involvement of the entire body
+* Allow time for error-correction
+* Celebrate when you're done to further cement the learning
+
+### Memory Storage
+
+When you're learning something, what someone said goes in one place, what you did goes in another, what you saw goes in another. When you recall a memory, you have to reassemble it from all those locations. Encoding and strengthening multiple pathways will make retrieval easier. Your newer memories are shakier and need more reinforcement. Short-term memory requires repetition, long-term memory requires emotion. Repeat new ideas at 10 minutes, 2 days, and 7 days. Use mnemonics, action-pictures (mental visualizations), rhymes, songs. Make students organize the information (rather than the teacher doing it for them). Students will bias the first and last things in a lesson, so make sure those are the most important.
+
+* Wholes taught before parts are recalled better because they create context.
+* The more complex the learning is, the more important sleep is.
+* We remember things that were temporarily interrupted- Cliffhangers work!
+
+### Memory Maintenance
+
+Memories need to maintained because they're dynamic and change over time. Retrieving them activates the entire storage sequence again as you "relearn" it (reconsolidation). Sources of change:
+
+* Transience (erosion of unused memories over time)
+* Persistence (traumatic or powerful memories that "block" or bias formation of new memories)
+* Subject bias (distortion based on prior or subsequent knowledge)
+* Absent-mindedness (you were never paying attention to begin with)
+* Suggestibility
+* Misattribution (false recognition, get the 'gist' but inaccurately)
+* Blocking ("on the tip of your tongue")
+
+Review is most powerful shortly after learning.
+
+### Memory Retrieval
+
+Places where memories are activated:
+
+* Amygdala (from intense emotions)
+* Hippocampus (mediates semantic and episodic memory)
+* Temporal lobes (semantic retrieval)
+* Prefrontal cortex (working memory)
+* Parietal lobes (short-term memory)
+* Cerebellum (procedural & reflexive learning, conditioned responses)
+* Bloodstream (through peptides)
+
+Retrieval will go better if the memory is retrieved in the state that the memory was formed (same place, circumstances, emotional state). Learning in a variety of states will make memories more resilient.
+
+Memories can take a while to surface. You can take advantage of this by priming a student. They might not be able to recall something on the spot, but with a few minutes to think about it, their performance can improve dramatically. You can also give them the first letter, sing a song, or do anything that helps activate the network.
