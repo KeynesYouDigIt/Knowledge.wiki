@@ -644,3 +644,13 @@ Memories can take a while to surface. You can take advantage of this by priming 
 
 * Allow for settling time before introducing new content
 * Review and revise frequently
+
+## Schools with the Brain in Mind
+
+* If an assessment is based on recall, a student needs a lot of practice time
+* Learning to learn strategies are more important than content- give students opportunities to show those skills
+* Students ask "will this be on the test?" because so much of what we teach them isn't behaviorally relevant
+* There's little evidence that good test-takers do better in life or that testing skills transfer (Koretz, Linn, Dunban, and Shephard 1991), so it's hard to get a student motivated by getting good test scores
+* Mental models are critical in thinking, but rarely assessed
+
+Quality education encourages wide-open, creative problem-solving, alternative problem-solving approaches, multiple right answers, and creative insights. Standardized tests value none of these.
