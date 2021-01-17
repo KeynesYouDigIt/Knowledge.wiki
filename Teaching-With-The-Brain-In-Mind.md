@@ -444,3 +444,53 @@ Highly motivating states that drive people toward goals.
 * Persistent noise is awful for focus
 * Ideal colors are warm yellows for the 3 walls students face, a light blue for the wall the teacher faces, contrasting accent colors on the wall the students face. Use red and yellow to stimulate, light blue to calm. Use warm golden-grey for carpets.
 * Teachers need a place they can be away from students
+
+## Managing The Social Brain
+
+* Our social experiences physically shape are brain and influence our gene expression
+* Social experience have a big influence on stress/safety, which has a huge impact on cognition
+* Positive group social interactions, interdependence, group and individual accountability, and conflict resolution enhance learning.
+* Students should spend ~20% of their time with groups
+* Social play helps develop quick-thinking skills
+* Cortisol levels are 18-87% higher in people who are isolated from their peers
+* Racism is learned, but being wary of people who are different than triggers a light amygdala response until it gets desensitized to the difference is natural.
+
+## Motivation and Engagement
+
+Motivation is "arousal" and "drive"- willingness to be active, and meaningful participation
+
+### Common Sources of Demotivation
+
+* Lack of positive relationships (eg. a best friend)
+* Learned helplessness (more common the longer students are in school)
+* Being aware of disrespect toward their culture or ethnicity
+* Perception of threats (real or imagined)
+* Brain anomalies
+* Drug use (especially alcohol and marijuana)
+* Perception that the assignments are irrelevant
+
+### Reward Systems
+
+Brain-generated rewards are called opiates, and they produce a natural high. You also have reward prediction systems (which especially increase motivation if the reward is random). When a reward is a surprise, the activity gets logged for the reward prediction system for the future. You get dopamine from both the ancitipation and the reward itself, although both diminish with time. Different students will also find different things rewarding.
+
+* Use rewards carefully, for short lengths of time, and for specific purposes.
+* Use cheap rewards- you can also use abstract rewards like notes of praise
+* Don't end them cold-turkey-- phase them out, develop intrinsic motivation, and step up the abstract rewards
+* If you don't develop intrinsic motivation, the absence of a reward will make the activity demotivating
+* You can't develop intrinsic motivation for senseless tasks- it needs to tie into something the learner finds meaningful
+
+Unmotivated learners usually have a rigid set of behavioral states they approach learning with. If you can get them to be in a wider range of states, you can decouple those two things.
+
+### Changing Student States
+
+States are the body's environment for making decisions. Everyone would agree to something in one state, but not in another. Managing this is key.
+
+Determine a target State. Then read their present state. If they're in a state like apathy, they were probably in a state of frustration earlier that went unaddressed. Is their state appropriate? If not, plan how you can shift their state to make the next activity work better. For example, if you want them to do an activity, have them get up and move first.
+
+* Look for ways to increase their perception of choice. Point out what their options are.
+* Eliminate threats
+* Have daily goals that incorporate choice
+* Be a positive influence
+* Manage student emotions and teach them to do it too
+* Feedback increases motivation
+* Use rituals to help with state changes (stand up, stand down), music queues, signals
