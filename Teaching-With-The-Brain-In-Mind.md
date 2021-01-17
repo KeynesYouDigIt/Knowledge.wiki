@@ -494,3 +494,54 @@ Determine a target State. Then read their present state. If they're in a state l
 * Manage student emotions and teach them to do it too
 * Feedback increases motivation
 * Use rituals to help with state changes (stand up, stand down), music queues, signals
+
+## Critical Thinking Skills
+
+Different parts of the brain have different levels of variability. The thalamus, cerebellum, and the motor cortext are pretty consistent from person to person, while the frontal lobes and sensory cortext have high degrees of variability between people. In general, there is consistent biological evidence that males are more impulsive and physical, and females are more cooperative and have better verbal memory. Be patient and accomodating of this.
+
+2 hours is the upper-limit for skills training. For adults, the sweet spot is 45-90 minutes, 3-4 times a week.
+
+"The evidence of the abysmal failure of students to transfer learning from school subjects to real-life is legendary." (Ceci & Roazzi, 1994). "Even students with a background in statistics, math, and science _do not transfer that learning_ to novel contexts." (Leshowitz, 1989) The only solution to this is real-world learning. Vary the resources available, contexts where something is applied, and the expectations. "Repetition is a fundamental quality for learning new skills" (Kilgard & Merzenich, 1998). "The practice involved in learning a skill should move from the particular subskill to a generalization of the subskill.
+
+Creative play with built-in feedback loops, and opportunities for trial-and-error learning are huge (this is what makes infants learn so quickly).
+
+When students enter an emotional state often and stays there for a long time, they're able to reenter that state more quickly and with less prompting (a "stable state"). This is true for both positive and negative emotional states.
+
+Emotional states come from 3 things:
+
+* Sensations (cold, itchy, hungry)
+* Mental state (confident, focused, scattered)
+* Feelings (disappointed, joyful, disgusted)
+
+You can only actively experience **one** aspect of your emotional state at a time. You can influence which one you're focusing on though, and that's a valuable skill for anyone to develop. It starts with checking in with yourself and figuring out which state you're in at any given time.
+
+Teachers can influence someone's state with:
+
+* The questions we ask
+* The postures, movement, and activities we use and incorporate
+* The personal encouragement we provide
+* The attitudes and opinions we hold of them
+* The respect and affirmation we give them
+* The hobbies and habits we encourage and support
+* The learning and successes they gain
+
+Help students self-identify their emotional states, and help them develop tools for self-regulating. Always aim to end activities and days "up."
+
+### Thinking Skills
+
+Students don't automatically have any of these:
+
+* Maintaining focus
+* Locating and prioritizing resources
+* Distinguishing relevance, similarity, order, differnce
+* Be able and willing to ask for help
+* Reading and summarizing content
+* Speaking/drawing/building non-linguistic representations
+* Setting goals and using feedback
+* Self-awareness of personal health and nutrition
+* Generating and testing hypotheses
+* Developing working-memory capacity
+* Organizing and mapping out ideas and information
+* Showing persistence and follow-through in the face of adversity
+
+To develop them, students need motivation, role modeling, either direct instruction or an opportunity to use the skill, time for trial/error, practice, and debriefing, and time to use and strengthen the skill in multiple contexts.
