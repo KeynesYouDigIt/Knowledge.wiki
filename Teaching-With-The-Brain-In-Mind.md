@@ -621,3 +621,26 @@ Places where memories are activated:
 Retrieval will go better if the memory is retrieved in the state that the memory was formed (same place, circumstances, emotional state). Learning in a variety of states will make memories more resilient.
 
 Memories can take a while to surface. You can take advantage of this by priming a student. They might not be able to recall something on the spot, but with a few minutes to think about it, their performance can improve dramatically. You can also give them the first letter, sing a song, or do anything that helps activate the network.
+
+## Brain-Based Teaching
+
+### Before
+
+* Think about students who will need extra help
+* Get yourself in a good emotional state
+* Prime the students days and weeks before for the content
+* Make sure everyone is feeling safe and secure
+
+### During
+
+1. Manage everyone's emotional states (humor, rituals, journaling)
+2. Hook them with a frame for the content
+3. Active learning
+4. Deepen the learning and allow for error-correction (quizzes, editing, presentations with feedback)
+  * Prevents students from turning the facts into a "gist" of things
+5. Strengthen mental models, organize information, incorporate other ideas, use mneomics, etc.
+
+### After
+
+* Allow for settling time before introducing new content
+* Review and revise frequently
