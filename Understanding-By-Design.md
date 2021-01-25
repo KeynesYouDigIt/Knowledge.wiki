@@ -85,6 +85,34 @@ Overall: To what extent is the entire unit coherent, with the elements of all 3 
 
 ## Understanding Understanding
 
+Understanding is facts acquiring meaning for the learner, seeing their relationship with other things. A tile is a fact, a pattern of tiles is an understanding. Understanding is about _transfer_. Transfer is the essence of Bloom's "application" level verbs.
+
+Bloom's definition of a new problem:
+
+* You have not received instruction or help on the problem **and** you have to do some of the following:
+  * The statement of the problem must be modified in some way before it can be attacked
+  * The statement of the problem must be placed into a model before the student can apply generalizations to it
+  * The statement of the problem requires the student to search their memory for relevant generalizations
+
+Understanding requires knowledge and skill. It's the difference between borrowing an expert's opinion and an internalized, flexible idea.
+
+There are 3 uncoverings we need to do:
+
+* Uncovering student's potential Misunderstandings, through: Focused questions, feedback, diagnostic assessment
+* Uncovering the questions, issues, and assumptions and gray areas underneath the surface
+* Uncovering the core ideas at the heart of understanding that are not obvious or counter-intuitive to novices
+
+Once we're clear about what students should eventually understand (which is difficult), we need to be clear about what counts as sufficient evidence. This breaks into two questions:
+
+* What type of work are we looking for?
+* What are we looking for in the performance (regardless of what it is) that will allow us to judge the degree of understanding?
+
+We need to craft assessments with transferrability in mind. This requires the students to demonstrate flexibility of knowledge.
+
+Different instructional approaches look identical when measuring only memory, and only diverge when you start measuring the transfer.
+
+Misunderstanding is not ignorance; it's the mapping of an idea to a new situation in a plausible but incorrect way. It actually requires knowledge and the ability to transfer.
+
 ## Gaining Clarity on Our Goals
 
 ## The Six Facets of Understanding
