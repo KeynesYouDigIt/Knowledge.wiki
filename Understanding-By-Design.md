@@ -115,6 +115,25 @@ Misunderstanding is not ignorance; it's the mapping of an idea to a new situatio
 
 ## Gaining Clarity on Our Goals
 
+Goals represent a complex mix of academic aims:
+
+* Factual
+* Conceptual
+* Procedural
+* Dispositional
+* Expert-Performance
+
+Our long-term goals are fundamental to focusing our short-term goals on what's important and not fracturing attention. Being driven by "essential questions" is at the heart of understanding. You won't ever have a final answer to the questions, but the serious pursuit of them is what the more concrete goals are driving you toward.
+
+Differentiate skill goals ("Do this discrete thing") from performance goals ("Do this complex and integrated thing well"). The college mistake is to specify performance goals without developing the skills first (including practice, feedback, remediation). Instructors assume that students have good study skills, public speaking, graphic design, group management, etc. skills, and don't help them develop them. You will need to tailor assessment to the right level- you may be able to assess knowledge with cheap tests, but you'll need guided practice for skills and authentic performances to assess the performance goals.
+
+The standard goldilocks problem:
+
+* There are too many standards (1996 study found that teachers would need 9 more years to teach all state standards if they only spent half an hour on each one)
+* The standard is too big for anyone to meet
+* The standard is too small ("Factlets") to be important
+* The standard is worded so nebulously that it will be interpretted differently by every teacher
+
 ## The Six Facets of Understanding
 
 ## Essential Questions: Doorways to Understanding
