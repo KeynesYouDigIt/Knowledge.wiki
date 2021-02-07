@@ -134,6 +134,15 @@ The standard goldilocks problem:
 * The standard is too small ("Factlets") to be important
 * The standard is worded so nebulously that it will be interpretted differently by every teacher
 
+To unpack a standard, look at the key recurring nouns, verbs, and adjectives. You're looking for an abstract, transferrable understanding.
+
+### Big Ideas
+
+"Conceptual velcro", the linchpin that holds the wheel on the axle. They're chosen for their power to explain wide varieties of ideas.
+
+### Core Tasks
+
+
 ## The Six Facets of Understanding
 
 ## Essential Questions: Doorways to Understanding
