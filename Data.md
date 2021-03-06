@@ -1,9 +1,12 @@
-## Statistics
+## Engineering
+
+
+## Analysis
+### Statistics
 
 * [[Business Statistics]]
 * [[Statistics Done Wrong]] - Reinhart
-
-## Visualization
+### Visualization
 
 * [[d3]]
 * [[Data Visualization]]
