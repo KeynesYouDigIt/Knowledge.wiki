@@ -5,14 +5,20 @@ I keep my notes on various things here.  I try to limit it to things I am active
 This wiki was stolen from Kyle Coberly https://github.com/kylecoberly/knowledge/wiki.
 
 ## The Hopper - content to review and add (if its interesting enough)
-
+*_RULES_*
+No more than 3 resources in progress, 6 on deck, 6 next up.
+Everything else should go to [[someday-content]].
 ## In Progress
-
+* What is domain driven design? talk - https://www.youtube.com/watch?v=NNFJREcalc0
+* Designing Data Intensive Applications
 
 ### On Deck
-
+* (Review and make notes) - Poor Economics
+* (Review and make notes) - [statistics for hackers](https://www.youtube.com/watch?v=Iq9DzN6mvYA)
 
 ### Next up
 * [Leaders Eat Last - Simon Sinek](https://www.amazon.com/Leaders-Eat-Last-Together-Others/dp/1543614620)
+* After Poor Economics - Duflo & Banerjee https://www.youtube.com/watch?v=Nd4BQE3K0SQ&t=12s
 
-[[someday-content]] - where I keep stuff I might read later.
+* [bayes for hackers](https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers)
+
