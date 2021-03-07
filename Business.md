@@ -1,5 +1,3 @@
-
-
 ## Strategy
 * [[Coberly-Business-Manifesto]]
 * [[Innovation]]
@@ -10,7 +8,6 @@
 * [[Zero-To-One]] - Peter Thiel
 
 ## Management
-
 * [[Management]]
 * [4 Disciplines of Execution](4-Disciplines-Of-Execution) - Sean Covey
 * [[Burnout]]
@@ -25,19 +22,26 @@
 * [[Noise]] - HBR
 * [[Training]]
 * [[Shape-Up]]
+### Agile
+* [[Agile]]
+* [[Lean and Agile Management]] - The University of Colorado
+* [[User Stories Applied]] - Mike Cohn
+* [[Definition of Done]]
+* [[The Agile Samurai]]
+* [[Learning Agile]]
+* [[Behavior-Driven Development with Cucumber]] - Richard Lawrence
+* [[XP-Explained]] - Beck
+* [[Refactoring]] - Martin
 
 ## Accounting & Finance
-
 * [[Accounting-and-Finance]] - The University of Colorado
 
 ## Marketing
-
 * [[Technology-Marketing]] - The University of Colorado
 * [[Marketing]]
 * [[Elements-of-Value]] - HBR
 
 ## Leadership
-
 * [[Leadership]]
 * [[Start-With-Why]] - Simon Sinek
 * [[Leading-Others]] - The University of Colorado
@@ -51,5 +55,4 @@
 * [[Being-a-Better-Leader]] - Ari Weinzweig
 
 ## Career Advice
-
-* [[Career Advice]]
+* [[Career-Advice]]

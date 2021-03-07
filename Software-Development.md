@@ -9,10 +9,9 @@
 ###### DDD
 * [[Domain-Driven-Design]]
 ###### OOP
-* [[The Object-Oriented Thought Process]]
-* [[Practical Object-Oriented Design]] - Metz
+* [[The-Object-Oriented-Thought-Process]]
+* [[Practical-Object-Oriented-Design]] - Metz
 ## Practice
-
 #### Language guides
 ### JavaScript
 * [[JavaScript]]
@@ -25,59 +24,79 @@
 ### Go
 * [[Go]]
 
-## Agile
-
-* [[Agile]]
-* [[Lean and Agile Management]] - The University of Colorado
-* [[User Stories Applied]] - Mike Cohn
-* [[Definition of Done]]
-* [[The Agile Samurai]]
-* [[Learning Agile]]
-* [[Behavior-Driven Development with Cucumber]] - Richard Lawrence
-* [[XP-Explained]] - Beck
-* [[Refactoring]] - Martin
-
 ## Testing
-
-* [[Testing]]
-* [[Developer-Testing]] - Alexander Tarlinder
-* [[The-Way-of-the-Web-Tester]] - Jonathan Rasmusson
+* [[Testing-theory]]
+### Frameworks
 * [[Chai]]
-* [[BDD]]
 * [[Cypress-Cucumber]]
 * [[Gherkin]]
 * [[Jest]]
 * [[Vue-Jest]]
-* [[What-To-Test]]
 * [[TDD-By-Example]] - Beck
 
 
-## Ember
-
-* [Liquid Fire](Liquid-Fire)
-* [Ember Addons](Ember-Addons)
-* [Data Adapters](Ember-Data-Adapters) - EmberConf Workshop by Igor Terzic
-
-## Web Markup
-
+## The Front-End
+### Frameworks
+* [[Vue]]
+* [[Ember]]
+### Web Markup
 * [[HTML5]]
 * [[CSS3]]
-* [[CSS Grid]]
+* [[CSS-Grid]]
 * [[SVG]]
 * [[Forms]]
-
-## Text
-
+### Text
 * [[Markdown]]
 * [[YUIDoc]]
-
-## Styling
-
+### Styling
 * [[SASS]]
 * [UI Elements](UI-Elements)
 
-## UNIX
+## Infrastructure
+* [[Amazon-Web-Services]] - David Clinton
+    * [[EC2]]
+    * [[RDS]]
+    * [[Route-53]]
+    * [[S3]]
+    * [[IAM]]
+    * [[CloudWatch]]
+* [[Continuous-Delivery]] - Jez Humble & David Farley
+* [[Cloud-Computing]]
+* [Design vs. Infrastructure](Design-Vs-Infrastructure) - Talk from Boulder Startup Week
+* [[Jekyll]]
+* [[Networking]]
+* [[Nginx]]
+* [[Raspberry-Pi]]
+* [[System-Administration]]
+* [[LAMP]]
 
+### DevOps
+* [[Docker]]
+* [[CI-Pipelines]]
+
+### Security
+* [[Authentication]]
+* [[Encryption]]
+* [[Hashing]]
+* [[HTTPS]]
+* [[OAuth]]
+* [[JWT]]
+
+
+## Tooling
+### Vim
+* [[Vim]]
+* [[Vim-Fugitive]]
+* [[Vim-Surround]]
+
+
+
+## Operating Systems
+
+### Theory
+
+### Practice
+#### UNIX
 * [[Linux]]
 * [[UNIX]]
 * [[tmux]]
@@ -86,66 +105,9 @@
 * [[awk]]
 * [[ftp]]
 * [[regex]]
-* [[Shell Scripting]]
+* [[Shell-Scripting]]
 * [UNIX Loops](UNIX-Loops)
 * [UNIX Conditionals](UNIX-Conditionals)
 * [UNIX Text Tools](Unix-Text-Tools)
-* [[UNIX Remotes]]
-* [[Video Editing]]
-
-## Vim
-
-* [[Vim]]
-* [[Vim Fugitive]]
-* [[Vim Surround]]
-
-## Infrastructure
-
-* [[Amazon Web Services]] - David Clinton
-    * [[EC2]]
-    * [[RDS]]
-    * [[Route 53]]
-    * [[S3]]
-    * [[IAM]]
-    * [[CloudWatch]]
-* [[Continuous Delivery]] - Jez Humble & David Farley
-* [[Cloud Computing]]
-* [Design vs. Infrastructure](Design-Vs-Infrastructure) - Talk from Boulder Startup Week
-* [[Jekyll]]
-* [[Networking]]
-* [[Nginx]]
-* [[Raspberry Pi]]
-* [[System Administration]]
-* [[LAMP]]
-
-## DevOps
-
-* [[Docker]]
-* [[CI Pipelines]]
-
-## CMS
-
-* [[WordPress]]
-
-## Security
-
-* [[Authentication]]
-* [[Encryption]]
-* [[Hashing]]
-* [[HTTPS]]
-* [[OAuth]]
-* [[JWT]]
-
-## Databases
-
-* [[Mongo]]
-* [[Mongoose]]
-* [[Redis]]
-
-## To Finish
-
-* [[How Linux Works]]
-* [[Ubuntu]]
-* [[A Practical Guide To Large-Scale Agile Development]]
-* [[Succeeding With Agile]] - Mike Cohn
-* [[Scrum Shortcuts]]
+* [[UNIX-Remotes]]
+* [[Video-Editing]]

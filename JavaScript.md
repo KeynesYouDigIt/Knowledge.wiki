@@ -83,11 +83,10 @@
 * [JavaScript Performance](JavaScript-Performance-Prall) - DenverScript talk by Chandler Prall
 * [[WebSockets]]
 * [[Bower]]
-* [[Vue]]
-* [[Async Await]]
+* [[Async-Await]]
 * [[Webpack]]
-* [[Functional JavaScript]] - Fogus
+* [[Functional-JavaScript]] - Fogus
 * [[lodash]]
 * [[TypeScript]]
-* [[Programming TypeScript]] - Boris Cherny
-* [[Service Worker]]
+* [[Programming-TypeScript]] - Boris Cherny
+* [[Service-Worker]]

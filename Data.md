@@ -1,5 +1,14 @@
 ## Engineering
-[[Designing-Data-Intensive-Applications]]
+
+### Theory
+* [[Designing-Data-Intensive-Applications]]
+
+### Practice
+#### Databases
+##### Document
+* [[Mongo]]
+##### In Memory
+* [[Redis]]
 
 ## AnalysisXEngineering
 [[What-data-scientists-wish-data-engineers-knew]]

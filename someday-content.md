@@ -58,6 +58,12 @@
 * Naomi Klein - No Logo
 
 
+
+
+## StatisticsXBusiness
+* [Communicating business analytics results](https://www.coursera.org/learn/communicating-business-analytics-results?fbclid=IwAR1D_4iJgb_tqysED2e9R8fUs4qVHh181XeS8v7JuMAtXaRIjLTc3idrz1g)
+
+
 ## Philosophy
 * Kiergegaard - Either/Or: A Fragment of Life
 

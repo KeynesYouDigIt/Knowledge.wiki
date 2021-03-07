@@ -1,3 +1,11 @@
+# Testing Theory
+
+##### Other resources
+* [[Developer-Testing]] - Alexander Tarlinder
+* [[The-Way-of-the-Web-Tester]] - Jonathan Rasmusson
+* [[BDD]]
+* [[What-To-Test]]
+
 ## Categories of Tests
 
 * Unit - Fast, low-level tests that target a small part of the system. A unit is a small chunk of functionality (function, class, small cluster) that can be tested in a meaningful way.
