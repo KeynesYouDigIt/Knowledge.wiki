@@ -13,7 +13,7 @@ This wiki was stolen from Kyle Coberly https://github.com/kylecoberly/knowledge/
 * _Everything else should go to [[someday-content]]._
 ##### In Progress
 * What is domain driven design? talk - https://www.youtube.com/watch?v=NNFJREcalc0
-* Designing Data Intensive Applications
+* [[Designing-Data-Intensive-Applications]]
 
 ##### On Deck
 * (Review and make notes) - Poor Economics
