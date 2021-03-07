@@ -1,4 +1,6 @@
-#### via Kyle Coberly
+
+# A Manifesto of Business Values
+_by Kyle Coberly_
 
 ## Values
 

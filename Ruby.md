@@ -1,3 +1,5 @@
+# Ruby
+
 * `#` - Comments
 * You can get the class of anything (including numbers, strings, and methods) with `.class`
 
@@ -258,3 +260,6 @@ end
 
 Person.example # some string
 ```
+
+## More
+* [[Rails]]

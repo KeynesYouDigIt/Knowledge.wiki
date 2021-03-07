@@ -1,43 +1,28 @@
-## JavaScript
+# Software Development
+## Theory
+#### Computer Science
+##### Data Structures and Algorithms
+* [[Data-Structures]]
+* [[Sorting-Algorithms]]
+* [[Search-Algorithms]]
+##### Paradigms & Patterns
+###### DDD
+* [[Domain-Driven-Design]]
+###### OOP
+* [[The Object-Oriented Thought Process]]
+* [[Practical Object-Oriented Design]] - Metz
+## Practice
 
+#### Language guides
+### JavaScript
 * [[JavaScript]]
-* [[ES2015]]
-* [Refactoring JavaScript](Refactoring-JavaScript) - Evan Burchard
-* [JavaScript Performance](JavaScript-Performance-Prall) - DenverScript talk by Chandler Prall
-* [[WebSockets]]
-* [[Bower]]
-* [[Vue]]
-* [[Async Await]]
-* [[Webpack]]
-* [[Functional JavaScript]] - Fogus
-* [[lodash]]
-* [[TypeScript]]
-* [[Programming TypeScript]] - Boris Cherny
-* [[Service Worker]]
-
-## Node
-
-* [[Node.js]]
-* [[Express]]
-* [[Passport]]
-* [[Feathers]]
-
-## Python
-
+### Python
 * [[Python]]
-
-## Java
-
+### Java
 * [[Java]]
-* [[Spring Boot]]
-
-## Ruby
-
+### Ruby
 * [[Ruby]]
-* [[Rails]]
-
-## Go
-
+### Go
 * [[Go]]
 
 ## Agile
@@ -55,21 +40,17 @@
 ## Testing
 
 * [[Testing]]
-* [[Developer Testing]] - Alexander Tarlinder
-* [[The Way of the Web Tester]] - Jonathan Rasmusson
+* [[Developer-Testing]] - Alexander Tarlinder
+* [[The-Way-of-the-Web-Tester]] - Jonathan Rasmusson
 * [[Chai]]
 * [[BDD]]
-* [[Cypress Cucumber]]
+* [[Cypress-Cucumber]]
 * [[Gherkin]]
 * [[Jest]]
 * [[Vue-Jest]]
 * [[What-To-Test]]
-* [[TDD By Example]] - Beck
+* [[TDD-By-Example]] - Beck
 
-## OOP
-
-* [[The Object-Oriented Thought Process]]
-* [[Practical Object-Oriented Design]] - Metz
 
 ## Ember
 
@@ -160,16 +141,6 @@
 * [[Mongo]]
 * [[Mongoose]]
 * [[Redis]]
-
-## Computer Science
-
-* [[Data Structures]]
-* [[Sorting Algorithms]]
-* [[Search Algorithms]]
-
-## Productivity
-
-* [[Gmail]]
 
 ## To Finish
 

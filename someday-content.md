@@ -1,13 +1,16 @@
 *_RULES_*
-* _No more than 10 resources per section._
+* _No more than 6 resources per section._
 * _If a resource is big, count it as 5 and make a todo to break it down._
 ## Data
 ### Engineering
-
 * [Modern Examples for Enterprise Integration Patterns](https://www.enterpriseintegrationpatterns.com/ramblings/eip1_examples_updated.html)
 * [graph-databases-in-action](https://www.manning.com/books/graph-databases-in-action)
 * [7 dbs in 7 weeks](https://www.amazon.com/Seven-Databases-Weeks-Modern-Movement/dp/1680502530)
 * [PGvMongo for crunching NBA data](https://tapoueh.org/blog/2014/02/aggregating-nba-data-postgresql-vs-mongodb/)
+
+### EngineeringXAnalysis
+* [Wes McKinney - Python for Data Analysis](https://www.amazon.com/gp/product/1491957662/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=quantpytho-20&creative=9325&linkCode=as2&creativeASIN=1491957662&linkId=ea8de4253cce96046e8ab0383ac71b33)
+
 ### Analysis
 #### Statistics
 

@@ -32,6 +32,8 @@ Showing processes or frameworks
 
 Tracking undefined or complex things. Loose whiteboarding. Helps facilitate group discussions.
 
+Collaboatively and slowly making one of these is a good jumping of point for [[Domain-Driven-Design]]
+
 ## Visual Discovery
 
 For big data, complex, or dynamic things.

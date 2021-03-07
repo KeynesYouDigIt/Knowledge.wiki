@@ -1,6 +1,6 @@
 # My main focus
-* [[Data]] _todo: breakdown_
-* [[Development]] _todo: breakdown as software development_ 
+* [[Data]]
+* [[Software-Development]]
 * [[Business]] _todo: breakdown_
 * [[Economics]] _todo: breakdown as International development_
 
