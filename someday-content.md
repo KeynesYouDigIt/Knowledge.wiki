@@ -1,6 +1,6 @@
 *_RULES_*
-- no more than 10 resources per section
-- if a resource is big, count it as 5 and make a todo to break it down
+* _No more than 10 resources per section._
+* _If a resource is big, count it as 5 and make a todo to break it down._
 ## Data
 ### Engineering
 
