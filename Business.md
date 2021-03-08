@@ -7,6 +7,12 @@
 * [[Red-Ocean-Traps]] - Kim & Mauborgne
 * [[Zero-To-One]] - Peter Thiel
 
+
+## PsycologyXBusiness
+_includes personal productivity and strategy_
+[[Stillness is the key]]
+
+
 ## Management
 * [[Management]]
 * [4 Disciplines of Execution](4-Disciplines-Of-Execution) - Sean Covey
