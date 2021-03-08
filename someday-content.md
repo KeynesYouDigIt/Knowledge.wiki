@@ -42,6 +42,7 @@
 * https://medium.com/@sho.miyata.1/the-object-oriented-programming-vs-functional-programming-debate-in-a-beginner-friendly-nutshell-24fb6f8625cc
 * https://www.ccs.neu.edu/home/lieber/courses/csg110/sp08/Pragmatic%20Quick%20Reference.htm 
 * https://coralteria.store/shop/bigball/domain-driven-design-tackling-complexity-in-the-heart-of-software-1st-edition-ebook-pdf-version/?msclkid=2f1e1ade091d190a82267a9b3cb6150e
+* Rich Hickey's talks on simplicity and values - https://www.youtube.com/watch?v=-6BsiVyC1kM https://www.youtube.com/watch?v=oytL881p-nQ
 
 
 ## International Development

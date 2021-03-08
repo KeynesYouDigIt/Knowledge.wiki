@@ -10,12 +10,18 @@ _No more than 3 resources in progress, 6 on deck, 6 next up. I should revist at 
 ##### In Progress
 * What is domain driven design? talk - https://www.youtube.com/watch?v=NNFJREcalc0
 * [[Designing-Data-Intensive-Applications]]
+* Stillness
+    * Ryan Holiday - Stillness is the key
+    * John Mark Comer - The Ruthless Elimination of Hurry
 
 ##### On Deck
 * (Review and make notes) - Poor Economics
 * (Review and make notes) - [statistics for hackers](https://www.youtube.com/watch?v=Iq9DzN6mvYA)
-* [Real Python - multi threading](https://realpython.com/intro-to-python-threading/)
+* Thread/Conc Pythong
+    * [Real Python - multi threading](https://realpython.com/intro-to-python-threading/)
+    * [concurency](https://python.hamel.dev/concurrency/)
 * [Real Python - Async io](https://realpython.com/async-io-python/)
+* [Kimball in the context of the modern data warehouse](https://www.youtube.com/watch?v=3OcS2TMXELU)
 
 
 ##### Next up
