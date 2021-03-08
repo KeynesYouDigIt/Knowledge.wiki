@@ -24,12 +24,12 @@
 * [[Shape-Up]]
 ### Agile
 * [[Agile]]
-* [[Lean and Agile Management]] - The University of Colorado
-* [[User Stories Applied]] - Mike Cohn
-* [[Definition of Done]]
-* [[The Agile Samurai]]
-* [[Learning Agile]]
-* [[Behavior-Driven Development with Cucumber]] - Richard Lawrence
+* [[Lean-and-Agile-Management]] - The University of Colorado
+* [[User-Stories-Applied]] - Mike Cohn
+* [[Definition-of-Done]]
+* [[The-Agile-Samurai]]
+* [[Learning-Agile]]
+* [[Behavior-Driven-Development-with-Cucumber]] - Richard Lawrence
 * [[XP-Explained]] - Beck
 * [[Refactoring]] - Martin
 

@@ -6,7 +6,7 @@ This wiki was stolen from Kyle Coberly https://github.com/kylecoberly/knowledge/
 --------
 --------
 #### The Hopper - content to review and add (if its interesting enough)
-_No more than 3 resources in progress, 6 on deck, 6 next up._
+_No more than 3 resources in progress, 6 on deck, 6 next up. I should revist at least one section a month._
 ##### In Progress
 * What is domain driven design? talk - https://www.youtube.com/watch?v=NNFJREcalc0
 * [[Designing-Data-Intensive-Applications]]
