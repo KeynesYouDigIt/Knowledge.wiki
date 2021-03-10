@@ -71,6 +71,6 @@
 ## Philosophy & Psycology
 * Baudrillard - The System of Objects (1968)
 * Baudrillard - The Consumer Society: Myths and Structures (1970)
-
+* Patrick J. Deneen - Why Liberalism Failed
 ## Psycology
 
