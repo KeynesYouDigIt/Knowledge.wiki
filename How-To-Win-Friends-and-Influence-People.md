@@ -2,12 +2,20 @@ HTWF&IP
 _Dale Carnegie_
 
 ### Fundamental Techniques in Handling people
+
+***
+
 #### Don't criticize, condemn, or complain.
 #### Give honest and sincere appreciation.
 #### Arouse in the other person an eager want.
 _incept_ in the other person a vision of how they can get what they can use what you want to provide/give/sell. _incept_ a vision of what is capable if the other person works with you (combines well with the [[Canvas Strategy]]).
 
+
+
 ### Ways to Make People Like You
+
+***
+
 Why read this book? just watch a dog.
 #### Become genuinely interested in other people.
 #### Smile.
@@ -16,7 +24,12 @@ Why read this book? just watch a dog.
 #### Talk in terms of the other persons interests.
 #### Make the other person feel important - and do it sincerely.
 
+
+
 ### How to Win People to You Way of Thinking
+
+***
+
 #### The only way to get the best of an argument is to avoid it.
 #### Show respect for the other person's opinions. Never say "you're wrong".
 #### If you are wrong, admit it quickly and emphatically.
@@ -30,7 +43,12 @@ Why read this book? just watch a dog.
 #### Dramatize your ideas.
 #### Throw down a challenge.
 
+
+
 ### Be A Leader: How to change People Without Giving Offense or Arousing Resentment
+
+***
+
 #### Begin with praise and honest appreciation.
 #### Call attention to people's mistakes indirectly.
 #### Talk about your own mistakes before criticizing the other person.
