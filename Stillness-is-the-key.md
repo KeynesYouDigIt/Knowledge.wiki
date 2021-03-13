@@ -17,11 +17,7 @@ _is he referring to a flow state here?_
 #### Limit your inputs
 Napolean didnt read his mail for a crazy amoutn of time. Fast forward to the "CNN" effect of the 90s - leaders were studied and found to be more reactive than proactive, thanks to 24 hour news cycles. T. M. I. Be content seeming stupid about extraneous things.
 
-Work the Eisenhower box!
-
-             Urgent   Not Urgent 
-Important     DO       DECIDE (schedule)
-Not Important DELEGATE DELETE
+Work the Eisenhower box! (urgent+important = DO, urgent+!important=DELEGATE, !urgent+important=DECIDE, !!=DELETE)
 
 
 
