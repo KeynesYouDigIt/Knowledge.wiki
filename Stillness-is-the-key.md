@@ -43,6 +43,9 @@ Examine your own thoughts. observe and meta observe.
 Thinking is good! it is ok to meditate on things! The thinking should be intentional, well framed. 
 _It can be exploratory, just not lazy and random. Not all who wonder are lost_
 
+#### Start Journaling
+Slap random thoughts into here like a net.
+
 
 ## Talks at Google notes
 [youtube link](https://www.youtube.com/watch?v=pg33anxyE-E)
