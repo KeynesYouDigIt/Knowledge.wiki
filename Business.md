@@ -10,7 +10,8 @@
 
 ## PsycologyXBusiness
 _includes personal productivity and strategy_
-[[Stillness is the key]]
+* [[Stillness is the key]]
+* [[How To Win Friends and Influence People]]
 
 
 ## Management
