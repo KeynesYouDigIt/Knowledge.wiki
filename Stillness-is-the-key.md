@@ -32,10 +32,16 @@ A Bowl (room, pitcher, cup, spoon, etc) is most useful when its empty::make spac
 
 Meditate.
 
+_"Over thinking" (over engingeering?) is simply incorporating irrelevant observations, anxieties, etc. it happens when you are not empty, not present._
 
 
+#### Slow Down, Think Deeply
+Mr. Rodgers and the yellow light - slow down. Observe. learn about what is "essential".
+Think about the opposite (Kruschev rushing to throw missiles in Cuba) - rash, brash, not well thought out. miss-reading Kennedy.
+Examine your own thoughts. observe and meta observe.
 
-
+Thinking is good! it is ok to meditate on things! The thinking should be intentional, well framed. 
+_It can be exploratory, just not lazy and random. Not all who wonder are lost_
 
 
 ## Talks at Google notes
