@@ -32,6 +32,8 @@ Why read this book? just watch a dog.
 
 #### The only way to get the best of an argument is to avoid it.
 #### Show respect for the other person's opinions. Never say "you're wrong".
+The Quaker that confronted a young Ben Franklin - "If you dont change the fact your always correcting and insulting people, your not likely to know much more than you know now, which isn't all that much."
+
 #### If you are wrong, admit it quickly and emphatically.
 #### Begin in a friendly way.
 #### Get the other person saying "yes, yes" immediately.
