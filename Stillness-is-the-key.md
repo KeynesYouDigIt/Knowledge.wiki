@@ -20,9 +20,7 @@ Napolean didnt read his mail for a crazy amoutn of time. Fast forward to the "CN
 Work the Eisenhower box!
 
              | Urgent   | Not Urgent 
-__________________________________________
 Important    | DO       | DECIDE (schedule)
-__________________________________________
 Not Important| DELEGATE | DELETE
 
 
