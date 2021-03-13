@@ -1,6 +1,39 @@
 # Stillness is the Key
 _Ryan Holiday_
 
+## Part 1 - The Mind
+
+#### The Domain of The Mind
+Study of Kennedy during the Cuban missile crises. He was slow, deliberate, contemplative, meditative, and listened carefully to all voices around, not just the loudest. **Empathy** eventually gave him the breakthrough idea of discussing de-escalation with Krushnev.
+
+#### Become Present
+Marina Abramović's performance piece where she sat still for ~3 months - being fully present caused people to fall into tears, had a huge impact. "The proposition here is just to empty the self. To be able to be present."
+
+Our lack of being present causes anxiety by trying to balance too much at once, and muddles performance by not allowing us to be engaged 
+_is he referring to a flow state here?_
+"The moment" that we should live in is as long as we can live presently and not take off in our minds.
+ Matthew 6:34 "Be not therefore anxious for the morrow: for the morrow will be anxious for itself. Sufficient unto the day is the evil thereof."
+
+#### Limit your inputs
+Napolean didnt read his mail for a crazy amoutn of time. Fast forward to the "CNN" effect of the 90s - leaders were studied and found to be more reactive than proactive, thanks to 24 hour news cycles. T. M. I. Be content seeming stupid about extraneous things.
+
+Work the Eisenhower box! 
+![](http://blog.yaware.com/wp-content/uploads/2015/02/box.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Talks at Google notes
 [youtube link](https://www.youtube.com/watch?v=pg33anxyE-E)
 
