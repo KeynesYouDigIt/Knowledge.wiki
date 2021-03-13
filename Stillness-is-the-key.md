@@ -28,7 +28,9 @@ It's impossible to hit and think at the same time" Yogi Berra on baseball
 Negative AND positive thoughts about something that isn't right in front of you are worth less, and should be let go. "he let those wild horses run right on by"
 
 
+A Bowl (room, pitcher, cup, spoon, etc) is most useful when its empty::make space! especially in your mind!
 
+Meditate.
 
 
 
