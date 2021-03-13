@@ -50,6 +50,9 @@ Journaling is self observation at its best. Anne Frank is an example. Research i
 
 #### Cultivate Silence
 
+#### Seek Wisdom
+What divergent schools agree on is humility and curiosity. Keep learning, ask questions, dont be prideful. Ego is the enemy.
+
 
 ## Talks at Google notes
 [youtube link](https://www.youtube.com/watch?v=pg33anxyE-E)
