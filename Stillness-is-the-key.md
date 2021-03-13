@@ -22,8 +22,10 @@ Work the Eisenhower box! (urgent+important = DO, urgent+!important=DELEGATE, !ur
 Silence breeds self awareness and attention to detail. Too much access to info and entertainment is very bad!
 
 
+#### Empty the mind 
+It's impossible to hit and think at the same time" Yogi Berra on baseball
 
-
+Negative AND positive thoughts about something that isn't right in front of you are worth less, and should be let go. "he let those wild horses run right on by"
 
 
 
