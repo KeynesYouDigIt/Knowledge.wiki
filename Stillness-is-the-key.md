@@ -46,6 +46,10 @@ _It can be exploratory, just not lazy and random. Not all who wonder are lost_
 #### Start Journaling
 Slap random thoughts into here like a net.
 
+Journaling is self observation at its best. Anne Frank is an example. Research is really good and theres hundreds of examples of successful people journaling
+
+#### Cultivate Silence
+
 
 ## Talks at Google notes
 [youtube link](https://www.youtube.com/watch?v=pg33anxyE-E)
