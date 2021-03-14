@@ -9,6 +9,7 @@
 * [[The Case Against Education]] - Bryan Caplan
 * [[Pedagogues]]
 * [[How Schools Work]] - Arne Duncan
+* [[How to Teach Programming]]
 
 ## Technique
 
