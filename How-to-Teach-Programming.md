@@ -12,3 +12,5 @@ He wasnt inherently wrong, but there is research showing alot of value in explic
 _discovery if good, but laying out and introducing what you know is not bad, it may help students discover their own path._
 
 Our brain stores in "chunks" (cat vs C A T). Giving people chunks is good.
+
+_This sort of reminds me of Amartya Sen's theory of cultural exchange - to propose and introduce is not to colonize if done right. we should propose and explain theories and code, and then promote discovery._
