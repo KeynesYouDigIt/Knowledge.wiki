@@ -16,7 +16,7 @@ _No more than 3 resources in progress, 6 on deck, 6 next up. I should revist at 
 * Stillness
     * Ryan Holiday - [[Stillness-is-the-key]]
     * John Mark Comer - The Ruthless Elimination of Hurry
-* [[how-to-win-friends-&-influence-people]]
+* [[how-to-win-friends-and-influence-people]]
 
 ##### On Deck
 * (Review and make notes) - Poor Economics
