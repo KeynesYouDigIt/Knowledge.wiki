@@ -33,4 +33,3 @@ _No more than 3 resources in progress, 6 on deck, 6 next up. I should revist at 
 * [bayes for hackers](https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers)
 * [Intro into DE](https://towardsdatascience.com/introduction-to-data-engineering-e16c9942dc2c)
 * [[Business-Statistics]]
-* [[Statistics-Done-Wrong]] - Reinhart
