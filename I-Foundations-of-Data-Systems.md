@@ -85,12 +85,17 @@ OLAP - few-many records, higher latency latency/downtime tolerance, _used to mak
         - Apache has a few Hive, Spark SQL, Tajo, Drill
 
 ##### Stars and Snowflakes: Schemas for Analytics
-* Star Schema (AKA dimensional modeling)
+* Star/Snowflake Schemas (AKA dimensional modeling)
     - Fact table holds events as rows
         - some event columns are "attributes" - single columns (eg "price")
         - others are "dimensions" - foreign key refs to other tables (eg "customers")
         - "Star" - everything proceeds from the Fact table as a point of origin
-* Snowflake Schema (variation on Star Schema)
-    - like star but with "subdimensions" at FKs inside of dimension tables
-
+        - "Snowflake" - ^^ > 2 layers
 <img src="https://techdifferences.com/wp-content/uploads/2017/12/Untitled1.jpg" width="600" height="300" />
+
+Event tables AND dim tables can be 100s of columns wide (& millions of rows long)
+
+##### Column oriented storage
+* many OLAP queries only require a few columns _at a time_, but analytics in general requires many columns.
+* in COS, _Columns_ are stored in the same file, and rows are derived from matching column files together (ORDER MATTERS)
+<img src="https://mkhernandez.files.wordpress.com/2019/01/key-value-store1.png?w=824", width="600" height="300" />
