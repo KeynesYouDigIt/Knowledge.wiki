@@ -106,4 +106,5 @@ Event tables AND dim tables can be 100s of columns wide (& millions of rows long
 * Compression is easy
     - Compress-ability is inversely related to data variety and flatness of distribution (a tall bell curve is easy to compress using a bitmap)
     - [Explored in depth in this paper, cited in book](https://stratos.seas.harvard.edu/files/stratos/files/columnstoresfntdbs.pdf)
-* COS is not to be confused with (Column Families)[https://stackoverflow.com/questions/3245267/column-family-concept-and-data-model] from the Bigtable data model (used in Cassandra and HBase)
+* COS is not to be confused with [Column Families](https://stackoverflow.com/questions/3245267/column-family-concept-and-data-model) from the Bigtable data model (used in Cassandra and HBase)
+* [COS is more poised to take advantage of modern CPU architecture](file:///Users/vincebuscarello/Downloads/16497B.pdf)
