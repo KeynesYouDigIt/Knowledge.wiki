@@ -26,7 +26,6 @@ key offset
 * Has the database gets bigger, compaction gets more complicated. This is less true of b trees.
 
 ##### B trees
-
 * B trees are older and more tried and true. 
 * These are the most widely used indexes, are the default on most RDBMSs. 
 * Each page of this index has references to ranges of key vals. In the range, a reference to an child page is made.
@@ -87,7 +86,9 @@ OLAP - few-many records, higher latency latency/downtime tolerance, _used to mak
         - others are "dimensions" - foreign key refs to other tables (eg "customers")
         - "Star" - everything proceeds from the Fact table as a point of origin
 * Snowflake Schema (variation on Star Schema)
-    - 
+    - like star but with "subdimensions" at FKs inside of dimension tables
+
+![](https://4.bp.blogspot.com/-F61UeE7GywQ/V89BzpZvyqI/AAAAAAAAHuk/HOOiLH_9VfImjTDyrGMdWogYt2ebeXalACLcB/s1600/star_schema.png =100x100)
 
 
 
