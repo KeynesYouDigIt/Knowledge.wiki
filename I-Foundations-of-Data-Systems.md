@@ -1,0 +1,87 @@
+### 2 Data models and query languages
+
+### 3 Storage and retrieval
+
+#### Data Structures That Power Your Database
+* Hash indexes make up the core. "hash" is used since it refers to splitting data, its not a hash like in cryptography.
+
+* Hash tables are just offests in bytes (goto offset and start reading there rather than 0 all the time)
+key offset
+1   0
+2   64
+13  568
+...
+
+
+##### SStables / LSM trees
+* Sorted string table/log structured merge tree.
+* Key value store index that merges pages of a ledger in the background over time.
+* Leveldb, rocksdb, Cassandra, H Base. This is a new approach to indexing data storage. 
+* Extremely fast writes, no index processing in real time (its in the background).
+* Smaller and simpler dbs are very easy to deal with.
+* Lower predictability, because compaction takes place in the background rather than as a part of the transaction.
+* Has the database gets bigger, compaction gets more complicated. This is less true of b trees.
+
+##### B trees
+* B trees are older and more tried and true. 
+* These are the most widely used indexes, are the default on most RDBMSs. 
+* Each page of this index has references to ranges of key vals. In the range, a reference to an child page is made.
+1x5y10
+ |
+ x - 2,3,4
+
+* Most databases can fit into a b tree that is three or four levels deep.
+* Usually, LSM is faster write. B tree is faster read.
+* But this is highly dependent on the data, sometimes experimentation with both is a good idea. 
+
+
+##### Other 
+* Heap file indexes can be helpful.
+* * covering indexes, which store a key, several values in one file, then point to the heap for other row information.
+
+* Multi dimensional indexes are useful for multidimensional queries (like geospatial data, lat & long).
+* * R Trees are common for this. Postgis uses GiST to produce r trees.
+
+* Fuzzy indexes for things like full text search are also important.
+* * Lucene is an example of an index that that is based on edit distance. Lucy uses finite state automaton to pull this off.
+
+* In memory databases are faster because they do not have to encode their data for the disk, not because they exist in memory as opposed to the disk.
+
+* future? -> https://www.sciencedirect.com/book/9780857098030/advances-in-non-volatile-memory-and-storage-technology
+
+#### Transaction Processing or Analytics?
+
+A transaction refers to a read or write that is performed on demand, rather than processed in batch.
+
+online transaction processing, OLTP.
+online analytic processing, OLAP.
+
+_this is a spectrum more than a black and white thing._
+OLTP - few records, lower latency/downtime tolerance, _used to record decisions, usually for the user_, use a "Database"
+OLAP - few-many records, higher latency latency/downtime tolerance, _used to make decisions, usually for the organization_, use a "Data Warehouse"
+
+#### Data Warehousing
+* Using seperate systems for OLTP and OLAP accommodates different priorities, eliminates managing resource competition. 
+* * _Sales is reporting that customers can't buy! is an analyst running a big query?_
+* * _The analyst team wont have the report ready, because a bunch of customers or bots just logged in..._
+
+* most DWs are read only _(if derived data needs to be stored, thats different)_
+* DWs tend to still be schematized/SQL _data lakes are unschematized/unstructured_
+
+* DW examples
+    - Attempts at BOTH DB/DW
+        - MS SQL Server, SAP HANA (more DW)
+    - DW Focused
+        - AWS Redshift, Teradata, Vertica, Google BigQuery, FB Presto, Cloudera Impala
+        - Apache has a few Hive, Spark SQL, Tajo, Drill
+
+##### Stars and Snowflakes: Schemas for Analytics
+* Star Schema (AKA dimensional modeling)
+    - Fact table holds events as rows
+        - some event columns are "attributes" - single columns (eg "price")
+        - others are "dimensions" - foreign key refs to other tables (eg "customers")
+        - "Star" - everything proceeds from the Fact table as a point of origin
+* Snowflake Schema (variation on Star Schema)
+    - like star but with "subdimensions" at FKs inside of dimension tables
+
+<img src="https://4.bp.blogspot.com/-F61UeE7GywQ/V89BzpZvyqI/AAAAAAAAHuk/HOOiLH_9VfImjTDyrGMdWogYt2ebeXalACLcB/s1600/star_schema.png" width="300" height="300" />
