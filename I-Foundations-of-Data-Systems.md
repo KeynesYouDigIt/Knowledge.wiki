@@ -102,3 +102,5 @@ Event tables AND dim tables can be 100s of columns wide (& millions of rows long
 * for the cost of slower writes, we get efficient reads (only read attributes you need, highly customizable to attributes of interest)
     - Writes should be a background ETL anyway
 * Compression is easy
+    - Compress-ability is inversely related to data variety and flatness of distribution (a tall bell curve is easy to compress using a bitmap)
+    - [Explored in depth in this paper, cited in book](https://stratos.seas.harvard.edu/files/stratos/files/columnstoresfntdbs.pdf)
