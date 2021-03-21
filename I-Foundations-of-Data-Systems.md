@@ -111,4 +111,4 @@ Event tables AND dim tables can be 100s of columns wide (& millions of rows long
     - This is partially because less data and less logic is loaded at once. tight, simple loops can run inside of a CPU's L1 cache.
 * you should sort by frequent attributes of interest, with the frequent values of interest first (if querying data by last month is common, sort by date descending)
 * compression is strongest on first item in sort order, with the effect weakening across sort attibutes.
-* C-store 
+* [C-store](https://web.stanford.edu/class/cs345d-01/rl/cstore.pdf) - which became [Vertica](http://vldb.org/pvldb/vol5/p1790_andrewlamb_vldb2012.pdf%E2%80%8E) - introduced the idea of multiple alternate sorts on different nodes. Nodes serve as backups to each other AND alternate sorts for different types of queries.
