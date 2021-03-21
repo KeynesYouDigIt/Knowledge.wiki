@@ -116,3 +116,5 @@ Event tables AND dim tables can be 100s of columns wide (& millions of rows long
 * compression is strongest on first item in sort order, with the effect weakening across sort attibutes.
 * [C-store](https://web.stanford.edu/class/cs345d-01/rl/cstore.pdf) - which became [Vertica](http://vldb.org/pvldb/vol5/p1790_andrewlamb_vldb2012.pdf%E2%80%8E) - introduced the idea of multiple alternate sorts on different nodes. Nodes serve as backups to each other AND alternate sorts for different types of queries.
 * Vertica braces the COS with an in-memory db, which writes to the COS in the background. This way "new" data is still available, and just takes a bit longer to join to the older data. see [C-Store 7 Years Later](http://vldb.org/pvldb/vol5/p1790_andrewlamb_vldb2012.pdf%E2%80%8E)
+* Being high read low write (or on-demand read, eventual write) DWs are a great place to use Materialized Views (cached query results that are updated in the background as configured).
+* [OLAP Cubes](https://en.wikipedia.org/wiki/OLAP_cube) extend this idea and store data aggregations across common dimensions.
