@@ -6,9 +6,9 @@
 ### 3 Storage and retrieval
 
 #### Data Structures That Power Your Database
-Hash indexes make up the core. "hash" is used since it refers to splitting data, its not a hash like in cryptography.
+* Hash indexes make up the core. "hash" is used since it refers to splitting data, its not a hash like in cryptography.
 
-Hash tables are just offests in bytes (goto offset and start reading there rather than 0 all the time)
+* Hash tables are just offests in bytes (goto offset and start reading there rather than 0 all the time)
 key offset
 1   0
 2   64
@@ -71,6 +71,21 @@ OLTP - few records, lower latency/downtime tolerance, _used to record decisions,
 OLAP - few-many records, higher latency latency/downtime tolerance, _used to make decisions, usually for the organization_, use a "Data Warehouse"
 
 #### Data Warehousing
+* Using seperate systems for OLTP and OLAP accommodates different priorities, eliminates managing resource competition. 
+* * _Sales is reporting that customers can't buy! is an analyst running a big query?_
+* * _The analyst team wont have the report ready, because a bunch of customers or bots just logged in..._
+
+* most DWs are read only _(if derived data needs to be stored, thats different)_
+* DWs tend to still be schematized/SQL _data lakes are unschematized/unstructured_
+
+* DW examples
+* * Attemps at BOTH DB/DW - MS SQL Server, SAP HANA (more DW)
+* * $$ - AWS Redshift, Teradata, Vertica
+* * "SQL on Hadoop"
+* * * Apache: Hive, Spark SQL, Tajo, Drill
+* * * Presto, Impala, BigQuery
+
+##### Stars and Snowflakes: Schemas for Analytics
 
 
 
