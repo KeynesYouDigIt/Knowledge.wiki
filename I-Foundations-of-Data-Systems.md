@@ -98,7 +98,9 @@ Event tables AND dim tables can be 100s of columns wide (& millions of rows long
 ##### Column oriented storage
 * many OLAP queries only require a few columns _at a time_, but analytics in general requires many columns.
 * in COS, _Columns_ are stored in the same file, and rows are derived from matching column files together (ORDER MATTERS)
+
 <img src="https://mkhernandez.files.wordpress.com/2019/01/key-value-store1.png?w=824" width="500" height="300" />
+
 * for the cost of slower writes, we get efficient reads (only read attributes you need, highly customizable to attributes of interest)
     - Writes should be a background ETL anyway
 * Compression is easy
