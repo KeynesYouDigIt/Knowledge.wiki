@@ -18,15 +18,10 @@ key offset
 
 ##### SStables / LSM trees
 * Sorted string table/log structured merge tree.
-
 * Key value store index that merges pages of a ledger in the background over time.
 * Leveldb, rocksdb, Cassandra, H Base. This is a new approach to indexing data storage. 
-
-++
 * Extremely fast writes, no index processing in real time (its in the background).
 * Smaller and simpler dbs are very easy to deal with.
-
---
 * Lower predictability, because compaction takes place in the background rather than as a part of the transaction.
 * Has the database gets bigger, compaction gets more complicated. This is less true of b trees.
 
@@ -40,7 +35,6 @@ key offset
  x - 2,3,4
 
 * Most databases can fit into a b tree that is three or four levels deep.
-
 * Usually, LSM is faster write. B tree is faster read.
 * But this is highly dependent on the data, sometimes experimentation with both is a good idea. 
 
@@ -79,16 +73,21 @@ OLAP - few-many records, higher latency latency/downtime tolerance, _used to mak
 * DWs tend to still be schematized/SQL _data lakes are unschematized/unstructured_
 
 * DW examples
-* * Attemps at BOTH DB/DW - MS SQL Server, SAP HANA (more DW)
-* * $$ - AWS Redshift, Teradata, Vertica
-* * "SQL on Hadoop"
-* * * Apache: Hive, Spark SQL, Tajo, Drill
-* * * Presto, Impala, BigQuery
+    - Attempts at BOTH DB/DW
+        - MS SQL Server, SAP HANA (more DW)
+    - DW Focused
+        - AWS Redshift, Teradata, Vertica, Google BigQuery, FB Presto, Cloudera Impala
+        - Apache has a few Hive, Spark SQL, Tajo, Drill
 
 ##### Stars and Snowflakes: Schemas for Analytics
 
-
-
+* Star Schema (AKA dimensional modeling)
+    - Fact table holds events as rows
+        - some event columns are "attributes" - single columns (eg "price")
+        - others are "dimensions" - foreign key refs to other tables (eg "customers")
+        - "Star" - everything proceeds from the Fact table as a point of origin
+* Snowflake Schema (variation on Star Schema)
+    - 
 
 
 
