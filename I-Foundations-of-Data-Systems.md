@@ -93,4 +93,4 @@ OLAP - few-many records, higher latency latency/downtime tolerance, _used to mak
 * Snowflake Schema (variation on Star Schema)
     - like star but with "subdimensions" at FKs inside of dimension tables
 
-<img src="https://4.bp.blogspot.com/-F61UeE7GywQ/V89BzpZvyqI/AAAAAAAAHuk/HOOiLH_9VfImjTDyrGMdWogYt2ebeXalACLcB/s1600/star_schema.png" width="300" height="300" />
+<img src="https://cdn.buttercms.com/xV30EHtSnKPGzyBgG91Y" width="300" height="300" />
