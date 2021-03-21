@@ -98,6 +98,9 @@ Event tables AND dim tables can be 100s of columns wide (& millions of rows long
 ##### Column oriented storage
 * many OLAP queries only require a few columns _at a time_, but analytics in general requires many columns.
 * in COS, _Columns_ are stored in the same file, and rows are derived from matching column files together (ORDER MATTERS)
+* amazing big reads, slow writes.
+    - b-trees are basically impossible. updates are hard due to compression.
+    - LSM-trees are more feasible.
 
 <img src="https://mkhernandez.files.wordpress.com/2019/01/key-value-store1.png?w=824" width="500" height="300" />
 
@@ -112,3 +115,4 @@ Event tables AND dim tables can be 100s of columns wide (& millions of rows long
 * you should sort by frequent attributes of interest, with the frequent values of interest first (if querying data by last month is common, sort by date descending)
 * compression is strongest on first item in sort order, with the effect weakening across sort attibutes.
 * [C-store](https://web.stanford.edu/class/cs345d-01/rl/cstore.pdf) - which became [Vertica](http://vldb.org/pvldb/vol5/p1790_andrewlamb_vldb2012.pdf%E2%80%8E) - introduced the idea of multiple alternate sorts on different nodes. Nodes serve as backups to each other AND alternate sorts for different types of queries.
+* Vertica braces the COS with an in-memory db, which writes to the COS in the background. This way "new" data is still available, and just takes a bit longer to join to the older data. see [C-Store 7 Years Later](http://vldb.org/pvldb/vol5/p1790_andrewlamb_vldb2012.pdf%E2%80%8E)
