@@ -13,9 +13,10 @@ _No more than 3 resources in progress, 6 on deck, 6 next up. I should revist at 
 ##### In Progress
 * What is domain driven design? talk - https://www.youtube.com/watch?v=NNFJREcalc
 * [[Designing-Data-Intensive-Applications]]
+    - [Kimball in the context of the modern data warehouse](https://www.youtube.com/watch?v=3OcS2TMXELU)
 * Stillness
-    * Ryan Holiday - [[Stillness-is-the-key]]
-    * John Mark Comer - The Ruthless Elimination of Hurry
+    - Ryan Holiday - [[Stillness-is-the-key]]
+    - John Mark Comer - The Ruthless Elimination of Hurry
 * [[how-to-win-friends-and-influence-people]]
 
 ##### On Deck
@@ -25,7 +26,7 @@ _No more than 3 resources in progress, 6 on deck, 6 next up. I should revist at 
     * [Real Python - multi threading](https://realpython.com/intro-to-python-threading/)
     * [concurency](https://python.hamel.dev/concurrency/)
 * [Real Python - Async io](https://realpython.com/async-io-python/)
-* [Kimball in the context of the modern data warehouse](https://www.youtube.com/watch?v=3OcS2TMXELU)
+* [Speeding up SQL queries by orders of magnitude using UNION](https://www.foxhound.systems/blog/sql-performance-with-union/)
 
 
 ##### Next up
