@@ -8,7 +8,7 @@ _Dale Carnegie_
 #### Don't criticize, condemn, or complain.
 #### Give honest and sincere appreciation.
 #### Arouse in the other person an eager want.
-_incept_ in the other person a vision of how they can get what they can use what you want to provide/give/sell. _incept_ a vision of what is capable if the other person works with you (combines well with the [[Canvas Strategy]]).
+* _incept_ in the other person a vision of how they can get what they can use what you want to provide/give/sell. _incept_ a vision of what is capable if the other person works with you (combines well with the [[Canvas Strategy]]).
 
 
 
@@ -32,10 +32,13 @@ Why read this book? just watch a dog.
 
 #### The only way to get the best of an argument is to avoid it.
 #### Show respect for the other person's opinions. Never say "you're wrong".
-The Quaker that confronted a young Ben Franklin - "If you dont change the fact your always correcting and insulting people, your not likely to know much more than you know now, which isn't all that much."
-"I judge people by their principles, not my own" MLK
+* The Quaker that confronted a young Ben Franklin - "If you dont change the fact your always correcting and insulting people, your not likely to know much more than you know now, which isn't all that much."
+
+* "I judge people by their principles, not my own" MLK
 
 #### If you are wrong, admit it quickly and emphatically.
+* This incurs instant admiration and sympathy (usually). it disarms people.
+
 #### Begin in a friendly way.
 #### Get the other person saying "yes, yes" immediately.
 #### Let the other person do a great deal of the talking.
