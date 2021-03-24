@@ -7,6 +7,7 @@
 * [graph-databases-in-action](https://www.manning.com/books/graph-databases-in-action)
 * [7 dbs in 7 weeks](https://www.amazon.com/Seven-Databases-Weeks-Modern-Movement/dp/1680502530)
 * [PGvMongo for crunching NBA data](https://tapoueh.org/blog/2014/02/aggregating-nba-data-postgresql-vs-mongodb/)
+* https://github.com/andkret/cookbook
 
 ### EngineeringXAnalysis
 * [Wes McKinney - Python for Data Analysis](https://www.amazon.com/gp/product/1491957662/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=quantpytho-20&creative=9325&linkCode=as2&creativeASIN=1491957662&linkId=ea8de4253cce96046e8ab0383ac71b33)
