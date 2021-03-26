@@ -58,7 +58,7 @@
 ### Activism
 * Naomi Klein - Shock Doctrine 
 * Naomi Klein - No Logo
-
+* Crane Brinton - The Anatomy of Revolution (describes the over correcting nature of revolutions)
 
 
 
