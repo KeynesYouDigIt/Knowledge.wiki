@@ -10,6 +10,7 @@ The OG, by far the most common. Heavily structured and schematized.
 Quickly rising, excellent for data where the relationships are more important than the underlying data AND OR relationships often follow many points, not just one. Invented to deal with social networks, can be used for much more.
 
 ### 3 Storage and retrieval
+[1.3-Storage-and-retrieval]
 
 #### Data Structures That Power Your Database
 * Hash indexes make up the core. "hash" is used since it refers to splitting data, its not a hash like in cryptography.
