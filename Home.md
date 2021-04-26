@@ -20,6 +20,7 @@ _No more than 3 resources in progress, 6 on deck, 6 next up. I should revist at 
 * [[how-to-win-friends-and-influence-people]]
 
 ##### On Deck
+* https://www.unicef.org/media/93781/file/gavi-unicef-digital-technology-immunization-2021.pdf
 * (Review and make notes) - Poor Economics
 * (Review and make notes) - [statistics for hackers](https://www.youtube.com/watch?v=Iq9DzN6mvYA)
 * Thread/Conc Pythong
