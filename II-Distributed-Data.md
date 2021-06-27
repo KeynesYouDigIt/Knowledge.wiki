@@ -7,3 +7,5 @@
 [[2.8-The-Trouble-With-Distributed-Systems]]
 
 [[2.9-Consistency-And-Consensus]]
+
+[[Designing-Data-Intensive-Applications]]
