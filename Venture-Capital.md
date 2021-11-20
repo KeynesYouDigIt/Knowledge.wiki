@@ -2,7 +2,8 @@
 
 THERE IS NO APPLICATION. NO TRADITIONAL WAY.
 
-OFFER VALUE TO GET A DEAL FLOW, do this for years, maybe you get an invite.
+OFFER VALUE to the community and founders,, do this for years, maybe you get an invite.
+It's all abotu deal flow - you know good entrepreneurs, you can close deals with them.
 
 
 Vincent Buscarello
