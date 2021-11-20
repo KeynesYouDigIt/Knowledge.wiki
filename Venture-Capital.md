@@ -1,6 +1,10 @@
 ## Getting In 
 
 THERE IS NO APPLICATION. NO TRADITIONAL WAY.
+
+OFFER VALUE TO GET A DEAL FLOW, do this for years, maybe you get an invite.
+
+
 Vincent Buscarello
 ey! Has anyone done the transition from the engineer role to VC/investment? The most obvious path I see so far are engineering partner roles where most of the work is tech due diligence. Any opinions?
 :eyes:
