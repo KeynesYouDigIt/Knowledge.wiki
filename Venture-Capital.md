@@ -6,6 +6,7 @@ OFFER VALUE to the community and founders,, do this for years, maybe you get an 
 It's all abotu deal flow - you know good entrepreneurs, you can close deals with them.
 
 
+Via aqcuired slack.
 Vincent Buscarello
 ey! Has anyone done the transition from the engineer role to VC/investment? The most obvious path I see so far are engineering partner roles where most of the work is tech due diligence. Any opinions?
 :eyes:
