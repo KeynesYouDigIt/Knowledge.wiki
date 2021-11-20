@@ -6,7 +6,7 @@
 * [[Platforms]]
 * [[Red-Ocean-Traps]] - Kim & Mauborgne
 * [[Zero-To-One]] - Peter Thiel
-
+* [[Venture Capital]]
 
 ## PsycologyXBusiness
 _includes personal productivity and strategy_
