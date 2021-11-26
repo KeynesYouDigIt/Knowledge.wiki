@@ -24,7 +24,8 @@
 
 ## Party Like It's 1999
 
-* If you can identify a delusional popular belief, you can find what lies hidden behind it: the contrarian truth
+* If you can identify a delusional popular belief, you can find what lies hidden behind it: the contrarian truth.
+> Madness is rare and individuals, but in groups it is the rule.  -Napoleon
 * The 90's are remembered well, but are mostly marked by an old world that couldn't keep up with globalization: manufacturing collapse, wars, the Russian economy collapsing, and the stock market tanking. Tech started to become the only thing going well.
 
 The lessons startups have taken away from the dot-com crash:
