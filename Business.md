@@ -12,10 +12,14 @@ _[[why-do-I-care-about-business]]_
 * [[Venture Capital]]
 
 #### For Good
-##### b4g playbook
-[[businesses doing good by doing well]]
-[[plays for founders]]
-[[plays for employees]]
+#### b4g playbook
+##### examples of business models that make profit and have a uniquely positive impact on people
+* [[businesses doing good by doing well]]
+
+##### examples of tactics people can use to empower businesses to do more good
+* [[plays for founders]] 
+* [[plays for employees]]
+* [[plays for investors]]
 
 ## PsycologyXBusiness
 _includes personal productivity and strategy_
