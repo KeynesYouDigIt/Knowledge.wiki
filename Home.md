@@ -41,3 +41,4 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revist
 * [[Business-Statistics]]
 * https://en.wikipedia.org/wiki/Distributed_hash_table
 * [in the begining was the command line](http://project.cyberpunk.ru/lib/in_the_beginning_was_the_command_line/)
+* https://dataorienteddesign.com/dodbook/node2.html
