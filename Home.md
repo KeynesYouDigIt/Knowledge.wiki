@@ -44,5 +44,6 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revist
 * [in the begining was the command line](http://project.cyberpunk.ru/lib/in_the_beginning_was_the_command_line/)
 * https://dataorienteddesign.com/dodbook/node2.html
 * https://medium.com/@anyengineer/how-much-i-made-as-a-really-good-engineer-at-facebook-9366151b52db
+* https://causeartist.com/changing-the-world-through-social-impact-investing/
 * https://stackabuse.com/basics-of-memory-management-in-python/
 * https://maximebeauchemin.medium.com/functional-data-engineering-a-modern-paradigm-for-batch-data-processing-2327ec32c42a
