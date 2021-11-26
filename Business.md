@@ -69,5 +69,6 @@ _includes personal productivity and strategy_
 ## Investing
 
 #### VC & Angel
+[[getting a job at a vc firm]]
 
 #### Stonks
