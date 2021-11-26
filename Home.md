@@ -12,6 +12,7 @@ _This wiki was stolen from Kyle Coberly https://github.com/kylecoberly/knowledge
 _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revist at least one section a month._
 ##### In Progress
 * https://impacthub.net/impact-publication-2021/
+* https://github.com/KeynesYouDigIt/Knowledge/wiki/A-really-long-thread-of-Node-and-why-types-of-buffering-are-sometimes-more-efficient
 * What is domain driven design? talk - https://www.youtube.com/watch?v=NNFJREcalc
 * [[Designing-Data-Intensive-Applications]]
     - [Kimball in the context of the modern data warehouse](https://www.youtube.com/watch?v=3OcS2TMXELU)
