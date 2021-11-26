@@ -154,7 +154,7 @@ Guidelines:
 * The ideal board size is 3, but no more than 5 unless publicly trade. Large boards offer effectively no oversight at all- it's just cover for whatever microdictator runs the organization.
 * Everyone involved with your company should be full-time, in person, on salary.
 * The CEO of a early-stage, venture-backed startup should never make more than $150k a year in salary. Too much incentivizes them to defend the status quo. Grabbing cash from a company overprioritizes getting value from the company now rather than investing in the future.
-* Keep everyone's equity secret (??)
+* Keep everyone's equity secret (* Vince opinion - WTF??)
 
 A founding lasts as long as the company is creating new things, and ends when the creation stops.
 
