@@ -18,7 +18,8 @@
   * A startup is the largest group of people you can convince of a plan to build a different future
 
 > Bureaucratic hierarchies move slowly, and entrenched interests shy away from risk. In the most dysfunctional organizations, signaling that the work is being done becomes a better strategy for career advancement than actually doing work (if this describes your company, you should quit now).
-_Massive crossover here with [[the innovator's dilemma]]!_ 
+
+* _Massive crossover here with [[the innovator's dilemma]]!_ 
 
 
 ## Party Like It's 1999
