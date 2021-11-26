@@ -4,6 +4,7 @@ _[[why-do-I-care-about-economics]]_
 
 ## To Finish
 
+* [[Capital]] - Piketty
 * [[Antifragile]] - NNT
 * [[The Thomas Sowell Reader]] - Thomas Sowell
 * [[The Housing Boom & Bust]] - Thomas Sowell
