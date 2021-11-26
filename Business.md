@@ -59,7 +59,4 @@ _includes personal productivity and strategy_
 * [[Tattoos-On-The-Heart]] - Greg Boyle
 * [[Stoicism]]
 * [[Managing-Ourselves]] - Ari Weinzweig
-* [[Being-a-Better-Leader]] - Ari Weinzweig
-
-## Career Advice
-* [[Career-Advice]]
+* [[Being-a-Better-Leader]] - Ari Weinzwei
