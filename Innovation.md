@@ -1,3 +1,7 @@
+## Innovation isn't over
+As long as there's Moore's law or something like Moore's law, it isn't over. New businesses and new ideas are going to be important and interesting. (paraphrase from Mark Andreessen)
+
+
 
 ## Why big companies can't innovate
 * Incumbent's internal systems (metrics, resource allocation, incentives, recruitment, investment, and promotion) are always set up to support the old model. (see [[the innovator's dilemma]]).
@@ -14,6 +18,8 @@ You can create temporary organizations staffed with consultants and contractors 
 
 ## Transformative Business Models
 _how to actually make money via innovation_
+
+* Just because the technology makes sense for my product standpoint doesn't mean the technology from a technical standpoint is actually ready, see the Nintendo 64 and Mark Andreessen's second job
 
 [Original article](https://hbr.org/2016/10/the-transformative-business-model)
 Over time, a single business model (how a company creates and captures value) starts to dominate an industry. Transformative business models either displace incumbents or force competitors to adopt them. They are usually spurred by a new technology.
