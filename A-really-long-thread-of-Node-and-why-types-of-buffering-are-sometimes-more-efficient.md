@@ -1,3 +1,5 @@
+Mikey Sleevi  
+
 There are many records that need to move from a NoSQL instance into a SQL instance.
 I am going to ignore the database components of this transaction, although I suspect this would have gone much faster with a few UPDATEs handling 100K records at a time. We are going to talk about why it is a problem to have too many Promises at once. I will try to reference as much material as I can going through this, but if you need further clarification just ask.
 We have to start with a bit of background here, just so we are all on the same playing field. Node.js, at it's core, is a combination of a few different things. The two main things we are going to talk about are the engine (in this case, V8) and the event loop (in this case, libuv). In general, most of the stuff you read about the event loop is wrong. The event loop has 7 phases (not 4!), however 2 of them are ignored and one is more of a background process in Node.js. Those phases are (ref: https://github.com/libuv/libuv/blob/v1.x/src/unix/core.c#L369-426)...
