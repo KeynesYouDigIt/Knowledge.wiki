@@ -2,7 +2,7 @@
 
 To be honest, my real "reason for being" or "raison d'etre" is just that I was born. Didn't have much say in that :). But that's why everyone exists.
 
-As may already be obvious I am a christian too, so my real "reason for continuing to exist" is to glorify God. But that's true of every christian.
+As may already be obvious I am a christian too, so my real "reason for continuing to exist" is to glorify God. But that's true of every everyone we believe.
 
 What this wiki is really interested in is my raison d'agir - reason to _act_. To do _anything_ besides walk around singing hymns (which to be fair doesn't sound all that bad).
 
