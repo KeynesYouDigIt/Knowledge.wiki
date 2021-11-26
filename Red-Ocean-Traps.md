@@ -1,6 +1,6 @@
 ## As opposed to the "Blue Ocean"
 
-Blue Oceans can be thought of as markets that do not exist yet. The microwave oven would have been a blue ocean in the 1970s. Conversely, Red Oceans can be thought of as all the marketplaces which currently exist. So, whilst microwave ovens were definitely blue ocean in the 1970’s, today they are definitely a red ocean space. (source)[https://expertprogrammanagement.com/2011/04/red-ocean-strategy/]
+Blue Oceans can be thought of as markets that do not exist yet. The microwave oven would have been a blue ocean in the 1970s. Conversely, Red Oceans can be thought of as all the marketplaces which currently exist. So, whilst microwave ovens were definitely blue ocean in the 1970’s, today they are definitely a red ocean space. [source](https://expertprogrammanagement.com/2011/04/red-ocean-strategy/)
 
 
 ## Seeing Market-Creating Strategies as Customer-Oriented Approaches
