@@ -90,7 +90,7 @@ Characteristics of monopoly:
 
 * **Start small and monopolize a small market**- The perfect target is a small group of particular people concentrated together and served by few/no competitors
 * **Scaling up**- expand into other areas you can monopolize
-* **Don't disrupt**- Disruption is about threats to incumbents, you want to not compare yourself to incumbents at all because then you're competing
+* **Don't disrupt**- Disruption is about threats to incumbents, you want to not compare yourself to incumbents at all because then you're competing. Focus on what you're building and not who you're fighting.
 * **The last will be first**- Make the last great development in a specific market and then enjoy years of monopoly
 
 ## You Are Not A Lottery Ticket
