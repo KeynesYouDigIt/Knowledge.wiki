@@ -12,4 +12,6 @@ _it also has a [[raison d'agir]]._
 
 #### [[Brain Dump]] - where I take notes that haven't been organized yet.
 
+#### [The Main Trello](https://trello.com/b/tNJiqBEY/main) - keeping track of projects and ideas for projects.
+
 --------
