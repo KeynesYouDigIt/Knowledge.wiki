@@ -1,5 +1,7 @@
-Aunt Bertha
+There are TONS of these, checkout
 
-Patagonia
+https://bcorporation.net/directory
+https://www.socialcapital.com/
+..... SO MANY
 
-stuff...
+I really don't know the best way to make a list here :) not enough time to keep it updated.
