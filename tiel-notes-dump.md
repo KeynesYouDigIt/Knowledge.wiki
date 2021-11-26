@@ -172,3 +172,5 @@ The idea is to get to the it independent of what surrounds the it
 
 Vincent Buscarello  11:18 PM
 To me it's like andreessen can obsess about the future because he's so good at understanding history and because he likes history
+
+Don Valentine wherever there's turmoil there's indecision and wherever there's indecision there's opportunity
