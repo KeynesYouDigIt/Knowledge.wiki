@@ -8,8 +8,8 @@ _it also has a [[raison d'agir]]._
 
 --------
 
-#### [[notes dump]] - where I take notes that haven't been organized yet.
-
 #### [[The Hopper]] - content to review and add (if its interesting enough).
+
+#### [[Brain Dump]] - where I take notes that haven't been organized yet.
 
 --------
