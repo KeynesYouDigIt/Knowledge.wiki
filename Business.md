@@ -1,7 +1,6 @@
 _[[why-do-I-care-about-business]]_
 
 ## Strategy
-#### General
 * [[Coberly-Business-Manifesto]]
 * [[Innovation]]
 * [[Reorgs]]
@@ -11,15 +10,9 @@ _[[why-do-I-care-about-business]]_
 * [[Zero-To-One]] - Peter Thiel
 * [[Venture Capital]]
 
-#### For Good
-#### b4g playbook
-##### examples of business models that make profit and have a uniquely positive impact on people
-* [[businesses doing good by doing well]]
 
-##### examples of tactics people can use to empower businesses to do more good
-* [[plays for founders]] 
-* [[plays for employees]]
-* [[plays for investors]]
+#### [[strategy for b4gs]] 
+(businesses that that make profit and have a uniquely positive impact on people)
 
 ## PsycologyXBusiness
 _includes personal productivity and strategy_
