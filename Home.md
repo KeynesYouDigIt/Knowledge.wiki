@@ -9,7 +9,7 @@ _This wiki was stolen from Kyle Coberly https://github.com/kylecoberly/knowledge
 --------
 
 #### The Hopper - content to review and add (if its interesting enough)
-_No more than 3 resources in progress, 6 on deck, 6 next up. I should revist at least one section a month._
+_No more than 3 resources in progress, 6 on deck, 50 in next up. I should revist at least one section a month._
 ##### In Progress
 * https://impacthub.net/impact-publication-2021/
 * What is domain driven design? talk - https://www.youtube.com/watch?v=NNFJREcalc
@@ -39,3 +39,5 @@ _No more than 3 resources in progress, 6 on deck, 6 next up. I should revist at 
 * [bayes for hackers](https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers)
 * [Intro into DE](https://towardsdatascience.com/introduction-to-data-engineering-e16c9942dc2c)
 * [[Business-Statistics]]
+* https://en.wikipedia.org/wiki/Distributed_hash_table
+* [in the begining was the command line](http://project.cyberpunk.ru/lib/in_the_beginning_was_the_command_line/)
