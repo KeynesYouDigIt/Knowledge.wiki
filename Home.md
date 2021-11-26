@@ -8,7 +8,7 @@ _This wiki was stolen from Kyle Coberly https://github.com/kylecoberly/knowledge
 --------
 --------
 
-#### The Hopper - content to review and add (if its interesting enough)
+#### [[The Hopper]] - content to review and add (if its interesting enough)
 _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revist at least one section a month._
 ##### In Progress
 * https://impacthub.net/impact-publication-2021/
