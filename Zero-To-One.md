@@ -215,7 +215,12 @@ The seven questions every business must answer:
 6. **The durability question**: Will your market position be defensible 10 and 20 years into the future?
 7. **The secret question**: Have you identified a unique opportunity that other's don't see?
 
-The problem with social entrepreneurship: If something is "socially good" if it is good _for_ society, or only _seen_ as good _by_ society. Anything that is good enough to receive applause from all audiences can only be conventional, and true innovation requires something different.
+The problem with social entrepreneurship: If something is "socially good" if it is good _for_ society, or only _seen_ as good _by_ society. 
+(* vince's opinion - dafaq dude no. This completely ignores positive & negative externalities. Social entrepreneurship focuses heavily on positive externalities being a part of the business model - value that is not captured in the transaction and maybe not captured at all.)
+
+Anything that is good enough to receive applause from all audiences can only be conventional, and true innovation requires something different.
+( * vince's opinion - this is true.)
+
 
 ## The Founder's Paradox
 
