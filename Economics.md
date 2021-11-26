@@ -1,4 +1,4 @@
-_[[why-do-I-care-about-data]]_
+_[[why-do-I-care-about-economics]]_
 
 * [[Messy]] - Tim Harford
 
