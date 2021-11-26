@@ -1,3 +1,11 @@
+## removed from [[innovation]]
+* Data is:
+    * Scalable - Moreso than physical production
+    * Defensible - Hard for a competitor to replicate
+    * Reinforcable - Better over time for free
+* Output-based metrics favor traditional execution. Measure things that favor long-term strategy.
+
+
 # Stuff from marc andreesen
 ### On innovation
 As long as there's Moore's law or something like Moore's law, it isn't over. New businesses and new ideas are going to be important and interesting
