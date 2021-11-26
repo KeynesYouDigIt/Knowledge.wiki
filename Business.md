@@ -29,7 +29,7 @@ _includes personal productivity and strategy_
 * [[Noise]] - HBR
 * [[Training]]
 * [[Shape-Up]]
-### Agile
+#### Agile
 * [[Agile]]
 * [[Lean-and-Agile-Management]] - The University of Colorado
 * [[User-Stories-Applied]] - Mike Cohn
