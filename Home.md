@@ -25,7 +25,7 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revist
 * https://www.unicef.org/media/93781/file/gavi-unicef-digital-technology-immunization-2021.pdf
 * (Review and make notes) - Poor Economics
 * (Review and make notes) - [statistics for hackers](https://www.youtube.com/watch?v=Iq9DzN6mvYA)
-* WRITE [[operating economic philosophy]], [[does the system change you]], [[can business do good]], [[businesses doing good by doing well]]
+* WRITE into [[operating economic philosophy]], [[does the system change you]], [[[strategy for b4gs]]
 * Thread/Conc Python
     * [Real Python - multi threading](https://realpython.com/intro-to-python-threading/)
     * [concurency](https://python.hamel.dev/concurrency/)
