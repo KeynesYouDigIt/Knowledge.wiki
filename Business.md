@@ -14,7 +14,9 @@ _includes personal productivity and strategy_
 * [[How To Win Friends and Influence People]]
 
 
-## Management
+## Leading People
+
+### Day to day (management)
 * [[Management]]
 * [4 Disciplines of Execution](4-Disciplines-Of-Execution) - Sean Covey
 * [[Burnout]]
@@ -40,15 +42,7 @@ _includes personal productivity and strategy_
 * [[XP-Explained]] - Beck
 * [[Refactoring]] - Martin
 
-## Accounting & Finance
-* [[Accounting-and-Finance]] - The University of Colorado
-
-## Marketing
-* [[Technology-Marketing]] - The University of Colorado
-* [[Marketing]]
-* [[Elements-of-Value]] - HBR
-
-## Leadership
+### The Big Picture (Leadership)
 * [[Leadership]]
 * [[Start-With-Why]] - Simon Sinek
 * [[Leading-Others]] - The University of Colorado
@@ -60,3 +54,12 @@ _includes personal productivity and strategy_
 * [[Stoicism]]
 * [[Managing-Ourselves]] - Ari Weinzweig
 * [[Being-a-Better-Leader]] - Ari Weinzwei
+
+
+## Accounting & Finance
+* [[Accounting-and-Finance]] - The University of Colorado
+
+## Marketing
+* [[Technology-Marketing]] - The University of Colorado
+* [[Marketing]]
+* [[Elements-of-Value]] - HBR
