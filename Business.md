@@ -64,6 +64,8 @@ _includes personal productivity and strategy_
 * [[Marketing]]
 * [[Elements-of-Value]] - HBR
 
+## Founding
+
 ## Investing
 
 #### VC & Angel
