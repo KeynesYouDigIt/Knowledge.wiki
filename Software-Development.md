@@ -111,3 +111,7 @@
 * [UNIX Text Tools](Unix-Text-Tools)
 * [[UNIX-Remotes]]
 * [[Video-Editing]]
+
+
+## Software Career Advice
+* [[Career-Advice]]
