@@ -42,7 +42,7 @@ _includes personal productivity and strategy_
 * [[XP-Explained]] - Beck
 * [[Refactoring]] - Martin
 
-### The Big Picture (Leadership)
+### The Big Picture (leadership)
 * [[Leadership]]
 * [[Start-With-Why]] - Simon Sinek
 * [[Leading-Others]] - The University of Colorado
