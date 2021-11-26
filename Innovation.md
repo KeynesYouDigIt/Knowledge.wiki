@@ -1,4 +1,4 @@
-* Incumbent's internal systems (metrics, resource allocation, incentives, recruitment, investment, and promotion) are always set up to support the old model. (see [[the innovator's dilemma]].
+* Incumbent's internal systems (metrics, resource allocation, incentives, recruitment, investment, and promotion) are always set up to support the old model. (see [[the innovator's dilemma]]).
   * Even if an incumbent can overcome their internal challenges, can their supply chain keep up?
 * New innovations require tight control over the value chain and partners who can adapt with you. Mature products can modularize and operate in isolation.
 * Modern models depend on understanding every customer's life and offering a custom experience. You don't need big data, you need small data to personalize the experience.
