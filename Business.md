@@ -1,6 +1,7 @@
 _[[why-do-I-care-about-business]]_
 
 ## Strategy
+#### General
 * [[Coberly-Business-Manifesto]]
 * [[Innovation]]
 * [[Reorgs]]
@@ -9,6 +10,12 @@ _[[why-do-I-care-about-business]]_
 * [[Red-Ocean-Traps]] - Kim & Mauborgne
 * [[Zero-To-One]] - Peter Thiel
 * [[Venture Capital]]
+
+#### For Good
+##### b4g playbook
+[[businesses doing good by doing well]]
+[[plays for founders]]
+[[plays for employees]]
 
 ## PsycologyXBusiness
 _includes personal productivity and strategy_
