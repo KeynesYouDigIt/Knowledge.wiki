@@ -63,3 +63,9 @@ _includes personal productivity and strategy_
 * [[Technology-Marketing]] - The University of Colorado
 * [[Marketing]]
 * [[Elements-of-Value]] - HBR
+
+## Investing
+
+#### VC & Angel
+
+#### Stonks
