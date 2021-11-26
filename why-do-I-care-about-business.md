@@ -5,4 +5,4 @@ My interest is rooted in helping poor people be less poor (see [[raison d'agir]]
 
 [^1]: Why this seems to happen only sometimes is an interesting question, and one I would like to write about soon. But it isn't total: there are wealthy people that tangibly improve the lives of poor people on a regular and significant bases. see [[does-the-system-change-you]].
 
-[^2]: This too needs an essay and perhaps a list of examples. see [[can-business-do-good]], [[businesses doing good by doing well]].
+[^2]: This too needs an essay and perhaps a list of examples. see [[strategy for b4gs]].
