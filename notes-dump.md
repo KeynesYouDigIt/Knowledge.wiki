@@ -1,3 +1,4 @@
+# ZERO TO ONE
 Challenge of the future
 + If China and India industrialize like the us did, there will be environmental catastrophe. The future is new and good ideas, not scaling old ones
 +Feel like to ask what important truth do very few people agree with you on. A good answer is not an uncommon but rational view of the present but something fundamentally different about how the future is going to go. The future isn't defined by time for Peter it is defined by the world working in a different way. A good answer to this contrarian question is the closest we can come to looking into the future.
@@ -147,8 +148,7 @@ I'll take notes on the specific people he talked about but teals critique of Ayn
 
 
 
-BONUS POINTS! 
-Stuff from marc andreesen
+# Stuff from marc andreesen
 Acquired and recent and Horowitz notes
 6:44
 As long as there's Moore's law or something like Moore's law, it isn't over. New businesses and new ideas are going to be important and interesting
@@ -173,4 +173,5 @@ The idea is to get to the it independent of what surrounds the it
 Vincent Buscarello  11:18 PM
 To me it's like andreessen can obsess about the future because he's so good at understanding history and because he likes history
 
-Don Valentine wherever there's turmoil there's indecision and wherever there's indecision there's opportunity
+# Don Valentine
+wherever there's turmoil there's indecision and wherever there's indecision there's opportunity
