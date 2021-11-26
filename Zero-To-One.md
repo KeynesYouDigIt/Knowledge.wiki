@@ -177,6 +177,7 @@ A founding lasts as long as the company is creating new things, and ends when th
 * No one likes being sold to, so we hide the titles of sales people- "Account Executive", "Business Development", "Investment Bankers", "Politicians"
 * The distribution of a product is part of its design
 * Superior sales and distribution by itself can create a monopoly even with no product differentiation, but the converse is not true
+* distribution and sales channels also follow the power law. There's probably one that works for your product, it's size cost of customer acquisition and customer lifetime value all factor in to what channel is actually right 
 * Your CLV (customer lifetime value) must exceed your CAC (customer acquisition cost).
 
 ### Types of Sales
