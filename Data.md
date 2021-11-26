@@ -9,6 +9,10 @@ _Heavy crossover with [[Software-development]]_
 
 ### Practice
 #### Databases
+
+##### RDMS
+* [[SQL]]
+* [[Postgres]]
 ##### Document
 * [[Mongo]]
 ##### In Memory
