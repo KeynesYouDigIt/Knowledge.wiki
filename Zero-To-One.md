@@ -5,6 +5,7 @@
 
 * Interview question - "What important truth do very few people agree with you on?"
   * A good answer has the form "Most people believe X, but the truth is the opposite of X."
+    * Good answers are not just contrarian. They point to overlooked solutions to interesting problems.
   * A good answer is as close as we can come to looking into the future
   * Courage is in shorter supply than genius
 * Kinds of progress:
