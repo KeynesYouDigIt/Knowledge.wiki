@@ -226,6 +226,7 @@ Anything that is good enough to receive applause from all audiences can only be 
 
 We should be more tolerant of founders who seem strange or extreme, because they will lead us out of incrementalism. Prominence and adulation for founders can never be enjoyed except on the premise that may be exchanged for notoriety and demonization at any moment.
 
+((Epic quote. Emphasis added by Vince.))
 > Founders are important not because they are the only ones whose work has value, but rather because a great founder can bring out the best work from everybody at their company. That we need individual founders in all thier peculiarity does not mean that we are called to worship Ayn Randian "prime movers" who claim to be independent of everyone around them. *In this respect, Ayn Rand was only a half-great writer: Her villains were real, but her heroes were fake. There is no Galt's Gulch. There is no secession from society. To believe yourself invested with divine self-sufficiency is not the mark of a strong individual, but of a person who has mistaken the crowd's worship--or jeering--for the truth. The single greatest danger for a founder is to become so certain of his own myth that he loses his mind.* But an equally insidious danger for every business is to lose all sense of myth and mistake disenchantment for wisdom.
 
 ## Stagnation or Strategy?
