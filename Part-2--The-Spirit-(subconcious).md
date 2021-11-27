@@ -13,4 +13,6 @@ Im really not sure what RH's definition of this is :). Patience, self control, a
 
 its a power you can draw upon, something that guides actions and attracts people.
 
-Lots of shades of the universal virtue (fairness, patience, mercy, etc) but he doesnt resolve too well. He does talk about Seneca under Nero and the related hypocrisy. Nero eventially had Seneca commit suicide, so the compromises he made by serving nero would kill him
+Lots of shades of the universal virtue (fairness, patience, mercy, etc) but he doesnt resolve too well. He does talk about Seneca under Nero and the related hypocrisy. Nero eventually had Seneca commit suicide, so the compromises he made by serving Nero would kill him.
+
+Virtue is slow and predictable success, avarice is fast and risky success.
