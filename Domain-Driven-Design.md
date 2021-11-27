@@ -1,0 +1,19 @@
+Domain-driven design (DDD) is a software design approach focusing on modelling software to match a domain according to input from that domain's experts.
+
+Domain-driven design is predicated on the following goals:
+
+* placing the project's primary focus on the core domain and domain logic;
+* basing complex designs on a model of the domain;
+* initiating a creative collaboration between technical and domain experts to iteratively refine a conceptual model that addresses particular domain problems.
+
+
+https://www.youtube.com/watch?v=pMuiVlnGqjk
+Eric Evans ("father" of dd?)
+> Even on so called "greenfield" projects, from the start we will have to work with the [related] existing software. I don't like to ignore that constraint
+- EE
+
+* We need to start using the same language that is _in_ our software to _talk_ about our software.
+* build a model (usually a labled diagram)
+* DO NOT latch on to initial models you make with your domain expert!
+  * but "test drive" them by .... something. talking them through?
+
