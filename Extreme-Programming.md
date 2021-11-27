@@ -19,4 +19,5 @@ https://www.youtube.com/watch?v=3gib0hKYjB0
     * Ergo, small, cohesive elements are good, and should be broken up and decoupled, but should remain cohesive for shared work.
     * Making a module "cohesive" (and thus internally coupled) saves time and starts to help you identify where important decoupling can happen!
       * its not guaranteed but its a place to start and help you reason about code.
-    *
+*  ((Like Tim Ferris says)) What would this look like if it were simple?
+  * some times you make the change easy before making the (now easy) change
