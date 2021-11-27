@@ -3,7 +3,9 @@
 
 
 
-Kent Beck @ DDD (only kinda related to XP - move me?
+## Kent Beck @ DDD  -Continued Learning: The Beauty of Maintenance
+_(only kinda related to XP - move me?)_
+https://www.youtube.com/watch?v=3gib0hKYjB0
 * Change is inherent to software - people see the changes they want once they see the software
 * paraphrasing ["the green book"](https://www.amazon.com/Structured-Design-Fundamentals-Discipline-Computer/dp/0138544719)
   * good definition of "coupled" - for any element (module, service, var, funk), any change Delta,
