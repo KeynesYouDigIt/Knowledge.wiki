@@ -8,8 +8,9 @@ _[[why-do-I-care-about-software]]_
 * [[Sorting-Algorithms]]
 * [[Search-Algorithms]]
 ##### Paradigms & Patterns
-###### DDD
+###### High Level Methodologies
 * [[Domain-Driven-Design]]
+* [[Extreme Programming]]
 ###### OOP
 * [[The-Object-Oriented-Thought-Process]]
 * [[Practical-Object-Oriented-Design]] - Metz
