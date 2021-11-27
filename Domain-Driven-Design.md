@@ -1,5 +1,7 @@
 Domain-driven design (DDD) is a software design approach focusing on modelling software to match a domain according to input from that domain's experts.
 
+((This seems to have A LOT to do with natural language theory, context, meaning, etc... make some links to econ/philosophy if related.))
+
 Domain-driven design is predicated on the following goals:
 * placing the project's primary focus on the core domain and domain logic;
 * basing complex designs on a model of the domain;
