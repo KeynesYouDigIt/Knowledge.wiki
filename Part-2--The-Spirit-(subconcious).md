@@ -9,3 +9,4 @@ Tiger failed to address and re-frame a toxic past, upbringing and focused yet se
 Meaningful relationships could have helped him, time, peace, meditation, etc.
 
 ### Choose virtue
+Im really not sure what RH's definition of this is :). Patience, self control, and anything that made someone a good leader.
