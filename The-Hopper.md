@@ -1,6 +1,5 @@
-_No more than 3 resources in progress, 6 on deck, 50 in next up. I should revist at least one section a month._
+_No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisit at least one section a month._
 ##### In Progress
-* https://impacthub.net/impact-publication-2021/
 * What is domain driven design? talk - https://www.youtube.com/watch?v=NNFJREcalc
 * https://github.com/KeynesYouDigIt/Knowledge/wiki/A-really-long-thread-of-Node-and-why-types-of-buffering-are-sometimes-more-efficient
 * [[Designing-Data-Intensive-Applications]]
