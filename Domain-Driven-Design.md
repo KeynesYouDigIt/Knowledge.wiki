@@ -14,6 +14,8 @@ Eric Evans ("father" of dd?)
 
 * We need to start using the same language that is _in_ our software to _talk_ about our software.
 * build a model (usually a labled diagram)
-* DO NOT latch on to initial models you make with your domain expert!
-  * but "test drive" them by .... something. talking them through?
-
+* DO NOT latch on to initial models you make with your domain expert! "test drive" them by talking through the model slowly, THEN proposing an alternate model and talking through it.
+  * Constantly observe drift in language as you start to talk more about the software. For example "the cargo is loaded onto a transport at the start of a leg and unloaded at the end" becomes "a cargo's itinerary is a series of legs"
+  * the point is to find bad ideas. if you dont find bad ideas, how do you know what good ideas are?
+  * short, multiple sessions, with little to no documentation
+  
