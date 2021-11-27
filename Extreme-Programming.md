@@ -17,4 +17,6 @@ https://www.youtube.com/watch?v=3gib0hKYjB0
   * Some element A is cohesive such that sub-elements An ARE coupled
     * A module is "cohesive" when its classes are coupled (wat?)
     * Ergo, small, cohesive elements are good, and should be broken up and decoupled, but should remain cohesive for shared work.
-    * Making a module "cohesive" (and thus internally coupled) saves time.
+    * Making a module "cohesive" (and thus internally coupled) saves time and starts to help you identify where important decoupling can happen!
+      * its not guaranteed but its a place to start and help you reason about code.
+    *
