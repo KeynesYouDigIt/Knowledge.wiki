@@ -13,7 +13,11 @@ Eric Evans ("father" of dd?)
 - EE
 
 * We need to start using the same language that is _in_ our software to _talk_ about our software.
-* build a model (usually a labled diagram)
+* Work with a domain expert and build a model
+  * in software, domain:model - map:projection. By accepting a certain projection, we accept _distortions_ that allow us to understand the domain. 
+  * The distortions we accept should maximize the accuracy of how _our problem_ is represented.
+    * ie, the mercator projection is good for getting between major cities. It's bad for comparing overall land size when the land is not on the same latitude.
+
 * DO NOT latch on to initial models you make with your domain expert! "test drive" them by talking through the model slowly, THEN proposing an alternate model and talking through it.
   * Constantly observe drift in language as you start to talk more about the software. For example "the cargo is loaded onto a transport at the start of a leg and unloaded at the end" becomes "a cargo's itinerary is a series of legs"
   * the point is to find bad ideas. if you dont find bad ideas, how do you know what good ideas are?
