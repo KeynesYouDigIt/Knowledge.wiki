@@ -31,4 +31,13 @@ Eric Evans ("father" of dd?)
 > Even on so called "greenfield" projects, from the start we will have to work with the [related] existing software. I don't like to ignore that constraint
 
 -- EE
+
+### Bounded Contexts
+https://www.youtube.com/watch?v=am-HXycfalo
+
+* A Bounded Context is the context related to a particular problem.
+* Good software using DDD reflects the BCs they serve (schemas, services, etc)
+* All stakeholders agree on vocabulary (to the extent possible), Devs agree on technical patterns
+* Reality often crashes the party and blurs lines, which can lead to a "3 legged race" problem (2+ teams working on a shared system with poor coordination)
+* Allow your boundaries to be real pieces of software, big (lots of work/code) if they have to be! protect borders
   
