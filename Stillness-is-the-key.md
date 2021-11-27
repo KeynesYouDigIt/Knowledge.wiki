@@ -2,7 +2,7 @@
 _Ryan Holiday_
 
 ## [[Part 1 - The Mind]]
-## [[Part 2 The "soul"]]
+## [[Part 2  - The Spirit]]
 
 ## Talks at Google notes
 [youtube link](https://www.youtube.com/watch?v=pg33anxyE-E)
