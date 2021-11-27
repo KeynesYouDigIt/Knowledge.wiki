@@ -1,1 +1,1 @@
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Extreme_Programming.svg/1920px-Extreme_Programming.svg.png" width="600" height="300" />
+<img src="https://d2slcw3kip6qmk.cloudfront.net/marketing/blog/2018Q2/extreme-programming/xp-planning-and-feedback-loops.png" width="600" height="700" />
