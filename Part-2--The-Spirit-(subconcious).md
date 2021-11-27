@@ -1,9 +1,11 @@
 ((Its not clear if Ryan Holiday is a Christian - so lets call this the "subconcious", which is related to the soul.))
 
-## The domain of the soul
+### The domain of the soul
 
 Think about Tiger Wood's epic career and epic personal breakdown.
 
 Tiger failed to address and re-frame a toxic past, upbringing and focused yet self centered present, his subconcious and heart (what Ryan H calls "soul") caught up with him, and he became a sex addict as well as a generally difficult person.
 
 Meaningful relationships could have helped him, time, peace, meditation, etc.
+
+### Choose virtue
