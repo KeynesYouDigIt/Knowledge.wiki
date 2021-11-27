@@ -10,7 +10,7 @@ Domain-driven design is predicated on the following goals:
 https://www.youtube.com/watch?v=pMuiVlnGqjk
 Eric Evans ("father" of dd?)
 > Even on so called "greenfield" projects, from the start we will have to work with the [related] existing software. I don't like to ignore that constraint
-- EE
+-- EE
 
 * We need to start using the same language that is _in_ our software to _talk_ about our software.
 * Work with a domain expert and build a model
