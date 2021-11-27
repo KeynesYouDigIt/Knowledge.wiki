@@ -16,3 +16,9 @@ its a power you can draw upon, something that guides actions and attracts people
 Lots of shades of the universal virtue (fairness, patience, mercy, etc) but he doesnt resolve too well. He does talk about Seneca under Nero and the related hypocrisy. Nero eventually had Seneca commit suicide, so the compromises he made by serving Nero would kill him.
 
 Virtue is slow and predictable success, avarice is fast and risky success.
+
+### Heal the inner child
+Tiger was like DaVinci.
+
+DaVinci's issues stemmed heavily from childhood. It's like theres a child within, always, looking for resolution.
+
