@@ -12,3 +12,5 @@ Meaningful relationships could have helped him, time, peace, meditation, etc.
 Im really not sure what RH's definition of this is :). Patience, self control, and anything that made someone a good leader.
 
 its a power you can draw upon, something that guides actions and attracts people.
+
+Lots of shades of the universal virtue (fairness, patience, mercy, etc) but he doesnt resolve too well. He does talk about Seneca under Nero and the related hypocrisy.
