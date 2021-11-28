@@ -15,6 +15,7 @@ _like Red Hat_
 
 \+
 * ((easy to understand))
+
 \-
 * hard to scale
 
@@ -23,6 +24,7 @@ _Like elastic, confluent_
 
 \+
 * ((flexible))
+
 \-
 * really rough to balance whats free and whats not
 
@@ -32,7 +34,8 @@ _Like Databricks, ODK_
 \+
 * high value, easy to understand
 * You can leverage licensing as a go to market strategy
-* in history, cloud providers struggle to actually put projects out of business, partnership is usually better.
+* in history, cloud providers struggle to actually put projects out of business, partnership is usually better
+
 \-
 * not super defensible usually, cloud providers _try_ to do the same thing (see above tho)
 
