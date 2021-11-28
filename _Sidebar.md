@@ -3,7 +3,7 @@
 * [[Software-Development]]
 
 ### Interesting subjects with new content planned
-* [[Business]] _todo: breakdown_
+* [[Business]]
 * [[Economics]] _todo: breakdown as International development_
 
 ### Interesting subjects, no new content planned
