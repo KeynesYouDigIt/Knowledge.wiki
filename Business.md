@@ -15,7 +15,7 @@ _[[why-do-I-care-about-business]]_
 (businesses that that make profit and have a uniquely positive impact on people)
 
 
-## [[Software]]XBusiness
+## [[Software development]]XBusiness
 [[monetizing open source software]]
 
 ## PsycologyXBusiness
