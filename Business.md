@@ -14,6 +14,10 @@ _[[why-do-I-care-about-business]]_
 ### [[strategy for b4gs]] 
 (businesses that that make profit and have a uniquely positive impact on people)
 
+
+## [[Software]]XBusiness
+[[monetizing open source software]]
+
 ## PsycologyXBusiness
 _includes personal productivity and strategy_
 * [[Stillness is the key]]
