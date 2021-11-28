@@ -23,6 +23,7 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 
 ##### Next up
 * [I-Want-A-New-Duck-protocol-typing-in-ppython](https://glyph.twistedmatrix.com/2020/07/new-duck.html)
+* https://www.goodeconomicsforhardtimes.com/
 * [Leaders Eat Last - Simon Sinek](https://www.amazon.com/Leaders-Eat-Last-Together-Others/dp/1543614620)
 * After Poor Economics - Duflo & Banerjee https://www.youtube.com/watch?v=Nd4BQE3K0SQ&t=12s
 * [bayes for hackers](https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers)
