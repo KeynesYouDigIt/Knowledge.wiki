@@ -39,3 +39,10 @@ _Like Databricks, ODK_
 \-
 * not super defensible usually, cloud providers _try_ to do the same thing (see above tho)
 
+#### Tips
+- Remember - YOU WROTE THE CODE. thats your comp adv.
+- you dont HAVE to use MIT/Apache, take your time but dont stress about which lic you use.
+- Figure out the go to market and the customer!
+- you'll need community mgmt/developer evangelism
+- 
+
