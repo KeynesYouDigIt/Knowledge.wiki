@@ -12,6 +12,7 @@ THEN paying users have to like it (value market fit) - revenue
 
 #### Pay for Support
 _like Red Hat_ 
+
 \+
 * ((easy to understand))
 \-
@@ -19,13 +20,15 @@ _like Red Hat_
 
 #### Open Core
 _Like elastic, confluent_
+
 \+
 * ((flexible))
 \-
 * really rough to balance whats free and whats not
 
 #### SaaS
-_Databricks_
+_Like Databricks, ODK_
+
 \+
 * high value, easy to understand
 * You can leverage licensing as a go to market strategy
