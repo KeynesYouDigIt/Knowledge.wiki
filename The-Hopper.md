@@ -1,6 +1,7 @@
 _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisit at least one section a month._
+##### DONE (counter) - 3
+
 ##### In Progress
-* What is domain driven design? talk - https://www.youtube.com/watch?v=NNFJREcalc
 * https://github.com/KeynesYouDigIt/Knowledge/wiki/A-really-long-thread-of-Node-and-why-types-of-buffering-are-sometimes-more-efficient
 * [[Designing-Data-Intensive-Applications]]
     - [Kimball in the context of the modern data warehouse](https://www.youtube.com/watch?v=3OcS2TMXELU)
@@ -8,9 +9,9 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
     - Ryan Holiday - [[Stillness-is-the-key]]
     - John Mark Comer - The Ruthless Elimination of Hurry
 * [[how-to-win-friends-and-influence-people]]
+* https://www.unicef.org/media/93781/file/gavi-unicef-digital-technology-immunization-2021.pdf
 
 ##### On Deck
-* https://www.unicef.org/media/93781/file/gavi-unicef-digital-technology-immunization-2021.pdf
 * (Review and make notes) - Poor Economics
 * (Review and make notes) - [statistics for hackers](https://www.youtube.com/watch?v=Iq9DzN6mvYA)
 * WRITE into [[operating economic philosophy]], [[does the system change you]], [[[strategy for b4gs]]
@@ -22,12 +23,13 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 
 
 ##### Next up
-* [I-Want-A-New-Duck-protocol-typing-in-ppython](https://glyph.twistedmatrix.com/2020/07/new-duck.html)
-* https://www.goodeconomicsforhardtimes.com/
-* [Leaders Eat Last - Simon Sinek](https://www.amazon.com/Leaders-Eat-Last-Together-Others/dp/1543614620)
-* After Poor Economics - Duflo & Banerjee https://www.youtube.com/watch?v=Nd4BQE3K0SQ&t=12s
-* [bayes for hackers](https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers)
-* [Intro into DE](https://towardsdatascience.com/introduction-to-data-engineering-e16c9942dc2c)
+* [short article - I-Want-A-New-Duck-protocol-typing-in-ppython](https://glyph.twistedmatrix.com/2020/07/new-duck.html)
+* book - https://www.goodeconomicsforhardtimes.com/
+* [book - Leaders Eat Last - Simon Sinek](https://www.amazon.com/Leaders-Eat-Last-Together-Others/dp/1543614620)
+* long talk - After Poor Economics - Duflo & Banerjee https://www.youtube.com/watch?v=Nd4BQE3K0SQ&t=12s
+* [long article - bayes for hackers](https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers)
+* [short article - Intro into DE](https://towardsdatascience.com/introduction-to-data-engineering-e16c9942dc2c)
+* [short talk - How to Build an Open Source Business](https://www.youtube.com/watch?v=c9SJAPxU5bs)
 * [[Business-Statistics]]
 * https://en.wikipedia.org/wiki/Distributed_hash_table
 * [in the begining was the command line](http://project.cyberpunk.ru/lib/in_the_beginning_was_the_command_line/)
