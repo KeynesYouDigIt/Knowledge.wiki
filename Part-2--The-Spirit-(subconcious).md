@@ -1,4 +1,6 @@
-((Its not clear if Ryan Holiday is a Christian - so lets call this the "subconcious", which is possibly related to the soul, and seems to be his focus here.))
+((RH is not a christian - so lets call this the "subconcious", which is possibly related to the soul, and seems to be his focus here.))
+
+[[stillness is the key]]
 
 ### The domain of the soul
 
