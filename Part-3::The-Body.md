@@ -5,5 +5,5 @@ Churchhill, high energy dude, LOVED rest, creative time, humor, etc.
 
 https://www.artofmanliness.com/career-wealth/career/the-churchill-school-of-adulthood-lesson-7-work-like-a-slave-command-like-a-king-create-like-a-god/
 
-Churchill was HUGE on routine and LOVED hobbies (brick laying, art). let the body and mind focus on something that ISNT your "main thing".
-
+Churchill was HUGE on routine** and LOVED hobbies (brick laying, art). let the body and mind focus on something that ISNT your "main thing".
+** the war screwed this up, but he tried hard to maintain it. His "lost decade" prepared him for this?
