@@ -56,3 +56,5 @@ And Joe said, “The knowledge that I’ve got enough.”
 Not bad! Rest in peace!”
 
 — Kurt Vonnegut
+
+((Anxiety produces hard work, contentment produces good work. content people do what they love. Anxious people love nothing but rest.))
