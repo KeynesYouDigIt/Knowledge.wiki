@@ -31,3 +31,28 @@ Many agree - GIVING what you did not get as a child is the best way to work on h
 ### Beware Desire
 
 Using JFK's sex addiction (which was crazy!) as an example, RH shows how giving in to various wants without having them subject to our concious minds drives us insane and causes suffering. This was a really buddhist chapter.
+
+### Enough
+> And caeser wept, for there were no more worlds to conquer.
+
+> History relates no instance in which a conqueror has been surfeited with conquests.
+-Stefan Zweig 
+
+Based on this anecdote, Kurt Vonnegut wrote this obituary/poem for The New Yorker in May of 2005 .
+
+True story, Word of Honor:
+Joseph Heller, an important and funny writer
+now dead,
+and I were at a party given by a billionaire
+on Shelter Island.
+I said, “Joe, how does it make you feel
+to know that our host only yesterday
+may have made more money
+than your novel ‘Catch-22’
+has earned in its entire history?”
+And Joe said, “I’ve got something he can never have.”
+And I said, “What on earth could that be, Joe?”
+And Joe said, “The knowledge that I’ve got enough.”
+Not bad! Rest in peace!”
+
+— Kurt Vonnegut
