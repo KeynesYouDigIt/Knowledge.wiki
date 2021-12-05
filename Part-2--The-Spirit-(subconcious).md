@@ -74,4 +74,11 @@ Arthur Conan Doyle
 
 For RH, the important part isnt acknoledging God, its achknoledging that YOU are NOT God.
 
-Then he kinda gets in to epicurs' balsphemy :( why would God judge us yaddah yaddah yaddah
+__Then he kinda gets in to epicurs' balsphemy :( why would God judge us yaddah yaddah yaddah__
+
+### Enter Relationships
+
+A litan of examples of successful, especially the consistently successful over long periods of time, and how they had frinedships and reomantic partners and invested time in these relationships. Other people are a great why when your own why dwindles.
+
+### Conquer Your Anger
+
