@@ -73,3 +73,5 @@ Get out in nature! enjoy things! simple things!
 Arthur Conan Doyle
 
 For RH, the important part isnt acknoledging God, its achknoledging that YOU are NOT God.
+
+Then he kinda gets in to epicurs' balsphemy :( why would God judge us yaddah yaddah yaddah
