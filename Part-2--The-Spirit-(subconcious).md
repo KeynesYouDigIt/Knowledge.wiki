@@ -58,3 +58,9 @@ Not bad! Rest in peace!”
 — Kurt Vonnegut
 
 ((Anxiety produces hard work, contentment produces good work. content people do what they love. Anxious people love nothing but rest.))
+
+
+### Bathe in Beauty
+
+> As long as this exists,” I thought, “this sunshine and this cloudless sky, and as long as I can enjoy it, how can I be sad?” The best remedy for those who are frightened, lonely or unhappy is to go outside, somewhere they can be alone, alone with the sky, nature and God.
+-- Anne Frank
