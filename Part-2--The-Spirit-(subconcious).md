@@ -1,4 +1,4 @@
-((Its not clear if Ryan Holiday is a Christian - so lets call this the "subconcious", which is related to the soul.))
+((Its not clear if Ryan Holiday is a Christian - so lets call this the "subconcious", which is possibly related to the soul, and seems to be his focus here.))
 
 ### The domain of the soul
 
