@@ -71,3 +71,5 @@ Get out in nature! enjoy things! simple things!
 
 > Mediocrity knows nothing higher than itself, but talent instantly recognizes genius.
 Arthur Conan Doyle
+
+For RH, the important part isnt acknoledging God, its achknoledging that YOU are NOT God.
