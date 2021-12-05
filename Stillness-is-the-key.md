@@ -1,7 +1,7 @@
 # Stillness is the Key
 _Ryan Holiday_
 
-## [[Part 1 - The Mind]]
+## [[Part 1::The Mind]]
 ## [[Part 2 - The Spirit (subconcious)]]
 ## [[Part 3 - The Body]]
 ## Talks at Google notes
