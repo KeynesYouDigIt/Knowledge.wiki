@@ -2,7 +2,7 @@
 _Ryan Holiday_
 
 ## [[Part 1::The Mind]]
-## [[Part 2 - The Spirit (subconcious)]]
+## [[Part 2::The Spirit (subconcious)]]
 ## [[Part 3 - The Body]]
 ## Talks at Google notes
 [youtube link](https://www.youtube.com/watch?v=pg33anxyE-E)
