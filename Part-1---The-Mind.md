@@ -1,4 +1,4 @@
-
+[[stillness is the key]]
 #### The Domain of The Mind
 Study of Kennedy during the Cuban missile crises. He was slow, deliberate, contemplative, meditative, and listened carefully to all voices around, not just the loudest. **Empathy** eventually gave him the breakthrough idea of discussing de-escalation with Krushnev.
 
