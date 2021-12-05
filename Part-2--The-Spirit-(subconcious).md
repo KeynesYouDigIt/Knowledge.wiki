@@ -64,3 +64,10 @@ Not bad! Rest in peace!”
 
 > As long as this exists,” I thought, “this sunshine and this cloudless sky, and as long as I can enjoy it, how can I be sad?” The best remedy for those who are frightened, lonely or unhappy is to go outside, somewhere they can be alone, alone with the sky, nature and God.
 -- Anne Frank
+
+Get out in nature! enjoy things! simple things!
+
+### Accept a higher power
+
+> Mediocrity knows nothing higher than itself, but talent instantly recognizes genius.
+Arthur Conan Doyle
