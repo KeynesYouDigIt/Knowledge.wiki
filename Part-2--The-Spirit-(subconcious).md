@@ -25,3 +25,7 @@ DaVinci's issues stemmed heavily from childhood. It's like theres a child within
 DaVinci worked hard for anyone that would listen to his less traditional ideas after being disowned as an illegitimate son. He could not get what he needed from anyone.
 
 Unexpectedly strong emotions often relate to childhood.
+
+Many agree - GIVING what you did not get as a child is the best way to work on healing that wound (( Jesus anybody? seems like the HS is the most consistent way to do this ))
+
+### Beware Desire
