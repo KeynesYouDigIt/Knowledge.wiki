@@ -84,3 +84,6 @@ A litan of examples of successful, especially the consistently successful over l
 MJ's bitter HOF speech - which Tiger Woods sayd "oh I get it" to ... shows that great people can become very angry, but that anger unchecked robs you of peace.
 
 (( my takeaway - anger is like a turbo - it can drive you for short times, but hurts and blows up the engine when overused and not subjected to God, people, etc... its like fight or flight.))
+
+Vincent added this quote
+> It may sometimes be expedient for a man to heat the stove with his furniture. But he should not delude himself by believing that he has discovered a wonderful new method of heating his premises.
