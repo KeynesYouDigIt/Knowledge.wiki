@@ -87,3 +87,11 @@ MJ's bitter HOF speech - which Tiger Woods sayd "oh I get it" to ... shows that 
 
 Vincent added this quote
 > It may sometimes be expedient for a man to heat the stove with his furniture. But he should not delude himself by believing that he has discovered a wonderful new method of heating his premises.
+
+### All is one
+
+“You develop an instant global consciousness, a people orientation, an intense dissatisfaction with the state of the world, and a compulsion to do something about it. From out there on the moon, international politics look so petty. You want to grab a politician by the scruff of the neck and drag him a quarter of a million miles out and say, ‘Look at that, you son of a bitch.”
+― Edgar Mitchell 
+
+Everyone is made in the image of God is RH's christian ""version"" of this... which is fine???
+
