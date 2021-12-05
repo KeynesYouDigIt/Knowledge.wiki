@@ -29,3 +29,5 @@ Unexpectedly strong emotions often relate to childhood.
 Many agree - GIVING what you did not get as a child is the best way to work on healing that wound (( Jesus anybody? seems like the HS is the most consistent way to do this ))
 
 ### Beware Desire
+
+Using JFK's sex addiction (which was crazy!) as an example, RH shows how giving in to various wants without having them subject to our concious minds drives us insane and causes suffering. This was a really buddhist chapter.
