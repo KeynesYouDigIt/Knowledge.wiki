@@ -81,4 +81,6 @@ __Then he kinda gets in to epicurs' balsphemy :( why would God judge us yaddah y
 A litan of examples of successful, especially the consistently successful over long periods of time, and how they had frinedships and reomantic partners and invested time in these relationships. Other people are a great why when your own why dwindles.
 
 ### Conquer Your Anger
+MJ's bitter HOF speech - which Tiger Woods sayd "oh I get it" to ... shows that great people can become very angry, but that anger unchecked robs you of peace.
 
+(( my takeaway - anger is like a turbo - it can drive you for short times, but hurts and blows up the engine when overused and not subjected to God, people, etc... its like fight or flight.))
