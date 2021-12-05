@@ -22,3 +22,4 @@ Tiger was like DaVinci.
 
 DaVinci's issues stemmed heavily from childhood. It's like theres a child within, always, looking for resolution.
 
+DaVinci worked hard for anyone that would listen to his less traditional ideas after being disowned as an illegitimate son. He could not get what he needed from anyone.
