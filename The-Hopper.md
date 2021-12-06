@@ -33,6 +33,7 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 * [[Business-Statistics]]
 * https://en.wikipedia.org/wiki/Distributed_hash_table
 * [in the begining was the command line](http://project.cyberpunk.ru/lib/in_the_beginning_was_the_command_line/)
+* Alpha Go doc https://www.youtube.com/watch?v=WXuK6gekU1Y
 * https://dataorienteddesign.com/dodbook/node2.html
 * https://medium.com/@anyengineer/how-much-i-made-as-a-really-good-engineer-at-facebook-9366151b52db
 * https://causeartist.com/changing-the-world-through-social-impact-investing/
