@@ -18,3 +18,12 @@ TONS OF scientists, philosophers, ceos, took lots and lots of regular walks. goo
 
 Do it in nature!!
 https://www.growwilduk.com/blog/5-simple-steps-practising-shinrin-yoku-forest-bathing
+
+### build a routine
+
+KILL decision fatigue and distractions by making routines! superstitions are NOT superstitions if they help you focus and have psycologoically focusing/calming impacts! Athletes and Mr Rodgers LOVe this stuff. Churchill did too when he could.
+
+> If it were superstition, would I still do it after I lost?
+- Nadal
+
+### Get rid of your stuff
