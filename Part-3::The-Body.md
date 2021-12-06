@@ -27,3 +27,6 @@ KILL decision fatigue and distractions by making routines! superstitions are NOT
 - Nadal
 
 ### Get rid of your stuff
+
+Diogenese was an example -- 
+We must CONSTANTLY question if we own things or if they own us. Give stuff away. do not fret over it.
