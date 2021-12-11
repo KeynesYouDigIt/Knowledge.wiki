@@ -2,23 +2,22 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 ##### DONE (counter) - 3
 
 ##### In Progress
-* https://github.com/KeynesYouDigIt/Knowledge/wiki/A-really-long-thread-of-Node-and-why-types-of-buffering-are-sometimes-more-efficient
-* [[Designing-Data-Intensive-Applications]]
-    - [Kimball in the context of the modern data warehouse](https://www.youtube.com/watch?v=3OcS2TMXELU)
-* Stillness
+* long article - https://github.com/KeynesYouDigIt/Knowledge/wiki/A-really-long-thread-of-Node-and-why-types-of-buffering-are-sometimes-more-efficient
+* Book - [[Designing-Data-Intensive-Applications]]
+* Long talk - [Kimball in the context of the modern data warehouse](https://www.youtube.com/watch?v=3OcS2TMXELU)
+* Audio Books - Stillness
     - Ryan Holiday - [[Stillness-is-the-key]]
     - John Mark Comer - The Ruthless Elimination of Hurry
-* [[how-to-win-friends-and-influence-people]]
-* https://www.unicef.org/media/93781/file/gavi-unicef-digital-technology-immunization-2021.pdf
+* book - [[how-to-win-friends-and-influence-people]]
+* Long article - https://www.unicef.org/media/93781/file/gavi-unicef-digital-technology-immunization-2021.pdf
 
 ##### On Deck
-* (Review and make notes) - Poor Economics
-* (Review and make notes) - [statistics for hackers](https://www.youtube.com/watch?v=Iq9DzN6mvYA)
-* WRITE into [[operating economic philosophy]], [[does the system change you]], [[[strategy for b4gs]]
-* Thread/Conc Python
+* Book - (Review and make notes) - Poor Economics
+* Short Talk - (Review and make notes) - [statistics for hackers](https://www.youtube.com/watch?v=Iq9DzN6mvYA)
+* TO WRITE - [[operating economic philosophy]], [[does the system change you]], [[[strategy for b4gs]]
+* Long Articles - Thread/Conc Python
     * [Real Python - multi threading](https://realpython.com/intro-to-python-threading/)
     * [concurency](https://python.hamel.dev/concurrency/)
-* [Real Python - Async io](https://realpython.com/async-io-python/)
 * [Speeding up SQL queries by orders of magnitude using UNION](https://www.foxhound.systems/blog/sql-performance-with-union/)
 
 
