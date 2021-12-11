@@ -31,6 +31,7 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 * [short article - Intro into DE](https://towardsdatascience.com/introduction-to-data-engineering-e16c9942dc2c)
 * [short talk - How to Build an Open Source Business](https://www.youtube.com/watch?v=c9SJAPxU5bs)
 * [[Business-Statistics]]
+* https://scuttlebutt.nz/docs/talks/
 * https://en.wikipedia.org/wiki/Distributed_hash_table
 * [in the begining was the command line](http://project.cyberpunk.ru/lib/in_the_beginning_was_the_command_line/)
 * Alpha Go doc https://www.youtube.com/watch?v=WXuK6gekU1Y
