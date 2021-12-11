@@ -22,6 +22,7 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 
 
 ##### Next up
+* [functional data engineering](https://youtu.be/4Spo2QRTz1k?t=549)
 * [short article - I-Want-A-New-Duck-protocol-typing-in-ppython](https://glyph.twistedmatrix.com/2020/07/new-duck.html)
 * book - https://www.goodeconomicsforhardtimes.com/
 * [book - Leaders Eat Last - Simon Sinek](https://www.amazon.com/Leaders-Eat-Last-Together-Others/dp/1543614620)
