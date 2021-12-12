@@ -30,3 +30,5 @@ KILL decision fatigue and distractions by making routines! superstitions are NOT
 
 Diogenese was an example -- 
 We must CONSTANTLY question if we own things or if they own us. Give stuff away. do not fret over it.
+
+Stuff, when depended upon, are more borders to defend, more points of personal failure, etc.
