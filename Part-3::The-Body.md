@@ -52,3 +52,12 @@ In a way, this is the difference between ego and confidence. Can you truest your
 Human Being. not Human Doing.
 
 ### Go to Sleep
+
+Sleep is insanely important, its a medical fact.
+https://en.wikipedia.org/wiki/Dov_Charney#Los_Angeles_Apparel
+lol ^^
+
+### Find a hobby
+RH lists an INSANE list of hobbies that great people practiced. Churchill, predecessors, athletes, ballers, good stuff.
+A Hobby is chosen intentionally and should contain some challenge.
+An Escape is Not chosen intentionally and is nearly mindless.
