@@ -48,3 +48,7 @@ In a way, this is the difference between ego and confidence. Can you truest your
 
 > Work will set you free
 - Aushwitz
+
+Human Being. not Human Doing.
+
+### Go to Sleep
