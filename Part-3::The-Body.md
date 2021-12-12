@@ -66,3 +66,11 @@ An Escape is Not chosen intentionally and is nearly mindless.
 Intention, not action, is the difference between leisure/hobbies and escapism.
 
 Tune in, dont tune out. Be here, present, and relaxed, dont be distracted for fun.
+
+### Act Bravely
+
+DO GOOD STUFF. 
+
+### ON the Final Act
+
+RH doesnt say much here except to not avoid the thought of death.
