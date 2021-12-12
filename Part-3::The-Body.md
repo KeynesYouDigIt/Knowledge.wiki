@@ -34,4 +34,7 @@ We must CONSTANTLY question if we own things or if they own us. Give stuff away.
 Stuff, when depended upon, are more borders to defend, more points of personal failure, etc.
 
 ### Seek Solitude
-Time alone and in reflection is POWERFUL. not just meditiation, but active, solo, silent mind wanderings.
+Time alone and in reflection is POWERFUL. not just meditiation, but active, solo, silent mind wanderings. Do it till your a tad uncomfortable, and keep doing it.
+
+>“If solitude is the school of genius, then the crowded, busy world is the purgatory of the idiot.”
+- Edward Gibbon
