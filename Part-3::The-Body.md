@@ -61,3 +61,8 @@ lol ^^
 RH lists an INSANE list of hobbies that great people practiced. Churchill, predecessors, athletes, ballers, good stuff.
 A Hobby is chosen intentionally and should contain some challenge.
 An Escape is Not chosen intentionally and is nearly mindless.
+
+### Beware escapism
+Intention, not action, is the difference between leisure/hobbies and escapism.
+
+Tune in, dont tune out. Be here, present, and relaxed, dont be distracted for fun.
