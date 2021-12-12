@@ -40,3 +40,11 @@ Time alone and in reflection is POWERFUL. not just meditation, but active, solo,
 - Edward Gibbon
 
 https://www.theblogsmith.com/bill-gates-think-week-reading-vacation/
+
+### Be a human being
+its a tragedy that the japanese actually have a term for Karoshi - death from overwork. thats insane and sad.
+
+In a way, this is the difference between ego and confidence. Can you truest yourself enough to keep a reserve? Can you protect inner peace and stillness to win the longer marathon of life?
+
+> Work will set you free
+- Aushwitz
