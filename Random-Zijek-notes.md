@@ -16,3 +16,4 @@ Offering to pay to communicate that you care about someone, even if the other pe
 Humans struggle to communicate reality.
 
 We dont need to "just learn other stories" to learn to trust people. We don't understand ourselves, why would we demand others understand us? and would it really help if they did? we need to allow for some "non-understanding".
+
