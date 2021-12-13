@@ -2,6 +2,10 @@ _[[why-do-I-care-about-economics]]_
 
 * [[Messy]] - Tim Harford
 
+
+* [[Random Zijek notes]]
+
+
 ## To Finish
 
 * [[Capital]] - Piketty
