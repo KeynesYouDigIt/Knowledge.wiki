@@ -9,3 +9,10 @@ Implicit facts that people "dont believe" but still live with on a deep level.
 ....
 
 Think about "porn plots" - you have to immerse people, even with completely ridiculous stories, in order for people to have an experience.
+
+Offering to pay to communicate that you care about someone, even if the other person is rich or will definitely pay.
+"No Apology Needed!" is most often said when an apology is needed.
+
+Humans struggle to communicate reality.
+
+We dont need to "just learn other stories" to learn to trust people. We don't understand ourselves, why would we demand others understand us? and would it really help if they did? we need to allow for some "non-understanding".
