@@ -41,3 +41,4 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 * https://stackabuse.com/basics-of-memory-management-in-python/
 * https://maximebeauchemin.medium.com/functional-data-engineering-a-modern-paradigm-for-batch-data-processing-2327ec32c42a
 * https://youtu.be/cGuTmOUdFbo?t=134 - Kent Beck - XP 20 years later
+* https://www.youtube.com/watch?v=RF5VIwDYIJk - end of the begining - long talk about business trends
