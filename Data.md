@@ -4,6 +4,8 @@ _[[why-do-I-care-about-data]]_
 
 _Heavy crossover with [[Software-development]]_
 
+_[A solid definition and explanation](https://www.youtube.com/watch?v=qWru-b6m030)_
+
 ### Theory
 * [[Designing-Data-Intensive-Applications]]
 
