@@ -9,6 +9,7 @@ Being present is key and all these habits, and _all these habits contribute to y
 Matthew 6:34 "Be not therefore anxious for the morrow: for the morrow will be anxious for itself. Sufficient unto the day is the evil thereof."
 
 ### A list of habits
+ * Prayer
  * Mindfulness meditation - https://www.youtube.com/watch?v=wPUWdhHDKS4
  * Deep thought - Could be anything physically - a walk, drive, etc. This is a meditation on a subject rather than a sensation. The thinking should be intentional, well framed. It can be exploratory, just not lazy and random. Not all who wonder are lost.
  * Journaling - ends up being similar to the above
