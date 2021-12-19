@@ -10,4 +10,4 @@ Indexing at it's core is just like an index in a book - it prevents us from scan
 
 But many can be supported! https://www.postgresql.org/docs/13/indexes-types.html
 > PostgreSQL provides several index types: B-tree, Hash, GiST, SP-GiST, GIN and BRIN. Each index type uses a different algorithm that is best suited to different types of queries. By default, the CREATE INDEX command creates B-tree indexes, which fit the most common situations.
-- pg docs
+-- pg docs
