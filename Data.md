@@ -36,6 +36,7 @@ _[A solid definition and explanation](https://www.youtube.com/watch?v=qWru-b6m03
       * [[theory]]
       * tooling 
         * [[GraphQL]]
+        * [[Neo4j]]
 
 ## AnalysisXEngineering
 [[What-data-scientists-wish-data-engineers-knew]]
