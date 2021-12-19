@@ -8,3 +8,24 @@ The difficulty is, data is often "implicitly structured".
 > * Structure, while not formally defined, can still be implied.
 > * Data with some form of structure may still be characterized as unstructured if its structure is not helpful for the processing task at hand.
 > * Unstructured information might have some structure (semi-structured) or even be highly structured but in ways that are unanticipated or unannounced.
+
+
+For Data Engineering, the definition is a bit easier to approach. Do you have a schema that the data has been forced to adhear to? then it's structured. If not, its unstructured.
+
+This is of course a spectrum - many data points can have unstructured pieces.
+```python
+class User:
+
+    # Highly structured user data
+    user_id: uuid
+    first_name: str
+    number_of_points: int
+    dollars_in_wallet: float
+
+    # Semi-structured user data
+    special_tag_cloud: Dict[str, Any]
+
+    # (almost) unstructured user data
+    # (almost because its still tied to a user
+    special_data: Any
+```
