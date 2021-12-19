@@ -5,6 +5,7 @@ A "service" has four properties.
 * It is self-contained.
 * It is a black box for its consumers, meaning the consumer does not have to be aware of the service's inner workings.
 * It may be composed of other services.
-- [Service-Oriented Architecture Ontology](https://publications.opengroup.org/standards/soa)
+
+-- from [Service-Oriented Architecture Ontology](https://publications.opengroup.org/standards/soa)
 
 In this context, a "service" is usually an independently deployed software application.
