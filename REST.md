@@ -11,6 +11,8 @@ REST is also heavily focused on Separation of Concerns - REST often uses a serve
 
 REST is also heavily focused on each Layer of a system having a Uniform Interface. A server returning a request should represent the data in a consistent way, regardless of how the data is stored and if the storage changes internally. Clients should then be able to manipulate resources through representations with the same or a similar structure (same file format, same data structure, etc). No seperate requests, new formats, or additional information needed by either party.
 
+I believe these 3 principles are the most often discussed of the six major constraints. See more [here](https://en.wikipedia.org/wiki/Representational_state_transfer#Architectural_constraints)
+
 ## REST in modern practice - for the web and web developers
 
 While REST is key in the original design of the web, when referenced in modern web development, RESTful practices describe precisely how web APIs should use HTTP in a way that conforms well to RESTful principals. Requests to URIs state what they would like to do with the resource using HTTP's methods (GET, POST, etc) and responses represent the resource in its original state (when retrieved using GET) or new state (changed using POST, PUT, PATCH, potentially others).
