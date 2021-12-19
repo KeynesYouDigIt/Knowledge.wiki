@@ -27,7 +27,7 @@ _[A solid definition and explanation](https://www.youtube.com/watch?v=qWru-b6m03
       * tooling 
         * [[Postgres]]
     * #### Unstructured and Semi structured
-      _ todo - seperate us into other categories! _ 
+      _todo - seperate us into other categories!_ 
       * [[Unstructured and Semi structured database theory]]
       * tooling 
         * [[Mongo]]
