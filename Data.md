@@ -10,10 +10,10 @@ _[A solid definition and explanation](https://www.youtube.com/watch?v=qWru-b6m03
 * ## Sending and Receiving data
   * [[Encoding Data]]
   * ### Data exchange Design Patterns
-    * [[Pub/Sub]]
-    * tooling
-      * [[Kafka]]
-      * [[Kinesis]]
+    * [[Event Driven Systems & Pub Sub]]
+      * tooling
+        * [[Kafka]]
+        * [[Kinesis]]
 
     * [[DAG]]
 
