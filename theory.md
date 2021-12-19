@@ -1,0 +1,1 @@
+Indexing can work in very interesting ways with less structured data like this! see https://github.com/KeynesYouDigIt/Knowledge/wiki/1.3-Storage-and-retrieval#sstables--lsm-trees
