@@ -14,16 +14,11 @@ _[A solid definition and explanation](https://www.youtube.com/watch?v=qWru-b6m03
     * [[REST]]
     * Streams?
   * ### Data exchange Design Patterns
-
-    * Stream
-    _data is sent to be stored as it's observed_
-      * [[Event Driven Systems]]
-        * tooling
-          * [[Kafka]]
-          * [[Kinesis]]
+    * [[Stream]]
+     _data is processed & stored as it's observed_
 
     * [[Batch]]
-      _data is collected and stored in batches_
+      _data is processed & stored in batches_
 
     * [[Service Oriented Architecture]]
 
