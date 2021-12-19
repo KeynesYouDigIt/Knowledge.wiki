@@ -10,7 +10,7 @@ _[A solid definition and explanation](https://www.youtube.com/watch?v=qWru-b6m03
 * ## Sending and Receiving data
   * [[Encoding Data]]
   * ### Data exchange Design Patterns
-    * [[Event Driven Systems & Pub Sub]]
+    * [[Event Driven Systems]]
       * tooling
         * [[Kafka]]
         * [[Kinesis]]
