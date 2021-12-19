@@ -31,7 +31,7 @@ _[A solid definition and explanation](https://www.youtube.com/watch?v=qWru-b6m03
 
 * ## Storing and Retrieving data
   * [[How Structured is your data?]]
-  * ### Databases
+  * ### Types of Databases
     * #### Relational
       * [[Relational database theory]]
       * tooling 
@@ -47,6 +47,8 @@ _[A solid definition and explanation](https://www.youtube.com/watch?v=qWru-b6m03
       * tooling 
         * [[GraphQL]]
         * [[Neo4j]]
+  * ### Database Infrastructure
+    * Replication & Partitioning _todo - make each of these their own section_
 
 ## AnalysisXEngineering
 [[What-data-scientists-wish-data-engineers-knew]]
