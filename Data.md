@@ -22,7 +22,7 @@ _[A solid definition and explanation](https://www.youtube.com/watch?v=qWru-b6m03
           * [[Kafka]]
           * [[Kinesis]]
 
-    * Batch
+    * [[Batch]]
       _data is collected and stored in batches_
       * [[DAGs]]
         * tools for DAGs
