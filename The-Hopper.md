@@ -12,15 +12,16 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 ##### On Deck
 * book - [[how-to-win-friends-and-influence-people]]
 * Book - (Review and make notes) - Poor Economics
+* Notes from Aquired Podcasts - https://keep.google.com/u/1/#search/text%253Dacquired
 * Short Talk - (Review and make notes) - [statistics for hackers](https://www.youtube.com/watch?v=Iq9DzN6mvYA)
 * TO WRITE - [[operating economic philosophy]], [[does the system change you]], [[[strategy for b4gs]]
-* Long Articles - Thread/Conc Python
-    * [Real Python - multi threading](https://realpython.com/intro-to-python-threading/)
-    * [concurency](https://python.hamel.dev/concurrency/)
 * [Speeding up SQL queries by orders of magnitude using UNION](https://www.foxhound.systems/blog/sql-performance-with-union/)
 
 
 ##### Next up
+* Long Articles - Thread/Conc Python
+    * [Real Python - multi threading](https://realpython.com/intro-to-python-threading/)
+    * [concurency](https://python.hamel.dev/concurrency/)
 * [functional data engineering](https://youtu.be/4Spo2QRTz1k?t=549)
 * [short article - I-Want-A-New-Duck-protocol-typing-in-ppython](https://glyph.twistedmatrix.com/2020/07/new-duck.html)
 * book - https://www.goodeconomicsforhardtimes.com/
