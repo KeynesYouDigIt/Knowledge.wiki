@@ -48,7 +48,7 @@ _[A solid definition and explanation](https://www.youtube.com/watch?v=qWru-b6m03
         * [[GraphQL]]
         * [[Neo4j]]
   * ### Database Infrastructure
-    * (Replication)[https://github.com/KeynesYouDigIt/Knowledge/wiki/2.5-Replication] & (Partitioning)[https://github.com/KeynesYouDigIt/Knowledge/wiki/2.6-Partitioning] _todo - make each of these their own section_
+    * [Replication](https://github.com/KeynesYouDigIt/Knowledge/wiki/2.5-Replication) & [Partitioning](https://github.com/KeynesYouDigIt/Knowledge/wiki/2.6-Partitioning) _todo - make each of these their own section_
 
 ## AnalysisXEngineering
 [[What-data-scientists-wish-data-engineers-knew]]
