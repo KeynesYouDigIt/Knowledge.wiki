@@ -6,10 +6,11 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 * Book - [[Designing-Data-Intensive-Applications]]
 * Audio Books - Stillness
     - John Mark Comer - [[The Ruthless Elimination of Hurry]]
-* book - [[how-to-win-friends-and-influence-people]]
-* Long article - https://www.unicef.org/media/93781/file/gavi-unicef-digital-technology-immunization-2021.pdf
+
+
 
 ##### On Deck
+* book - [[how-to-win-friends-and-influence-people]]
 * Book - (Review and make notes) - Poor Economics
 * Short Talk - (Review and make notes) - [statistics for hackers](https://www.youtube.com/watch?v=Iq9DzN6mvYA)
 * TO WRITE - [[operating economic philosophy]], [[does the system change you]], [[[strategy for b4gs]]
@@ -29,6 +30,7 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 * [short article - Intro into DE](https://towardsdatascience.com/introduction-to-data-engineering-e16c9942dc2c)
 * [short talk - How to Build an Open Source Business](https://www.youtube.com/watch?v=c9SJAPxU5bs)
 * [[Business-Statistics]]
+* Long article - https://www.unicef.org/media/93781/file/gavi-unicef-digital-technology-immunization-2021.pdf
 * https://scuttlebutt.nz/docs/talks/
 * https://en.wikipedia.org/wiki/Distributed_hash_table
 * [in the begining was the command line](http://project.cyberpunk.ru/lib/in_the_beginning_was_the_command_line/)
