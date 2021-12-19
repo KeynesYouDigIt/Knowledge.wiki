@@ -6,11 +6,11 @@
 
 ### Interesting subjects with new content planned
 * [[Business]]
-* [[Economics]] _todo: breakdown as International development_
+* [[Economics]]
+* [[Psychology]] _mostly personal for now_
 
 ### Interesting subjects, no new content planned
 * [[Audio]]
 * [[Design]]
 * [[Education]]
 * [[Philosophy]]
-* [[Psychology]]
