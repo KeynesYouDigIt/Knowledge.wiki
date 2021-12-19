@@ -20,7 +20,7 @@ _[[why-do-I-care-about-business]]_
 
 ## PsycologyXBusiness
 _includes personal productivity and strategy_
-* [[Stillness is the key]]
+* [[Self-care for performance]]
 * [[How To Win Friends and Influence People]]
 
 
