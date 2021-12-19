@@ -24,11 +24,6 @@ _[A solid definition and explanation](https://www.youtube.com/watch?v=qWru-b6m03
 
     * [[Batch]]
       _data is collected and stored in batches_
-      * [[DAGs]]
-        * tools for DAGs
-          * [[Dagster]]
-          * [[Airflow]]
-          * [[dbt]]
 
     * [[Service Oriented Architecture]]
 
