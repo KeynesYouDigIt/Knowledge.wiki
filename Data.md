@@ -23,11 +23,12 @@ _[A solid definition and explanation](https://www.youtube.com/watch?v=qWru-b6m03
   * [[How Structured is your data?]]
   * ### Databases
     * #### Relational
-      * [[theory]]
+      * [[Relational database theory]]
       * tooling 
         * [[Postgres]]
-    * #### Document/ k/v
-      * [[theory]]
+    * #### Unstructured and Semi structured
+      _ todo - seperate us into other categories! _ 
+      * [[Unstructured and Semi structured database theory]]
       * tooling 
         * [[Mongo]]
         * [[Redis]]
