@@ -78,3 +78,5 @@ Update-metrics to pull all policies that st_intersects with a geometry.  This da
 Download-scripts to pull all the policies that were in the most recent scrape.  This dataset is also potentially HUGE (In fact, potentially larger than update-metrics as it’s query is a single geom-type.) In this case the query isn’t as slow because it doesn’t need to run st_intersects but the Download-scripts server has an ugly tendency to run out of memory so we have to handle the giant data-set in pieces and push them off to AWS-S3 as a chunk before we handle the next portion of the query.
 In both cases, we know the data is potentially too large to handle in 1 trip to the db or to handle in memory at once.  And we know we’ll clean-up after ourself quickly once we’re done.
 If you’re were going to run a simple normal select or insert, there’s little to no benefit from the server-side-cursor.  It’s all about creating a stateful-marker on the DB to keep track of what has been queried thus-far.  So if you’re getting all your data in 1 go… that cost brings zero benefit.
+
+More info - https://hakibenita.com/fast-load-data-python-postgresql
