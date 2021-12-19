@@ -12,7 +12,6 @@ _[A solid definition and explanation](https://www.youtube.com/watch?v=qWru-b6m03
 
   * ### Data exchange Architectures
     * [[REST]]
-    * [[SOAP]]
     * Streams?
   * ### Data exchange Design Patterns
     * Stream
