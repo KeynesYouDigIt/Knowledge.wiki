@@ -1,3 +1,0 @@
-[[Dagster]]
-[[Airflow]]
-[[dbt]]
