@@ -29,3 +29,6 @@ class User:
     # (almost because its still tied to a user
     special_data: Any
 ```
+
+
+All data can be "structured", but in structuring any data we risk loosing any of it that does not conform to the schema.
