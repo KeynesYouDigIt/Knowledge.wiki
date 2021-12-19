@@ -12,6 +12,8 @@ The difficulty is, data is often "implicitly structured".
 
 For Data Engineering, the definition is a bit easier to approach. Do you have a schema that the data has been forced to adhear to? then it's structured. If not, its unstructured.
 
+
+This is why we often keep unstructured data in a [[Data Lake]] then move structured data to a [[Data Warehouse]] using a structure that makes sense for our _current_ purposes - data structures should be prepared for iteration and change as the project evolves.
 This is of course a spectrum - many data points can have unstructured pieces.
 ```python
 class User:
