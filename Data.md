@@ -11,6 +11,10 @@ _[A solid definition and explanation](https://www.youtube.com/watch?v=qWru-b6m03
   * [[Encoding Data]]
   * ### Data exchange Design Patterns
     * [[Pub/Sub]]
+    * tooling
+      * [[Kafka]]
+      * [[Kinesis]]
+
     * [[DAG]]
 
 * ## Storing and Retrieving data
