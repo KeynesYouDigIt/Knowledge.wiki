@@ -5,7 +5,6 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 * long article - https://github.com/KeynesYouDigIt/Knowledge/wiki/A-really-long-thread-of-Node-and-why-types-of-buffering-are-sometimes-more-efficient
 * Book - [[Designing-Data-Intensive-Applications]]
 * Audio Books - Stillness
-    - Ryan Holiday - [[Stillness-is-the-key]]
     - John Mark Comer - [[The Ruthless Elimination of Hurry]]
 * book - [[how-to-win-friends-and-influence-people]]
 * Long article - https://www.unicef.org/media/93781/file/gavi-unicef-digital-technology-immunization-2021.pdf
