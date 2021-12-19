@@ -14,7 +14,7 @@ _[A solid definition and explanation](https://www.youtube.com/watch?v=qWru-b6m03
 
 ##### RDMS
 * [[SQL]]
-* [[Postgres]]
+* * [[Postgres]]
 ##### Document
 * [[Mongo]]
 ##### In Memory
