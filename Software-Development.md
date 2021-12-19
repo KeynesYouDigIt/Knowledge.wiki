@@ -2,18 +2,17 @@ _[[why-do-I-care-about-software]]_
 
 # Software Development
 ## Theory
-#### Computer Science
-##### Data Structures and Algorithms
-* [[Data-Structures]]
-* [[Sorting-Algorithms]]
-* [[Search-Algorithms]]
-##### Paradigms & Patterns
-###### High Level Methodologies
-* [[Domain-Driven-Design]]
-* [[Extreme Programming]]
-###### OOP
-* [[The-Object-Oriented-Thought-Process]]
-* [[Practical-Object-Oriented-Design]] - Metz
+  * ##### Data Structures and Algorithms
+    * [[Data-Structures]]
+    * [[Sorting-Algorithms]]
+    * [[Search-Algorithms]]
+  * ##### Paradigms & Patterns
+    * ###### High Level Methodologies
+      * [[Domain-Driven-Design]]
+      * [[Extreme Programming]]
+    * ###### OOP
+      * [[The-Object-Oriented-Thought-Process]]
+      * [[Practical-Object-Oriented-Design]] - Metz
 ## Practice
 #### Language guides
 ### JavaScript
