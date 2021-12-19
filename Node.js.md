@@ -29,7 +29,7 @@
 * LibUv: Abstraction on libEio, libev, etc
 * A standard library
 
-_[this stuff in action](https://github.com/KeynesYouDigIt/Knowledge/wiki/A-really-long-thread-of-Node-and-why-types-of-buffering-are-sometimes-more-efficient)
+_[this stuff in action] - [[Case Study::why batching requests is faster than making many individual requests.]]
 
 ## Global Node objects:
 
