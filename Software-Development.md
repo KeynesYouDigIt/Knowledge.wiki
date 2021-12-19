@@ -55,6 +55,11 @@ _[[why-do-I-care-about-software]]_
 * [UI Elements](UI-Elements)
 
 ## Infrastructure
+
+### Theory (aka software systems architecture
+* [[REST]]
+
+### Tools
 * [[Amazon-Web-Services]] - David Clinton
     * [[EC2]]
     * [[RDS]]
@@ -85,7 +90,7 @@ _[[why-do-I-care-about-software]]_
 * [[JWT]]
 
 
-## Tooling
+## Code Tooling
 ### Vim
 * [[Vim]]
 * [[Vim-Fugitive]]
