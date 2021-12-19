@@ -4,7 +4,6 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 ##### In Progress
 * long article - https://github.com/KeynesYouDigIt/Knowledge/wiki/A-really-long-thread-of-Node-and-why-types-of-buffering-are-sometimes-more-efficient
 * Book - [[Designing-Data-Intensive-Applications]]
-* Long talk - [Kimball in the context of the modern data warehouse](https://www.youtube.com/watch?v=3OcS2TMXELU)
 * Audio Books - Stillness
     - Ryan Holiday - [[Stillness-is-the-key]]
     - John Mark Comer - The Ruthless Elimination of Hurry
