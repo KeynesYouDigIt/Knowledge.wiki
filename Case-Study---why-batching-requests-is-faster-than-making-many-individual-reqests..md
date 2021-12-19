@@ -1,3 +1,12 @@
+Vince comments
+_This case is studied in node, but appears to apply to any system that allocates any resources on a per-request basis_
+
+TLDR highlight - 
+*So by batching requests, we are allowing them adequate time to complete before allocating new resources for the next group. Which in the latter case, can drastically speed up execution times, and in the former case, can prevent our process from being killed part way through it's execution.*
+
+
+Whole comment - 
+
 Mikey Sleevi  
 
 There are many records that need to move from a NoSQL instance into a SQL instance.
