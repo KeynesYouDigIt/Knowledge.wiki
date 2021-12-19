@@ -6,7 +6,7 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 * Book - [[Designing-Data-Intensive-Applications]]
 * Audio Books - Stillness
     - Ryan Holiday - [[Stillness-is-the-key]]
-    - John Mark Comer - The Ruthless Elimination of Hurry
+    - John Mark Comer - [[The Ruthless Elimination of Hurry]]
 * book - [[how-to-win-friends-and-influence-people]]
 * Long article - https://www.unicef.org/media/93781/file/gavi-unicef-digital-technology-immunization-2021.pdf
 
