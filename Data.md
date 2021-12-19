@@ -14,17 +14,27 @@ _[A solid definition and explanation](https://www.youtube.com/watch?v=qWru-b6m03
     * [[REST]]
     * Streams?
   * ### Data exchange Design Patterns
+
     * Stream
+    _data is sent to be stored as it's observed_
       * [[Event Driven Systems]]
         * tooling
           * [[Kafka]]
           * [[Kinesis]]
 
     * Batch
+      _data is collected and stored in batches_
       * [[DAGs]]
-  * ### Tools for Data exchange and manipulation
+        * [[DAG tools]]
+
+    * [[Service Oriented Architecture]]
+        * microservices
+     
+
+  * ### Tools for Data exchange and manipulation 
+    _these tools are mostly independent of any design pattern or philosophy_
     * [[Python libraries for data stuff]]
-    * [[DAG tools]]
+
 
 * ## Storing and Retrieving data
   * [[How Structured is your data?]]
