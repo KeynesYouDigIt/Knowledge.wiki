@@ -22,6 +22,9 @@ _[A solid definition and explanation](https://www.youtube.com/watch?v=qWru-b6m03
 
     * Batch
       * [[DAGs]]
+  * ### Tools for Data exchange and manipulation
+    * [[Python libraries for data stuff]]
+    * [[DAG tools]]
 
 * ## Storing and Retrieving data
   * [[How Structured is your data?]]
