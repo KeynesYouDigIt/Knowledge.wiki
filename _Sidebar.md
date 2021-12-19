@@ -1,3 +1,5 @@
+[[Home]]
+
 # My main focus
 * [[Data]]
 * [[Software-Development]]
