@@ -1,0 +1,1 @@
+Checkout this once written! https://github.com/KeynesYouDigIt/Knowledge/wiki/3.11-Stream-Processing#transmitting-event-streams
