@@ -30,9 +30,8 @@ _[A solid definition and explanation](https://www.youtube.com/watch?v=qWru-b6m03
           * [[Airflow]]
           * [[dbt]]
 
-
     * [[Service Oriented Architecture]]
-        * microservices
+
      
 
   * ### Tools for Data exchange and manipulation 
