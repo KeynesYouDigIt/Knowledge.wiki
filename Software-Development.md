@@ -19,6 +19,7 @@ _[[why-do-I-care-about-software]]_
 * [[JavaScript]]
 ### Python
 * [[Python]]
+  * [[Python libraries for data stuff]]
 ### Java
 * [[Java]]
 ### Ruby
