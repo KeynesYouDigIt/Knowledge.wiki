@@ -7,15 +7,15 @@ _Heavy crossover with [[Software-development]]_
 _[A solid definition and explanation](https://www.youtube.com/watch?v=qWru-b6m030)_
 
 
-* Sending and Receiving data
+* ## Sending and Receiving data
   * [[Encoding]]
-  * Data exchange Design Patterns
+  * ### Data exchange Design Patterns
     * [[Pub/Sub]]
     * [[DAG]]
 
-* Storing and Retrieving data
-  * Structured vs Unstructured data
-  * ### Storage (databases)
+* ## Storing and Retrieving data
+  * [[How Structured is your data?]]
+  * ### Databases
     * #### Relational
       * [[theory]]
       * tooling 
