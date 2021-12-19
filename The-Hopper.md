@@ -2,7 +2,6 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 ##### DONE (counter) - 3
 
 ##### In Progress
-* long article - https://github.com/KeynesYouDigIt/Knowledge/wiki/A-really-long-thread-of-Node-and-why-types-of-buffering-are-sometimes-more-efficient
 * Book - [[Designing-Data-Intensive-Applications]]
 * Audio Books - Stillness
     - John Mark Comer - [[The Ruthless Elimination of Hurry]]
