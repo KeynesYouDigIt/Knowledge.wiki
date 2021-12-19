@@ -10,12 +10,14 @@ _[A solid definition and explanation](https://www.youtube.com/watch?v=qWru-b6m03
 * ## Sending and Receiving data
   * [[Encoding Data]]
   * ### Data exchange Design Patterns
-    * [[Event Driven Systems]]
-      * tooling
-        * [[Kafka]]
-        * [[Kinesis]]
+    * Stream
+      * [[Event Driven Systems]]
+        * tooling
+          * [[Kafka]]
+          * [[Kinesis]]
 
-    * [[DAG]]
+    * Batch
+      * [[DAGs]]
 
 * ## Storing and Retrieving data
   * [[How Structured is your data?]]
