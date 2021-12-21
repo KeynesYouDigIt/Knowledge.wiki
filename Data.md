@@ -30,7 +30,7 @@ _[A solid definition and explanation](https://www.youtube.com/watch?v=qWru-b6m03
 
 
 * ## Storing and Retrieving data
-  * [[How Structured is your data?]]
+  * [[Concepts that apply to most Databases]]
   * ### Types of Databases
     * #### Relational
       * [[Relational database theory]]
