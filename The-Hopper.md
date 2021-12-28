@@ -24,6 +24,7 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 * [functional data engineering](https://youtu.be/4Spo2QRTz1k?t=549)
 * [short article - I-Want-A-New-Duck-protocol-typing-in-ppython](https://glyph.twistedmatrix.com/2020/07/new-duck.html)
 * book - https://www.goodeconomicsforhardtimes.com/
+* short article - https://hynek.me/articles/hashes-and-equality/
 * [book - Leaders Eat Last - Simon Sinek](https://www.amazon.com/Leaders-Eat-Last-Together-Others/dp/1543614620)
 * long talk - After Poor Economics - Duflo & Banerjee https://www.youtube.com/watch?v=Nd4BQE3K0SQ&t=12s
 * [long article - bayes for hackers](https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers)
