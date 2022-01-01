@@ -1,2 +1,2 @@
 
-Yanis Varoufakis - Socialists, including myself, are like a broken clock with capitalism and its downfall. 
+Yanis Varoufakis - Socialists, including myself, are like a broken clock with capitalism and its downfall. Accurrate twice a day but not really "right". However, Capitalism keeps doing unprecedented things - British GDP dropped 20% in 2020 and financial markets went up. What happened? Markets are more connected to the actions of central banks than the markets themselves.
