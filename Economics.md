@@ -5,7 +5,7 @@ _[[why-do-I-care-about-economics]]_
 
 * [[Random Zijek notes]]
 
-* Can we fix Capitalism debate 
+* [[Can we fix Capitalism debate]]
 ([link](https://www.youtube.com/watch?v=Gv6130kSzEY&t=1006s))
 
 ## To Finish
