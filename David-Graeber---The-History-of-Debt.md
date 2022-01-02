@@ -11,3 +11,5 @@ Graeber argues well that currency as we know it is largely tied to conquering fo
 Thus governments actually _create_ markets, that may take on a life of their own
 
 Religions were a reaction to currency, physical oppresion, slavery of sorts...
+
+DEBTORS, not just lenders, NEED PROTECTION. history is clear on this says Graeber.
