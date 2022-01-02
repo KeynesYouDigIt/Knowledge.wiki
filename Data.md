@@ -31,6 +31,9 @@ _[A solid definition and explanation](https://www.youtube.com/watch?v=qWru-b6m03
 
 * ## Storing and Retrieving data
   * [[Concepts that apply to most Databases]]
+
+  * ### Data Storage Design Patterns
+     * [[1.3-Storage-and-retrieval#data-warehousing]]
   * ### Types of Databases
     * #### Relational
       * [[Relational database theory]]
