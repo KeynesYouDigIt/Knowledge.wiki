@@ -5,4 +5,12 @@ A data lake can include structured data from relational databases (rows and colu
 
 Poorly managed data lakes have been facetiously called data swamps.
 
+### Tools for implementation
+AWS s3, Lake Formation
+Snowflake db,
+Azure Lake storage
+Qubole,
+
+The Data bricks "lakehouse" - https://databricks.com/discover/data-lakes/introduction
+
 See more at [[1.3-Storage-and-retrieval#data-warehousing]]
