@@ -6,3 +6,4 @@ Money emerge as a form of measuring debt, especially in moral terms (punching so
 
 In _uneven_ social relations, usually colonizee/er (starting with Rome/Greece?) debt could be used to create a sense of ineptitude and inadequacy over the conqured/colonized. This tends to blow up (there is an implication of equality)
 Graeber argues well that currency as we know it is largely tied to conquering forces and keeping an army paid.
+"everyone owes me coins at the end of this year, and I've given them to soldiers" -> now everyone wants to get the soldiers stuff they need.
