@@ -4,4 +4,15 @@ For SAAS companies this ideal is a bit easier of course, but I believe ~any~ mos
 
 Warehouses are schematized, which makes them more predictable and easy to read than [[Data Lake]]s (and of course, harder to write unstructured data to).
 
+### Tools for implementation
+AWS Redshift, Aurora Postgres
+Postgres (just.... big)
+Teradata
+(Snowflake?? kinda??))
+
+
+The Data bricks "lakehouse" - https://databricks.com/discover/data-lakes/introduction
+
+
 See more at [[1.3-Storage-and-retrieval#data-warehousing]]
+
