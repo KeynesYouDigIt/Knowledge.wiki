@@ -9,3 +9,5 @@ Graeber argues well that currency as we know it is largely tied to conquering fo
 "everyone owes me coins at the end of this year, and I've given them to soldiers" -> now everyone wants to get the soldiers stuff they need.
 
 Thus governments actually _create_ markets, that may take on a life of their own
+
+Religions were a reaction to currency, physical oppresion, slavery of sorts...
