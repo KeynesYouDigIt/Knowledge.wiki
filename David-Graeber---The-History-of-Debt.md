@@ -4,4 +4,4 @@ many religions _use_ debt as a metaphor for morality and purpose, and just as ma
 
 Money emerge as a form of measuring debt, especially in moral terms (punching someone is worth this many gold nuggets... etc. In the absence of conflict, communal gift giving is often sufficient to maintain economic relations).
 
-In _uneven_ social relations, usually colonizee/er (starting with Rome/Greece?) debt could be used to create a sense of ineptitude and inadequacy over the conqured/colonized
+In _uneven_ social relations, usually colonizee/er (starting with Rome/Greece?) debt could be used to create a sense of ineptitude and inadequacy over the conqured/colonized. This tends to blow up (there is an implication of equality)
