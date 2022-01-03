@@ -8,14 +8,22 @@ Everything in this wiki describes ways to do this (even if very indirectly). It 
 
 
 More scripture of interest
+
 https://blog.mohiafrica.org/bible-verses-helping-poor 
+
 https://www.worldvision.org/christian-faith-news-stories/what-does-bible-say-about-poverty 
+
 https://bible.knowing-jesus.com/topics/Helping-The-Poor 
 
 
 Writings on how data can help people
+
 https://www.povertyactionlab.org/
+
 https://www.weforum.org/agenda/2014/12/can-big-data-really-help-end-poverty/
+
 https://datafloq.com/read/big-data-developing-world-beat-poverty/168
+
 https://softwareengineering.stackexchange.com/questions/47558/how-can-programming-ability-be-used-to-help-people-in-poverty
+
 https://www.quora.com/How-can-a-programmer-impact-international-development 
