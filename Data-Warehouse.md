@@ -1,4 +1,4 @@
-DWs are central OLAP repositories of integrated data from one or more disparate sources. They store current and historical data in one single place that are used for creating analytical reports for workers throughout the enterprise. Ideally, yhey are considered the single source of truth for a history of business operations.
+DWs are central OLAP repositories of integrated data from one or more disparate sources. They store current and historical data in one single place that are used for creating analytical reports for workers throughout the enterprise. Ideally, they are considered the single source of truth for a history of business operations. (This is often a asymptotic goal rather than a destination)[https://youtu.be/FvCInKiLJVg?t=388], as business needs and data keeps changing.
 
 For SAAS companies this ideal is a bit easier of course, but I believe ~any~ most businesses can and should create a data warehouse.
 
