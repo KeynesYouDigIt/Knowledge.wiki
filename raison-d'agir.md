@@ -4,6 +4,10 @@ To be honest, my real "reason for being" or "raison d'etre" is just that I was b
 
 What this wiki is really interested in is my raison d'agir - reason to _act_. To do _anything_ besides walk around singing hymns (which to be fair doesn't sound all that bad). I have, through family and Holy Spirit, always felt called to improve how value (food, water, education, whatever) is provided to people. That is, getting more of it to people that lack it.
 
+The main skill I feel called to develop right now is Data Engineering - Skills in software development that allow the building of platforms that facilitate the use of data, primarily to make decisions.
+
+This will allow me to unleash the incredible power of data to impact. This allows me to continue to learn about real needs and move more towards engineering or analysis as my own skills allow.
+
 Everything in this wiki describes ways to do this (even if very indirectly). It is not comprehensive by any means, its gathered from what interests me in particular.
 
 
