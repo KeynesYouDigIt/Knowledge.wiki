@@ -9,6 +9,8 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 
 
 ##### On Deck
+* long article - python MD pattern https://python-3-patterns-idioms-test.readthedocs.io/en/latest/MultipleDispatching.html
+* short article - python MRO https://www.python.org/download/releases/2.3/mro/ + 3.0??
 * book - [[how-to-win-friends-and-influence-people]]
 * Book - (Review and make notes) - Poor Economics
 * Notes from Aquired Podcasts - https://keep.google.com/u/1/#search/text%253Dacquired
