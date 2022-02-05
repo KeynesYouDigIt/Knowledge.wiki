@@ -5,6 +5,9 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 * Book - [[Designing-Data-Intensive-Applications]]
 * Audio Books - Stillness
     - John Mark Comer - [[The Ruthless Elimination of Hurry]]
+* Podcasts
+  * non-tech - Acquired
+  * tech - something?
 
 
 
