@@ -1,3 +1,5 @@
+First section of [[Designing-Data-Intensive-Applications]]
+
 [[1.1-Reliable,-Scalable,-and-Maintainable-Applications]]
 
 [[1.2-Data-models-and-query-languages]]
