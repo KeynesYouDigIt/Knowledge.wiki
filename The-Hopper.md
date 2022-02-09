@@ -54,3 +54,4 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 * short article https://heap.io/blog/optimizing-postgres-queries-at-scale
 * zillows zestimate goof https://www.youtube.com/watch?v=FqNpDNmpcEo
 * B Corp v PBC https://money.usnews.com/investing/articles/public-benefit-corporation-vs-b-corp-whats-the-difference
+* https://en.wikipedia.org/wiki/Object%E2%80%93relational_impedance_mismatch
