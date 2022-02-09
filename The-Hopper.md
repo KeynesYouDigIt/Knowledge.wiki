@@ -53,3 +53,4 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 * https://www.youtube.com/watch?v=995feyNG0Is short talk data lakehouse
 * short article https://heap.io/blog/optimizing-postgres-queries-at-scale
 * zillows zestimate goof https://www.youtube.com/watch?v=FqNpDNmpcEo
+* B Corp v PBC https://money.usnews.com/investing/articles/public-benefit-corporation-vs-b-corp-whats-the-difference
