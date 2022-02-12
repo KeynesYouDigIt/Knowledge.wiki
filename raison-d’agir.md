@@ -12,7 +12,7 @@ This wiki is about my specific interests as they relate to the above. I believe 
 2) I can help an organization make better decisions on how to meet (real) needs indirectly (perhaps by meeting some "wants" in a way that also leads to needs being met).
 4) I can help an organization make money, and thus claim that money and go use it to meet real needs.
 
-This is why right now I am focused on Data Engineering, Software Engineering, and Data Analysis. I believe this is the nexus of my skills and the worlds needs right now.
+This is why right now I am focused on developing the skills of Data Engineering, Software Engineering, and Data Analysis. I believe this is the nexus of my skills and the worlds needs right now.
 
 If you are interested in how my faith effects all this, or a more detailed document on the morality of all of this, checkout [[RDA longer version]]
 
