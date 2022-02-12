@@ -18,3 +18,6 @@ Many modern people, especially those in power, have tons of data, and I believe 
 4) I can help an organization make money, and thus claim that money and go use it to meet real needs.
 
 This is why right now I am focused on Data Engineering, Software Engineering, and Data Analysis. I believe this is the nexus of my skills and the worlds needs right now.
+
+If you are interested in how my faith effects all this, or a more detailed document on the morality of all of this, checkout [[RDA longer version]]
+
