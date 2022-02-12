@@ -1,4 +1,4 @@
-In English, we use “raison d'etre” as a “the most important reason or purpose for someone or something's existence.” I don’t like this term - a person’s "reason for being" or "raison d'etre" is just that they are born. But that's why everyone exists. I am a christian too, so my real "reason for continuing to exist" is because I, like everyone, have inherent value.
+In English, we use “raison d'etre” as a “the most important reason or purpose for someone or something's existence.” I don’t like this term -I as a christian, my real "reason for continuing to exist" is because I, like everyone, have inherent value. So what is this wiki really about?
 
 This wiki is guided by my "raison d’agir" - my reason to act.
 
