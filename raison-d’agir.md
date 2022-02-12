@@ -4,7 +4,7 @@ This wiki is guided by my "raison d’agir" - my reason to act. This is what my 
 I want to spend my time helping people get what they need, and finding more creative ways to do it. This wiki is all about that. 
 
 
-# What my gifts and interests dictates I do
+# What my gifts and interests dictate I do
 This wiki is not a comprehensive of the above issues, but contains information specific to my approaches. I believe, at this point, that information is critical in all of this. How do we hear what exactly people need? How do we diligently plan to meet needs? Many modern people, especially those in power, have tons of data, and I believe they/we have no idea what to do with it. The skill of creatively and effectively moving, sorting, and presenting data will help me help people get what they need and find creative ways to do that better.
 
 1) I can directly help a person to figure out what they need and where to get it.
