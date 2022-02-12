@@ -8,9 +8,9 @@ I want to spend my time helping people get what they need, and finding more crea
 This wiki is about my specific interests as they relate to the above. I believe that data is critical in all of this. How do we hear what exactly people need? How do we diligently plan to meet needs? Many modern people, especially those in power, have tons of data, and I believe they often don't know what to do with it. Creatively and effectively moving, sorting, and presenting data helps people get what they need in a few ways,
 
 1) It can directly help a person to figure out what they need and where to get it.
-2) It can help an organization make better decisions on how to meet (real) needs directly.
-2) It can help an organization make better decisions on how to meet (real) needs indirectly (perhaps by meeting some "wants" in a way that also leads to needs being met).
-4) It can help an organization make money, and thus claim that money and go use it to meet real needs.
+2) It can help an organization make better decisions on how to meet real needs directly.
+2) It can help an organization make better decisions on how to meet real needs indirectly (perhaps by meeting some "wants" in a way that also leads to needs being met).
+4) It can help an organization make money, and thus use that money to meet real needs directly.
 
 This is why right now I am focused on developing the skills of Data Engineering, Software Engineering, and Data Analysis. I believe this is the nexus of my skills and the worlds needs right now.
 
