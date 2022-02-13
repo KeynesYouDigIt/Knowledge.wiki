@@ -52,6 +52,7 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 * https://gekk.info/articles/adhd.html Long talk OR article on ADD and Software Dev
 * https://www.youtube.com/watch?v=995feyNG0Is short talk data lakehouse
 * short article https://heap.io/blog/optimizing-postgres-queries-at-scale
-* zillows zestimate goof https://www.youtube.com/watch?v=FqNpDNmpcEo
+* https://www.7pace.com/blog/focused-vs-diffuse-thinking short short article
+* https://www.youtube.com/watch?v=vd2dtkMINIw Barbara Oakley | Learning How to Learn |(diffuse v focus)
 * B Corp v PBC https://money.usnews.com/investing/articles/public-benefit-corporation-vs-b-corp-whats-the-difference
 * https://en.wikipedia.org/wiki/Object%E2%80%93relational_impedance_mismatch
