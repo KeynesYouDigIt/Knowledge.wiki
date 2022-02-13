@@ -56,3 +56,4 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 * https://www.youtube.com/watch?v=vd2dtkMINIw Barbara Oakley | Learning How to Learn |(diffuse v focus)
 * B Corp v PBC https://money.usnews.com/investing/articles/public-benefit-corporation-vs-b-corp-whats-the-difference
 * https://en.wikipedia.org/wiki/Object%E2%80%93relational_impedance_mismatch
+* https://www.youtube.com/watch?v=HtSuA80QTyo MIT : 1. Algorithmic Thinking, Peak Finding
