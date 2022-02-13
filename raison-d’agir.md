@@ -1,10 +1,10 @@
 ## What my faith and calling compel me to do I do
 This wiki is guided by my "raison d’agir" - my reason to act. This is what my Faith, upbringing, and general life experience dictate: Hungry people should be given food to eat. Thirsty people should have something to drink. Oppressed people should have all their needs met, whatever that may be. This is what I want most of my time dedicated to.
 
-I want to spend my time helping people get what they need, and finding more creative ways to do it. This wiki is all about that. 
-
 
 ## What my gifts and interests compel me to do
+I want to spend my time helping people get what they need, and finding more creative ways to do it. This wiki is all about that. 
+
 This wiki is about my specific interests as they relate to the above. I believe that data is critical in all of this. How do we hear what exactly people need? How do we diligently plan to meet needs? Many modern people, especially those in power, have tons of data, and I believe they often don't know what to do with it. Creatively and effectively moving, sorting, and presenting data helps people get what they need in a few ways,
 
 1) It can directly help a person to figure out what they need and where to get it.
