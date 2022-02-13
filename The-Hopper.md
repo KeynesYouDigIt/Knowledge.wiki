@@ -42,8 +42,7 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 * https://en.wikipedia.org/wiki/Distributed_hash_table
 * [in the begining was the command line](http://project.cyberpunk.ru/lib/in_the_beginning_was_the_command_line/)
 * Alpha Go doc https://www.youtube.com/watch?v=WXuK6gekU1Y
-* https://dataorienteddesign.com/dodbook/node2.html
-* https://medium.com/@anyengineer/how-much-i-made-as-a-really-good-engineer-at-facebook-9366151b52db
+* long article https://dataorienteddesign.com/dodbook/node2.html
 * https://causeartist.com/changing-the-world-through-social-impact-investing/
 * https://stackabuse.com/basics-of-memory-management-in-python/
 * https://maximebeauchemin.medium.com/functional-data-engineering-a-modern-paradigm-for-batch-data-processing-2327ec32c42a
@@ -55,5 +54,5 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 * https://www.7pace.com/blog/focused-vs-diffuse-thinking short short article
 * https://www.youtube.com/watch?v=vd2dtkMINIw Barbara Oakley | Learning How to Learn |(diffuse v focus)
 * B Corp v PBC https://money.usnews.com/investing/articles/public-benefit-corporation-vs-b-corp-whats-the-difference
-* https://en.wikipedia.org/wiki/Object%E2%80%93relational_impedance_mismatch
-* https://www.youtube.com/watch?v=HtSuA80QTyo MIT : 1. Algorithmic Thinking, Peak Finding
+* medium article https://en.wikipedia.org/wiki/Object%E2%80%93relational_impedance_mismatch
+* long talk https://www.youtube.com/watch?v=HtSuA80QTyo MIT : 1. Algorithmic Thinking, Peak Finding
