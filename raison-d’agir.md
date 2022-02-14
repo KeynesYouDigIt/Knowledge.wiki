@@ -1,4 +1,8 @@
 ## What my faith and calling compel me to do I do
+
+James 2:15-16
+> Suppose a brother or a sister is without clothes and daily food If one of you says to them, “Go in peace; keep warm and well fed,” but does nothing about their physical needs, what good is it?
+
 This wiki is guided by my "raison d’agir" - my reason to act. This is what my Faith, upbringing, and general life experience dictate: Hungry people should be given food to eat. Thirsty people should have something to drink. Oppressed people should have all their needs met, whatever that may be. This is what I want most of my time dedicated to.
 
 
