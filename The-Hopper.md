@@ -24,8 +24,6 @@ Engineering pragmatics
 * short article https://heap.io/blog/optimizing-postgres-queries-at-scale
 * [Speeding up SQL queries by orders of magnitude using UNION](https://www.foxhound.systems/blog/sql-performance-with-union/)
 
-
-
 Engineering theory
 * long article - python MD pattern https://python-3-patterns-idioms-test.readthedocs.io/en/latest/MultipleDispatching.html
 * [functional data engineering](https://youtu.be/4Spo2QRTz1k?t=549)
@@ -36,6 +34,7 @@ Engineering theory
 * https://www.youtube.com/watch?v=995feyNG0Is short talk data lakehouse
 * medium article https://en.wikipedia.org/wiki/Object%E2%80%93relational_impedance_mismatch
 * long talk https://www.youtube.com/watch?v=HtSuA80QTyo MIT : 1. Algorithmic Thinking, Peak Finding
+* long talk https://www.youtube.com/watch?v=0me3guauqOU JPEG processing
 
 Data theory
 * short vid - Convolutional Neural Nets - the game changer https://www.youtube.com/watch?v=py5byOOHZM8
