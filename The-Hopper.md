@@ -35,6 +35,7 @@ Engineering theory
 * medium article https://en.wikipedia.org/wiki/Object%E2%80%93relational_impedance_mismatch
 * long talk https://www.youtube.com/watch?v=HtSuA80QTyo MIT : 1. Algorithmic Thinking, Peak Finding
 * long talk https://www.youtube.com/watch?v=0me3guauqOU JPEG processing
+* https://dannorth.net/2022/02/10/cupid-for-joyful-coding/
 
 Data theory
 * short vid - Convolutional Neural Nets - the game changer https://www.youtube.com/watch?v=py5byOOHZM8
