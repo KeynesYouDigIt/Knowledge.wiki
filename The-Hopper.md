@@ -61,6 +61,7 @@ Biz/MGMT/Leadership
 * B Corp v PBC https://money.usnews.com/investing/articles/public-benefit-corporation-vs-b-corp-whats-the-difference
 * book - [[how-to-win-friends-and-influence-people]]
 * TO WRITE - [[operating economic philosophy]], [[does the system change you]], [[[strategy for b4gs]]
+* long talk https://www.consciouscapitalism.org/video/three-pillars-to-fair-trade-usas-theory-of-change-with-paul-rice-virtual-gathering-recap
 
 
 Career pragmatics
