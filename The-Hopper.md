@@ -15,6 +15,7 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 _(Each section should max around 10 hours of material. if you want to add to an overloaded section, read more!)
 
 Engineering pragmatics
+* long article on python imports - https://stackoverflow.com/questions/59156895/cannot-import-name-mydb-from-partially-initialized-module-connection-in-pyth
 * Long Articles - Thread/Conc Python
     * [Real Python - multi threading](https://realpython.com/intro-to-python-threading/)
     * [concurency](https://python.hamel.dev/concurrency/)
