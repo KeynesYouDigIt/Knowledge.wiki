@@ -5,9 +5,7 @@ James 2:15-16
 
 This wiki is guided by my "raison d’agir" - my reason to act. A "raison d'etre" would imply that my existence and self worth come from my actions, and they do not. What is in this wiki is what I _do_, not why I _am_. 
 
-And this is what my faith, life experience, and instinctual inner voice all say to me: Hungry people should be given food to eat. Thirsty people should have something to drink. Oppressed people should have all their needs met, whatever that may be (healthcare, information, education, financial services, etc).
-
-This is what I want most of my time dedicated to.
+And this is what my faith, life experience, and instinctual inner voice all say to me: Hungry people should be given food to eat. Thirsty people should have something to drink. Oppressed people should have all their needs met, whatever that may be (healthcare, information, education, financial services, etc). This is why I do anything.
 
 
 ## What my gifts and interests compel me to do
