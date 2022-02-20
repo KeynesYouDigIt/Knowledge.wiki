@@ -69,3 +69,5 @@ Career pragmatics
 * https://gekk.info/articles/adhd.html Long talk OR article on ADD and Software Dev
 * https://www.7pace.com/blog/focused-vs-diffuse-thinking short short article
 * https://www.youtube.com/watch?v=vd2dtkMINIw Barbara Oakley | Learning How to Learn |(diffuse v focus)
+* https://www.oreilly.com/library/view/the-staff-engineers/9781098118723/ The Staff Engineer's Path
+* https://staffeng.com/
