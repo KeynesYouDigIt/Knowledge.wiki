@@ -16,7 +16,7 @@ This wiki is about my specific interests as they relate to the above. I believe 
 2) It can help an organization make better decisions on how to meet real needs indirectly (perhaps by meeting some "wants" in a way that also leads to needs being met).
 4) It can help an organization make money, and thus use that money to meet real needs directly.
 
-This is why I am focused on developing the skills of Data Engineering, Software Engineering, and Data Analysis. I believe this is the nexus of my skills and the worlds needs.
+This is why I am focused on developing the skills of Data Engineering, Software Engineering, and Data Analysis. I believe this is the nexus of my skills and the worlds needs: making platforms and opportunities for the world's poor and disadvantaged and the people serving them.
 
 If you are interested in how my faith effects all this, or a more detailed document on the morality of all of this, checkout [[RDA longer version]]
 
