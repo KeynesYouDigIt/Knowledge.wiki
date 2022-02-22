@@ -45,6 +45,7 @@ Data theory
 * Alpha Go doc https://www.youtube.com/watch?v=WXuK6gekU1Y
 * long article https://dataorienteddesign.com/dodbook/node2.html
 * Short Talk - (Review and make notes) - [statistics for hackers](https://www.youtube.com/watch?v=Iq9DzN6mvYA)
+* medium talk  - Computer Scientist Explains One Concept in 5 Levels of Difficulty https://www.youtube.com/watch?v=fOGdb1CTu5c
 
 Econ
 * book - https://www.goodeconomicsforhardtimes.com/
