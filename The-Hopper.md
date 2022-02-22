@@ -63,7 +63,7 @@ Biz/MGMT/Leadership
 * book - [[how-to-win-friends-and-influence-people]]
 * TO WRITE - [[operating economic philosophy]], [[does the system change you]], [[[strategy for b4gs]]
 * long talk https://www.consciouscapitalism.org/video/three-pillars-to-fair-trade-usas-theory-of-change-with-paul-rice-virtual-gathering-recap
-
+* long article https://en.wikipedia.org/wiki/Anna_Sorokin
 
 Career pragmatics
 * https://gekk.info/articles/adhd.html Long talk OR article on ADD and Software Dev
