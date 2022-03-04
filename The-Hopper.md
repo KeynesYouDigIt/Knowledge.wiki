@@ -33,6 +33,7 @@ Engineering pragmatics
 * [Speeding up SQL queries by orders of magnitude using UNION](https://www.foxhound.systems/blog/sql-performance-with-union/)
 
 Engineering theory
+* long talk - ms @ nflx https://www.youtube.com/watch?v=CZ3wIuvmHeM
 * long article - python MD pattern https://python-3-patterns-idioms-test.readthedocs.io/en/latest/MultipleDispatching.html
 * [functional data engineering](https://youtu.be/4Spo2QRTz1k?t=549)
 * short article - https://hynek.me/articles/hashes-and-equality/
