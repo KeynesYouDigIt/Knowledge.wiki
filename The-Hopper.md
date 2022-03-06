@@ -47,6 +47,7 @@ Engineering theory
 * https://dannorth.net/2022/02/10/cupid-for-joyful-coding/
 # consistent hashing https://www.cs.princeton.edu/courses/archive/fall09/cos518/papers/chash.pdf
 * Memory, Caches, and Shared Memory [pdf] - https://www.eidos.ic.i.u-tokyo.ac.jp/~tau/lecture/parallel_distributed/2018/slides/pdf/memory2.pdf
+* $1250, openings in July? https://www.dabeaz.com/courses.html
 
 Data theory
 * short vid - Convolutional Neural Nets - the game changer https://www.youtube.com/watch?v=py5byOOHZM8
