@@ -15,7 +15,10 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 _(Each section should max around 10 hours of material. if you want to add to an overloaded section, read more!)
 
 Engineering pragmatics
-
+* WORK RELATED - premature opt/debugging list
+  * https://redzone-co.slack.com/archives/C01J7QQV8SG/p1646956798683489
+  * https://discord.com/channels/200102811432648704/911398577622876251/951618698593054761
+  
 * WORK RELATED - Matt's list
     * Step 1: Learn everything in the itertools library especially the Itertools Recipes section https://docs.python.org/3/library/itertools.html#itertools-recipes
     * Step 2: Read through David Beazley’s Generator Tricks for Systems Programmers http://www.dabeaz.com/generators/ (left off at page 49)
@@ -26,6 +29,7 @@ Engineering pragmatics
 * Long Articles - Thread/Conc Python
     * [Real Python - multi threading](https://realpython.com/intro-to-python-threading/)
     * [concurency](https://python.hamel.dev/concurrency/)
+* short article - premature opt https://effectiviology.com/premature-optimization/
 * [short article - I-Want-A-New-Duck-protocol-typing-in-ppython](https://glyph.twistedmatrix.com/2020/07/new-duck.html)
 * https://scuttlebutt.nz/docs/talks/
 * https://stackabuse.com/basics-of-memory-management-in-python/
