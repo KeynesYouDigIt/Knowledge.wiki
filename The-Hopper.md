@@ -28,8 +28,10 @@ Engineering pragmatics
 * long article on python imports - https://stackoverflow.com/questions/59156895/cannot-import-name-mydb-from-partially-initialized-module-connection-in-pyth
 * Long Articles - Thread/Conc Python
     * [Real Python - multi threading](https://realpython.com/intro-to-python-threading/)
-    * [concurency](https://python.hamel.dev/concurrency/)
-* short article - premature opt https://effectiviology.com/premature-optimization/
+    * [concurency](https://python.hamel.dev/concurrency/)* 
+* GCP 
+    * short talk https://www.youtube.com/watch?v=4D3X6Xl5c_Y
+    * long talk https://www.youtube.com/watch?v=vACTtmLWiQY
 * [short article - I-Want-A-New-Duck-protocol-typing-in-ppython](https://glyph.twistedmatrix.com/2020/07/new-duck.html)
 * https://scuttlebutt.nz/docs/talks/
 * https://stackabuse.com/basics-of-memory-management-in-python/
