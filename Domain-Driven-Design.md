@@ -1,3 +1,5 @@
+https://github.com/KeynesYouDigIt/Knowledge/wiki/Software-Development#high-level-methodologies
+
 Domain-driven design (DDD) is a software design approach focusing on modelling software to match a domain according to input from that domain's experts.
 
 ((This seems to have A LOT to do with natural language theory, context, meaning, etc... make some links to econ/philosophy if related.))
