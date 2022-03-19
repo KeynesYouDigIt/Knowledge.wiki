@@ -10,6 +10,7 @@ _[[why-do-I-care-about-software]]_
     * ###### High Level Methodologies
       * [[Domain-Driven-Design]]
       * [[Extreme Programming]]
+      * [[Last Responsible Moment]]
     * ###### OOP
       * [[The-Object-Oriented-Thought-Process]]
       * [[Practical-Object-Oriented-Design]] - Metz
