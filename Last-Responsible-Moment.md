@@ -2,6 +2,8 @@ The Last Responsible Moment (LRM) is a lean development principle defined as:
 
 “A strategy of not making a premature decision but instead delaying commitment and keeping important and irreversible decisions open until the cost of not making a decision becomes greater than the cost of making a decision.”
 
+This doesn't guarantee the "right" decision, but it does increase the amount of data and iterations you have to get to that decision.
+
 This can apply in many different ways, but a great way is this - 
 
  - Stub out tests - test for the top n priority functions (eg, we KNOW we need to return a user id from this service so the user can change their bio. test that and maybe just that)
