@@ -15,10 +15,6 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 _(Each section should max around 10 hours of material. if you want to add to an overloaded section, read more!)
 
 Engineering pragmatics
-* WORK RELATED - premature opt/debugging list
-  * https://redzone-co.slack.com/archives/C01J7QQV8SG/p1646956798683489
-  * https://discord.com/channels/200102811432648704/911398577622876251/951618698593054761
-  
 * WORK RELATED - Matt's list
     * Step 1: Learn everything in the itertools library especially the Itertools Recipes section https://docs.python.org/3/library/itertools.html#itertools-recipes
     * Step 2: Read through David Beazley’s Generator Tricks for Systems Programmers http://www.dabeaz.com/generators/ (left off at page 49)
