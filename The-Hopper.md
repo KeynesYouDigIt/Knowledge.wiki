@@ -15,16 +15,13 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 _(Each section should max around 10 hours of material. if you want to add to an overloaded section, read more!)
 
 Engineering pragmatics
-* WORK RELATED - Matt's list
+* Functional python main area
     * Step 1: Learn everything in the itertools library especially the Itertools Recipes section https://docs.python.org/3/library/itertools.html#itertools-recipes
     * Step 2: Read through David Beazley’s Generator Tricks for Systems Programmers http://www.dabeaz.com/generators/ (left off at page 49)
     * Step 3: Read through and then never use David Beazley’s Generators: The Final Frontier http://www.dabeaz.com/finalgenerator/
     * Step 4: Read through David Beazley’s A Curoius Course on Coroutines and Concurrency http://www.dabeaz.com/coroutines/
 
 * long article on python imports - https://stackoverflow.com/questions/59156895/cannot-import-name-mydb-from-partially-initialized-module-connection-in-pyth
-* Long Articles - Thread/Conc Python
-    * [Real Python - multi threading](https://realpython.com/intro-to-python-threading/)
-    * [concurency](https://python.hamel.dev/concurrency/)* 
 * GCP 
     * short talk https://www.youtube.com/watch?v=4D3X6Xl5c_Y
     * long talk https://www.youtube.com/watch?v=vACTtmLWiQY
