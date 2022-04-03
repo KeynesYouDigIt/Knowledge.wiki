@@ -2,6 +2,8 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 ##### DONE (counter) - 4
 
 ##### In Progress
+
+split by subject instead??
 * Book - [[Designing-Data-Intensive-Applications]]
 * Audio book - [[The Pragmatic Programmer]]
 * non tech Audio Books - Stillness
