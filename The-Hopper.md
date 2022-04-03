@@ -3,7 +3,8 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 
 ##### In Progress
 * Book - [[Designing-Data-Intensive-Applications]]
-* Audio Books - Stillness
+* Audio book - [[The Pragmatic Programmer]]
+* non tech Audio Books - Stillness
     - John Mark Comer - [[The Ruthless Elimination of Hurry]]
 
 
