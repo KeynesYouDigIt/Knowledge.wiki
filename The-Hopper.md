@@ -1,18 +1,19 @@
 _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisit at least one section a month._
-##### DONE (counter) - 3
+##### DONE (counter) - 4
 
 ##### In Progress
 * Book - [[Designing-Data-Intensive-Applications]]
 * Audio book - [[The Pragmatic Programmer]]
 * non tech Audio Books - Stillness
     - John Mark Comer - [[The Ruthless Elimination of Hurry]]
+
+##### On Deck
 * Step 2: Read through David Beazley’s Generator Tricks for Systems Programmers http://www.dabeaz.com/generators/ (left off at page 49)
 * GCP vids stack driver
     * https://www.youtube.com/watch?v=rpOI_3QTrqM
     * https://www.youtube.com/watch?v=Nd3YNsfVEoY
 
-
-##### On Deck
+##### Up Next
 _(Each section should max around 10 hours of material. if you want to add to an overloaded section, read more!)
 
 Engineering pragmatics
