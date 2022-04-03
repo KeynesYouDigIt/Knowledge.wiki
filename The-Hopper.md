@@ -7,6 +7,9 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 * non tech Audio Books - Stillness
     - John Mark Comer - [[The Ruthless Elimination of Hurry]]
 * Step 2: Read through David Beazley’s Generator Tricks for Systems Programmers http://www.dabeaz.com/generators/ (left off at page 49)
+* GCP vids stack driver
+    * https://www.youtube.com/watch?v=rpOI_3QTrqM
+    * https://www.youtube.com/watch?v=Nd3YNsfVEoY
 
 
 ##### On Deck
