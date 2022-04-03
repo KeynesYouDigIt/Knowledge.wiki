@@ -6,7 +6,7 @@ _No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisi
 * Audio book - [[The Pragmatic Programmer]]
 * non tech Audio Books - Stillness
     - John Mark Comer - [[The Ruthless Elimination of Hurry]]
-
+* Step 2: Read through David Beazley’s Generator Tricks for Systems Programmers http://www.dabeaz.com/generators/ (left off at page 49)
 
 
 ##### On Deck
@@ -15,7 +15,7 @@ _(Each section should max around 10 hours of material. if you want to add to an 
 Engineering pragmatics
 * Functional python main area
     * Step 1: Learn everything in the itertools library especially the Itertools Recipes section https://docs.python.org/3/library/itertools.html#itertools-recipes
-    * Step 2: Read through David Beazley’s Generator Tricks for Systems Programmers http://www.dabeaz.com/generators/ (left off at page 49)
+    * (step 2 in progress)
     * Step 3: Read through and then never use David Beazley’s Generators: The Final Frontier http://www.dabeaz.com/finalgenerator/
     * Step 4: Read through David Beazley’s A Curoius Course on Coroutines and Concurrency http://www.dabeaz.com/coroutines/
 
