@@ -8,15 +8,15 @@
 * _there should be at most 3 long books on here total (audio included)._
 
 ## In Progress
-### Engineering theory
-* Book - [[Designing-Data-Intensive-Applications]]
-* Audio book - [[The Pragmatic Programmer]]
-
 ### Engineering pragmatics
 * Step 2: Read through David Beazley’s Generator Tricks for Systems Programmers http://www.dabeaz.com/generators/ (left off at page 49)
 * GCP vids stack driver
     * https://www.youtube.com/watch?v=rpOI_3QTrqM
     * https://www.youtube.com/watch?v=Nd3YNsfVEoY
+
+### Engineering Theory
+* Book - [[Designing-Data-Intensive-Applications]]
+* Audio book - [[The Pragmatic Programmer]]
 
 ### Econ
 
