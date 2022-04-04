@@ -27,7 +27,7 @@ _since 3/19/22_
 ### Biz/MGMT/Leadership
 
 ### Career pragmatics
-* John Mark Comer - [[The Ruthless Elimination of Hurry]]
+* Audio book - [[The Ruthless Elimination of Hurry]]
 
 
 ***
