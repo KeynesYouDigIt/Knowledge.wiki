@@ -20,7 +20,8 @@ _No more than 3 resources in progress per subject. resources should be relatable
 
 ### Career pragmatics
 John Mark Comer - [[The Ruthless Elimination of Hurry]]
-----
+
+
 ***
 
 ##### Up Next
