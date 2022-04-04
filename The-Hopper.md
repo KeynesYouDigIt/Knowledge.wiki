@@ -33,7 +33,7 @@ _since 3/19/22_
 ***
 
 ## Up Next
-_(Each section should max around 10 hours of material. if you want to add to an overloaded section, read more!)
+_(Each section should max around 10 hours of material. if you want to add to an overloaded section, read more!)_
 
 ### Engineering pragmatics
 * Functional python main area
