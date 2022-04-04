@@ -1,19 +1,25 @@
-_No more than 3 resources in progress, 6 on deck, 50 in next up. I should revisit at least one section a month._
+_No more than 3 resources in progress per subject. resources should be relatable to each other. Up Next can be around 50._
 ##### DONE (counter) - 4
 
-##### In Progress
-
-split by subject instead??
+## In Progress
+### Engineering theory
 * Book - [[Designing-Data-Intensive-Applications]]
 * Audio book - [[The Pragmatic Programmer]]
-* non tech Audio Books - Stillness
-    - John Mark Comer - [[The Ruthless Elimination of Hurry]]
 
-##### On Deck
+### Engineering pragmatics
 * Step 2: Read through David Beazley’s Generator Tricks for Systems Programmers http://www.dabeaz.com/generators/ (left off at page 49)
 * GCP vids stack driver
     * https://www.youtube.com/watch?v=rpOI_3QTrqM
     * https://www.youtube.com/watch?v=Nd3YNsfVEoY
+
+### Econ
+
+### Data theory
+
+### Biz/MGMT/Leadership
+
+### Career pragmatics
+John Mark Comer - [[The Ruthless Elimination of Hurry]]
 
 ##### Up Next
 _(Each section should max around 10 hours of material. if you want to add to an overloaded section, read more!)
