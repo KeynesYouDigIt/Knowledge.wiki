@@ -69,6 +69,7 @@ _(Each section should max around 10 hours of material. if you want to add to an 
 * https://dannorth.net/2022/02/10/cupid-for-joyful-coding/
 * consistent hashing https://www.cs.princeton.edu/courses/archive/fall09/cos518/papers/chash.pdf
 * Memory, Caches, and Shared Memory [pdf] - https://www.eidos.ic.i.u-tokyo.ac.jp/~tau/lecture/parallel_distributed/2018/slides/pdf/memory2.pdf
+* book - [The Design of Everyday Things](https://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654)
 * $1250, openings in July? https://www.dabeaz.com/courses.html
 
 ### Data theory
