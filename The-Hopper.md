@@ -25,6 +25,8 @@ _since 3/19/22_
 ### Data theory
 
 ### Biz/MGMT/Leadership
+* Notes from Aquired Podcasts - https://keep.google.com/u/1/#search/text%253Dacquired
+* https://www.youtube.com/watch?v=RF5VIwDYIJk - end of the begining - long talk about business trends
 
 ### Career pragmatics
 * Audio book - [[The Ruthless Elimination of Hurry]]
@@ -85,12 +87,9 @@ _(Each section should max around 10 hours of material. if you want to add to an 
 * Book - (Review and make notes) - Poor Economics
 
 ### Biz/MGMT/Leadership
-* Notes from Aquired Podcasts - https://keep.google.com/u/1/#search/text%253Dacquired
 * [book - Leaders Eat Last - Simon Sinek](https://www.amazon.com/Leaders-Eat-Last-Together-Others/dp/1543614620)
-* [short talk - How to Build an Open Source Business](https://www.youtube.com/watch?v=c9SJAPxU5bs)
 * [in the begining was the command line](http://project.cyberpunk.ru/lib/in_the_beginning_was_the_command_line/)
 * https://causeartist.com/changing-the-world-through-social-impact-investing/
-* https://www.youtube.com/watch?v=RF5VIwDYIJk - end of the begining - long talk about business trends
 * B Corp v PBC https://money.usnews.com/investing/articles/public-benefit-corporation-vs-b-corp-whats-the-difference
 * book - [[how-to-win-friends-and-influence-people]]
 * TO WRITE - [[operating economic philosophy]], [[does the system change you]], [[[strategy for b4gs]]
