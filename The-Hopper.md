@@ -2,10 +2,10 @@
 
 
 
-_no more than 3 resources in progress per subject._
-_resources should be relatable to each other._
-_Up Next can be around 50 per subject._
-_there should be at most 3 long books on here total (audio included)._
+* _no more than 3 resources in progress per subject._
+* _resources should be relatable to each other._
+* _Up Next can be around 50 per subject._
+* _there should be at most 3 long books on here total (audio included)._
 
 ## In Progress
 ### Engineering theory
