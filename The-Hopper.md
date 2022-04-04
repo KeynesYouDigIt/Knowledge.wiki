@@ -19,7 +19,7 @@ _No more than 3 resources in progress per subject. resources should be relatable
 ### Biz/MGMT/Leadership
 
 ### Career pragmatics
-John Mark Comer - [[The Ruthless Elimination of Hurry]]
+* John Mark Comer - [[The Ruthless Elimination of Hurry]]
 
 
 ***
