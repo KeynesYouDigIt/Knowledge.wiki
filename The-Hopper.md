@@ -24,7 +24,7 @@ John Mark Comer - [[The Ruthless Elimination of Hurry]]
 
 ***
 
-##### Up Next
+## Up Next
 _(Each section should max around 10 hours of material. if you want to add to an overloaded section, read more!)
 
 Engineering pragmatics
