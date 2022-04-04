@@ -1,7 +1,8 @@
 ## What my faith and calling compel me to do I do
 
-> Suppose a brother or a sister is without clothes and daily food If one of you says to them, “Go in peace; keep warm and well fed,” but does nothing about their physical needs, what good is it?
 James 2:15-16
+> Suppose a brother or a sister is without clothes and daily food If one of you says to them, “Go in peace; keep warm and well fed,” but does nothing about their physical needs, what good is it?
+
 
 This wiki is guided by my "raison d’agir" - my reason to act. A "raison d'etre" would imply that my existence and self worth come from my actions, and they do not. What is in this wiki is what I _do_, not why I _am_. 
 
@@ -10,8 +11,9 @@ And this is what my faith, life experience, and instinctual inner voice all say 
 
 ## What my gifts and interests compel me to do
 
-> The heart of man plans his way, but the LORD establishes his steps.
 Proverbs 16:9
+> The heart of man plans his way, but the LORD establishes his steps.
+
 
 This wiki is about my specific interests as they relate to the above. I believe that data is critical in all of this. How do we hear what exactly people need? How do we diligently plan to meet needs? Many modern people, especially those in power, have tons of data, and I believe they often don't know what to do with it. Creatively and effectively moving, sorting, and presenting data helps people get what they need in a few ways,
 
