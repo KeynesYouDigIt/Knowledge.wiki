@@ -33,7 +33,7 @@
 ## Up Next
 _(Each section should max around 10 hours of material. if you want to add to an overloaded section, read more!)
 
-Engineering pragmatics
+### Engineering pragmatics
 * Functional python main area
     * Step 1: Learn everything in the itertools library especially the Itertools Recipes section https://docs.python.org/3/library/itertools.html#itertools-recipes
     * (step 2 in progress)
@@ -50,7 +50,7 @@ Engineering pragmatics
 * short article https://heap.io/blog/optimizing-postgres-queries-at-scale
 * [Speeding up SQL queries by orders of magnitude using UNION](https://www.foxhound.systems/blog/sql-performance-with-union/)
 
-Engineering theory
+### Engineering theory
 * long talk - ms @ nflx https://www.youtube.com/watch?v=CZ3wIuvmHeM
 * long article - python MD pattern https://python-3-patterns-idioms-test.readthedocs.io/en/latest/MultipleDispatching.html
 * [functional data engineering](https://youtu.be/4Spo2QRTz1k?t=549)
@@ -67,7 +67,7 @@ Engineering theory
 * Memory, Caches, and Shared Memory [pdf] - https://www.eidos.ic.i.u-tokyo.ac.jp/~tau/lecture/parallel_distributed/2018/slides/pdf/memory2.pdf
 * $1250, openings in July? https://www.dabeaz.com/courses.html
 
-Data theory
+### Data theory
 * short vid - Convolutional Neural Nets - the game changer https://www.youtube.com/watch?v=py5byOOHZM8
 * [long article - bayes for hackers](https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers)
 * write - [[Business-Statistics]]
@@ -76,13 +76,13 @@ Data theory
 * Short Talk - (Review and make notes) - [statistics for hackers](https://www.youtube.com/watch?v=Iq9DzN6mvYA)
 * medium talk  - Computer Scientist Explains One Concept in 5 Levels of Difficulty https://www.youtube.com/watch?v=fOGdb1CTu5c
 
-Econ
+### Econ 
 * book - https://www.goodeconomicsforhardtimes.com/
 * long talk - After Poor Economics - Duflo & Banerjee https://www.youtube.com/watch?v=Nd4BQE3K0SQ&t=12s
 * Long article - https://www.unicef.org/media/93781/file/gavi-unicef-digital-technology-immunization-2021.pdf
 * Book - (Review and make notes) - Poor Economics
 
-Biz/MGMT/Leadership
+### Biz/MGMT/Leadership
 * Notes from Aquired Podcasts - https://keep.google.com/u/1/#search/text%253Dacquired
 * [book - Leaders Eat Last - Simon Sinek](https://www.amazon.com/Leaders-Eat-Last-Together-Others/dp/1543614620)
 * [short talk - How to Build an Open Source Business](https://www.youtube.com/watch?v=c9SJAPxU5bs)
@@ -95,7 +95,7 @@ Biz/MGMT/Leadership
 * long talk https://www.consciouscapitalism.org/video/three-pillars-to-fair-trade-usas-theory-of-change-with-paul-rice-virtual-gathering-recap
 * long article https://en.wikipedia.org/wiki/Anna_Sorokin
 
-Career pragmatics
+### Career pragmatics
 * https://gekk.info/articles/adhd.html Long talk OR article on ADD and Software Dev
 * https://www.7pace.com/blog/focused-vs-diffuse-thinking short short article
 * https://www.youtube.com/watch?v=vd2dtkMINIw Barbara Oakley | Learning How to Learn |(diffuse v focus)
