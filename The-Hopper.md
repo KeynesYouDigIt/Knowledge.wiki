@@ -59,6 +59,7 @@ _(Each section should max around 10 hours of material. if you want to add to an 
 * long article - python MD pattern https://python-3-patterns-idioms-test.readthedocs.io/en/latest/MultipleDispatching.html
 * [functional data engineering](https://youtu.be/4Spo2QRTz1k?t=549)
 * short article - https://hynek.me/articles/hashes-and-equality/
+* long talk - it depends ... - https://www.youtube.com/watch?v=rNSVZs66o48
 * https://en.wikipedia.org/wiki/Distributed_hash_table
 * https://maximebeauchemin.medium.com/functional-data-engineering-a-modern-paradigm-for-batch-data-processing-2327ec32c42a
 * https://youtu.be/cGuTmOUdFbo?t=134 - Kent Beck - XP 20 years later
