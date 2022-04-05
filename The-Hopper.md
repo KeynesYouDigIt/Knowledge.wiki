@@ -11,6 +11,7 @@ _since 3/19/22_
 
 ## In Progress
 ### Engineering pragmatics
+* super https://www.youtube.com/watch?v=X1PQ7zzltz4
 * Step 2: Read through David Beazley’s Generator Tricks for Systems Programmers http://www.dabeaz.com/generators/ (left off at page 49)
 * GCP vids stack driver
     * https://www.youtube.com/watch?v=rpOI_3QTrqM
@@ -38,6 +39,7 @@ _since 3/19/22_
 _(Each section should max around 10 hours of material. if you want to add to an overloaded section, read more!)_
 
 ### Engineering pragmatics
+* PyCharm https://www.youtube.com/watch?v=hc50ALh_x5g
 * Functional python main area
     * Step 1: Learn everything in the itertools library especially the Itertools Recipes section https://docs.python.org/3/library/itertools.html#itertools-recipes
     * (step 2 in progress)
