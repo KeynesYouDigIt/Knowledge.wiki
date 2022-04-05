@@ -96,6 +96,9 @@ _(Each section should max around 10 hours of material. if you want to add to an 
 * TO WRITE - [[operating economic philosophy]], [[does the system change you]], [[[strategy for b4gs]]
 * long talk https://www.consciouscapitalism.org/video/three-pillars-to-fair-trade-usas-theory-of-change-with-paul-rice-virtual-gathering-recap
 * long article https://en.wikipedia.org/wiki/Anna_Sorokin
+* book - [Debugging Teams](https://www.amazon.com/Debugging-Teams-Productivity-through-Collaboration/dp/1491932058)
+* short guide [user story mapping](http://www.jpattonassociates.com/wp-content/uploads/2015/03/story_mapping.pdf)
+* book - [User Story Mapping](https://www.amazon.com/dp/1491904909/ref=cm_sw_r_as_gl_api_glt_fabc_943R88XEDXR0C93EARN1?linkCode=ml1&tag=jefpatass-20)
 
 ### Career pragmatics
 * https://gekk.info/articles/adhd.html Long talk OR article on ADD and Software Dev
