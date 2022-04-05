@@ -66,6 +66,7 @@ _(Each section should max around 10 hours of material. if you want to add to an 
 * medium article https://en.wikipedia.org/wiki/Object%E2%80%93relational_impedance_mismatch
 * long talk https://www.youtube.com/watch?v=HtSuA80QTyo MIT : 1. Algorithmic Thinking, Peak Finding
 * long talk https://www.youtube.com/watch?v=0me3guauqOU JPEG processing
+* book - [refactoring](https://martinfowler.com/books/refactoring.html)
 * https://dannorth.net/2022/02/10/cupid-for-joyful-coding/
 * consistent hashing https://www.cs.princeton.edu/courses/archive/fall09/cos518/papers/chash.pdf
 * Memory, Caches, and Shared Memory [pdf] - https://www.eidos.ic.i.u-tokyo.ac.jp/~tau/lecture/parallel_distributed/2018/slides/pdf/memory2.pdf
