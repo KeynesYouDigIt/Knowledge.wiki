@@ -55,6 +55,7 @@ _(Each section should max around 10 hours of material. if you want to add to an 
 * https://stackabuse.com/basics-of-memory-management-in-python/
 * short article https://heap.io/blog/optimizing-postgres-queries-at-scale
 * [Speeding up SQL queries by orders of magnitude using UNION](https://www.foxhound.systems/blog/sql-performance-with-union/)
+* PostgreSQL mannual back to back (lots of theory here too) https://www.postgresql.org/docs/current/index.html
 
 ### Engineering theory
 * long talk - ms @ nflx https://www.youtube.com/watch?v=CZ3wIuvmHeM
