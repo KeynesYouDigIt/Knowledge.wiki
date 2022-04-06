@@ -19,6 +19,7 @@ _since 3/19/22_
 ### Engineering Theory
 * Book - [[Designing-Data-Intensive-Applications]]
 * Audio book - [[The Pragmatic Programmer]]
+* long article - python MD pattern https://python-3-patterns-idioms-test.readthedocs.io/en/latest/MultipleDispatching.html
 
 ### Econ
 
@@ -58,7 +59,6 @@ _(Each section should max around 10 hours of material. if you want to add to an 
 
 ### Engineering theory
 * long talk - ms @ nflx https://www.youtube.com/watch?v=CZ3wIuvmHeM
-* long article - python MD pattern https://python-3-patterns-idioms-test.readthedocs.io/en/latest/MultipleDispatching.html
 * [functional data engineering](https://youtu.be/4Spo2QRTz1k?t=549)
 * short article - https://hynek.me/articles/hashes-and-equality/
 * long talk - it depends ... - https://www.youtube.com/watch?v=rNSVZs66o48
