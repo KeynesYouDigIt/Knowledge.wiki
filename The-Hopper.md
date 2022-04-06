@@ -11,7 +11,6 @@ _since 3/19/22_
 
 ## In Progress
 ### Engineering pragmatics
-* super https://www.youtube.com/watch?v=X1PQ7zzltz4
 * Step 2: Read through David Beazley’s Generator Tricks for Systems Programmers http://www.dabeaz.com/generators/ (left off at page 49)
 * GCP vids stack driver
     * https://www.youtube.com/watch?v=rpOI_3QTrqM
