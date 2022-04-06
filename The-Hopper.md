@@ -76,6 +76,7 @@ _(Each section should max around 10 hours of material. if you want to add to an 
 * Memory, Caches, and Shared Memory [pdf] - https://www.eidos.ic.i.u-tokyo.ac.jp/~tau/lecture/parallel_distributed/2018/slides/pdf/memory2.pdf
 * book - [The Design of Everyday Things](https://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654)
 * $1250, openings in July? https://www.dabeaz.com/courses.html
+* Barbara Liskov 2007 Turing Award Lecture "The Power of Abstraction" https://www.youtube.com/watch?v=qAKrMdUycb8 https://pmg.csail.mit.edu/~liskov/turing-09-5.pdf
 
 ### Data theory
 * short vid - Convolutional Neural Nets - the game changer https://www.youtube.com/watch?v=py5byOOHZM8
