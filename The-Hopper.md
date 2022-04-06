@@ -64,6 +64,7 @@ _(Each section should max around 10 hours of material. if you want to add to an 
 * short article - https://hynek.me/articles/hashes-and-equality/
 * long talk - it depends ... - https://www.youtube.com/watch?v=rNSVZs66o48
 * long talk - a philosophy of software design https://www.youtube.com/watch?v=bmSAYlu0NcY
+* book - [the best iface is no iface](https://www.amazon.com/gp/product/0133890333/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=0133890333&linkCode=as2&tag=prefontainepage&linkId=DFVEDUQKJGN6NY5K)
 * https://en.wikipedia.org/wiki/Distributed_hash_table
 * https://maximebeauchemin.medium.com/functional-data-engineering-a-modern-paradigm-for-batch-data-processing-2327ec32c42a
 * https://youtu.be/cGuTmOUdFbo?t=134 - Kent Beck - XP 20 years later
