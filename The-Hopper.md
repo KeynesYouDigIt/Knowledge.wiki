@@ -62,6 +62,7 @@ _(Each section should max around 10 hours of material. if you want to add to an 
 * [functional data engineering](https://youtu.be/4Spo2QRTz1k?t=549)
 * short article - https://hynek.me/articles/hashes-and-equality/
 * long talk - it depends ... - https://www.youtube.com/watch?v=rNSVZs66o48
+* long talk - a philosophy of software design https://www.youtube.com/watch?v=bmSAYlu0NcY
 * https://en.wikipedia.org/wiki/Distributed_hash_table
 * https://maximebeauchemin.medium.com/functional-data-engineering-a-modern-paradigm-for-batch-data-processing-2327ec32c42a
 * https://youtu.be/cGuTmOUdFbo?t=134 - Kent Beck - XP 20 years later
