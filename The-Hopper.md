@@ -97,6 +97,7 @@ _(Each section should max around 10 hours of material. if you want to add to an 
 ### Biz/MGMT/Leadership
 * [book - Leaders Eat Last - Simon Sinek](https://www.amazon.com/Leaders-Eat-Last-Together-Others/dp/1543614620)
 * [in the begining was the command line](http://project.cyberpunk.ru/lib/in_the_beginning_was_the_command_line/)
+* https://ardalis.com/profit-center-or-cost-center/
 * https://causeartist.com/changing-the-world-through-social-impact-investing/
 * B Corp v PBC https://money.usnews.com/investing/articles/public-benefit-corporation-vs-b-corp-whats-the-difference
 * book - [[how-to-win-friends-and-influence-people]]
