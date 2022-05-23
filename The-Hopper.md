@@ -76,7 +76,7 @@ _(Each section should max around 10 hours of material. if you want to add to an 
 * consistent hashing https://www.cs.princeton.edu/courses/archive/fall09/cos518/papers/chash.pdf
 * Memory, Caches, and Shared Memory [pdf] - https://www.eidos.ic.i.u-tokyo.ac.jp/~tau/lecture/parallel_distributed/2018/slides/pdf/memory2.pdf
 * book - [The Design of Everyday Things](https://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654)
-* https://www.amazon.com/Tao-Microservices-Richard-Rodger/dp/1617293148/ref=sr_1_1?gclid=Cj0KCQjw1ZeUBhDyARIsAOzAqQJfkXWp2uIsFJCi0OPjWC1yBw7Ajz6TqQHJLDPhTNO2Le4numTBk9caAkzIEALw_wcB&hvadid=282716026240&hvdev=c&hvlocphy=9028730&hvnetw=g&hvqmt=e&hvrand=1125405252724794969&hvtargid=kwd-299965543802&hydadcr=16404_10303799&keywords=the+tao+of+microservices&qid=1653320195&s=books&sr=1-1
+* book - [The Tao of Microservices](https://www.amazon.com/Tao-Microservices-Richard-Rodger/dp/1617293148/ref=sr_1_1?gclid=Cj0KCQjw1ZeUBhDyARIsAOzAqQJfkXWp2uIsFJCi0OPjWC1yBw7Ajz6TqQHJLDPhTNO2Le4numTBk9caAkzIEALw_wcB&hvadid=282716026240&hvdev=c&hvlocphy=9028730&hvnetw=g&hvqmt=e&hvrand=1125405252724794969&hvtargid=kwd-299965543802&hydadcr=16404_10303799&keywords=the+tao+of+microservices&qid=1653320195&s=books&sr=1-1)
 * $1250, openings in July? https://www.dabeaz.com/courses.html
 * Barbara Liskov 2007 Turing Award Lecture "The Power of Abstraction" https://www.youtube.com/watch?v=qAKrMdUycb8 https://pmg.csail.mit.edu/~liskov/turing-09-5.pdf
 
