@@ -45,7 +45,7 @@ _(Each section should max around 10 hours of material. if you want to add to an 
     * (step 2 in progress)
     * Step 3: Read through and then never use David Beazley’s Generators: The Final Frontier http://www.dabeaz.com/finalgenerator/
     * Step 4: Read through David Beazley’s A Curoius Course on Coroutines and Concurrency http://www.dabeaz.com/coroutines/
-
+* https://www.backblaze.com/blog/the-python-gil-past-present-and-future/
 * long article on python imports - https://stackoverflow.com/questions/59156895/cannot-import-name-mydb-from-partially-initialized-module-connection-in-pyth
 * GCP 
     * short talk https://www.youtube.com/watch?v=4D3X6Xl5c_Y
