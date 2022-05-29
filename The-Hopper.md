@@ -6,6 +6,7 @@ PAGES READ - 65 // HOURS LISTENED - 17
 * _no more than 3 resources in progress per subject._
 * _resources should be relatable to each other._
 * _Up Next can be around 50 per subject, with at most 3 books (+300 pgs)_
+* _each topic should have an active "question" page to keep work focused. The question can change at any time._
 
 ## Practice rules:
 * each practice should be assigned to one subject
@@ -26,6 +27,7 @@ PAGES READ - 65 // HOURS LISTENED - 17
 ## In Progress
 ### Engineering pragmatics
 #### _current practice: The Daily
+#### Q: [[Why does react work the way it does?]]
 * [[React complete guide]]
 
 ### Engineering Theory
@@ -40,6 +42,7 @@ PAGES READ - 65 // HOURS LISTENED - 17
 
 ### Biz/MGMT/Leadership
 #### _current practice: Deep Dive
+#### Q: [[How can we steer innovation in the private sector to benefit more people in need?]]
 * Notes from Aquired Podcasts - https://keep.google.com/u/1/#search/text%253Dacquired
 * https://www.youtube.com/watch?v=RF5VIwDYIJk - end of the begining - long talk about business trends
 
