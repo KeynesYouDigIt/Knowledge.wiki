@@ -17,7 +17,7 @@ PAGES READ - 65 // HOURS LISTENED - 17
 * The Daily - For each weekday that is not Friday, for one hour, consume a resource.
   * a _small_ 10 minute wrap up should follow
 * The Deep Dive - For each Saturday I have free
-  * consider taking the Saturday off too as well as Sunday (Sunday sabbath is NOT optional)
+  * Consider taking the Saturday off if burning out (Sunday sabbath is NOT optional)
   * Newsroom - for 15 minutes up to one hour, read the news and understand it. Take notes relevant to current or previous Deep Dives. (see https://github.com/KeynesYouDigIt/Knowledge/wiki/Brain-Dump)
   * Deep dive! check the Deep Dive page for next material to read
   * wrap up with an activity - notes, painting, coding, singing, walking, whatever helps you sum up what you learned today..
