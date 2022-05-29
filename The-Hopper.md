@@ -1,6 +1,5 @@
 _since 3/19/22_
-#### PAGES READ - 65
-#### HOURS LISTENED - 15
+PAGES READ - 65 // HOURS LISTENED - 17
 
 
 ## Rules:
