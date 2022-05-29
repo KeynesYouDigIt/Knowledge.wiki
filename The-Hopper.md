@@ -34,12 +34,12 @@ PAGES READ - 65 // HOURS LISTENED - 17
 * long article - python MD pattern https://python-3-patterns-idioms-test.readthedocs.io/en/latest/MultipleDispatching.html
 
 ### Econ
-#### _current practice: Deep Dive
 
 
 ### Data theory
 
 ### Biz/MGMT/Leadership
+#### _current practice: Deep Dive
 * Notes from Aquired Podcasts - https://keep.google.com/u/1/#search/text%253Dacquired
 * https://www.youtube.com/watch?v=RF5VIwDYIJk - end of the begining - long talk about business trends
 
