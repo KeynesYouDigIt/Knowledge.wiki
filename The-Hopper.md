@@ -1,16 +1,32 @@
 _since 3/19/22_
-#### PAGES READ - 60
-#### MINUTES LISTENED - 60
+#### PAGES READ - 65
+#### HOURS LISTENED - 15
 
 
-
+## Rules:
 * _no more than 3 resources in progress per subject._
 * _resources should be relatable to each other._
-* _Up Next can be around 50 per subject._
-* _there should be at most 3 long books on here total (audio included)._
+* _Up Next can be around 50 per subject, with at most 3 books (+300 pgs)_
+
+## Practice rules:
+* each practice should be assigned to one subject
+* before moving the practice and pausing on the subject, which should happen frequently, you should write a longer wrap up - 
+  * place all artifacts (notes, projects, recordings) on a relevant or new page or place
+  * CAREFULLY CONSIDER making public facing content, if relevant
+
+## Practices:
+* The Daily - For each weekday that is not Friday, for one hour, consume a resource.
+  * a _small_ 10 minute wrap up should follow
+* The Deep Dive - For each Saturday I have free
+  * consider taking the Saturday off too as well as Sunday (Sunday sabbath is NOT optional)
+  * Newsroom - for 15 minutes up to one hour, read the news and understand it. Take notes relevant to current or previous Deep Dives. (see https://github.com/KeynesYouDigIt/Knowledge/wiki/Brain-Dump)
+  * Deep dive! check the Deep Dive page for next material to read
+  * wrap up with an activity - notes, painting, coding, singing, walking, whatever helps you sum up what you learned today..
+
 
 ## In Progress
 ### Engineering pragmatics
+#### _current practice: The Daily
 * [[React complete guide]]
 
 ### Engineering Theory
@@ -19,6 +35,8 @@ _since 3/19/22_
 * long article - python MD pattern https://python-3-patterns-idioms-test.readthedocs.io/en/latest/MultipleDispatching.html
 
 ### Econ
+#### _current practice: Deep Dive
+
 
 ### Data theory
 
