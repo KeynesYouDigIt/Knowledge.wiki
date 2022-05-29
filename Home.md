@@ -5,6 +5,8 @@ I keep my notes on various things here.  I try to limit it to things I am active
 _This wiki was stolen from Kyle Coberly https://github.com/kylecoberly/knowledge/wiki. Check out the git history to see the major sections he contributed originally!_
 
 It also includes a guiding document why I do this: [[raison d’agir]]
+
+
 --------
 
 #### [[The Hopper]] - content to review and add (if its interesting enough).
