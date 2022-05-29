@@ -46,7 +46,7 @@ PAGES READ - 65 // HOURS LISTENED - 17
 ### Biz/MGMT/Leadership
 #### _current practice: Deep Dive
 #### _Q: [[How can we steer innovation in the private sector to benefit more people in need?]]
-* Notes from Aquired Podcasts - https://keep.google.com/u/1/#search/text%253Dacquired
+* todo - incorporate Notes from Aquired Podcasts - [[notes dump Acquired]] and andreesen randos...
 * https://www.youtube.com/watch?v=RF5VIwDYIJk - end of the begining - long talk about business trends
 
 ### Career pragmatics
