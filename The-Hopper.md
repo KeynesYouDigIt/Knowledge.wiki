@@ -107,8 +107,8 @@ _(Each section should max around 10 hours of material. if you want to add to an 
 ### Econ 
 * book - https://www.goodeconomicsforhardtimes.com/
 * long talk - After Poor Economics - Duflo & Banerjee https://www.youtube.com/watch?v=Nd4BQE3K0SQ&t=12s
-* Long article - https://www.unicef.org/media/93781/file/gavi-unicef-digital-technology-immunization-2021.pdf
 * Book - (Review and make notes) - Poor Economics
+* Book - Capital - Piketty
 
 ### Biz/MGMT/Leadership
 * andreesen on productivity - https://pmarchive.com/guide_to_personal_productivity.html
