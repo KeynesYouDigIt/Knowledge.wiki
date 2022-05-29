@@ -2,7 +2,6 @@ _[[why-do-I-care-about-economics]]_
 
 * [[Messy]] - Tim Harford
 
-
 * [[Random Zijek notes]]
 
 * [[Can we fix Capitalism debate]]
