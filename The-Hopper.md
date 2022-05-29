@@ -10,6 +10,7 @@ PAGES READ - 65 // HOURS LISTENED - 17
 
 ## Practice rules:
 * each practice should be assigned to one subject
+* each subject with a practice should be assigned an active question (Guide ALL content consumed in depth toward one of these questions!)
 * before moving the practice and pausing on the subject, which should happen frequently, you should write a longer wrap up - 
   * place all artifacts (notes, projects, recordings) on a relevant or new page or place
   * CAREFULLY CONSIDER making public facing content, if relevant
@@ -22,6 +23,8 @@ PAGES READ - 65 // HOURS LISTENED - 17
   * Newsroom - for 15 minutes up to one hour, read the news and understand it. Take notes relevant to current or previous Deep Dives. (see https://github.com/KeynesYouDigIt/Knowledge/wiki/Brain-Dump)
   * Deep dive! check the Deep Dive page for next material to read
   * wrap up with an activity - notes, painting, coding, singing, walking, whatever helps you sum up what you learned today..
+* The Quarterly super retro 
+  * Each quarter, where I retro everything, I should also review this page and the practices/notes
 
 
 ## In Progress
