@@ -1,5 +1,4 @@
-https://www.udemy.com/course/react-the-complete-guide-incl-redux/?utm_source=adwords&utm_medium=udemyads&utm_campaign=React_v.PROF_la.EN_cc.US_ti.7450&utm_content=deal4584&utm_term=_._ag_79286082406_._ad_532133511517_._kw__._de_c_._dm__._pl__._ti_dsa-774930034049_._li_9028729_._pd__._&matchtype=&gclid=CjwKCAjws8yUBhA1EiwAi_tpEduGriwaCg8gfATAaHbAxTI4YcgOFAnbsTq378JrRjaxgm3D22808RoCSRAQAvD_BwE
-
+https://www.udemy.com/course/react-the-complete-guide-incl-redux
 DONE
  sections 1-10 yay
 
