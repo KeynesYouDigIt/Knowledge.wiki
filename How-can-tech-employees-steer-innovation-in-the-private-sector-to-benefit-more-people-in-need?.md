@@ -1,6 +1,10 @@
+
+## Working Executive Summary
 I use "people in need" primarily to refer to people without financial resources, but keep my mind slightly open to serve people according to the findhelp mission (my current employer).
 
 >... to connect all people in need and the programs that can help them (with dignity and ease).
+
+Thiel's famous question - "What important truth do very few people agree with you on?" - *The answer to this question might be the same as the answer to this page's Title.*
 
 Possible answers, not necc mutually exclusive
 
