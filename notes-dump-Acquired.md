@@ -84,3 +84,14 @@ Dreams and imagination should produce interesting questions, not firm prediction
 
 
 
+
+
+
+
+
+
+https://www.youtube.com/watch?v=ACNhHTqIVqk
+Definitions and incentives matter
+
+
+
