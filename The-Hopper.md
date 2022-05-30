@@ -7,8 +7,8 @@ PAGES READ - 65 // HOURS LISTENED - 17
 
 ## In Progress
 ### Software Engineering
-#### _current practice: The Daily
-#### _Q: [[Why does react work the way it does?]]
+##### _current practice: The Daily
+##### _Q: [[Why does react work the way it does?]]
 * [[React complete guide]]
 
 
@@ -18,8 +18,8 @@ PAGES READ - 65 // HOURS LISTENED - 17
 ### Data theory
 
 ### Business
-#### _current practice: Deep Dive
-#### _Q: [[How can we steer innovation in the private sector to benefit more people in need?]]
+##### _current practice: Deep Dive
+##### _Q: [[How can we steer innovation in the private sector to benefit more people in need?]]
 * todo - incorporate Notes from Aquired Podcasts - [[notes dump Acquired]] and andreesen randos...
 * https://www.youtube.com/watch?v=RF5VIwDYIJk - end of the begining - long talk about business trends
 
