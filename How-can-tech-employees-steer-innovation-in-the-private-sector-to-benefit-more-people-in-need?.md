@@ -10,5 +10,5 @@ Possible answers, not necc mutually exclusive
   2.b Present a wider use of a service as an alternative to "solutions looking for a problem"
     * TAMs are bigger when we find a way to help people are harder to help
     * "A strategy that involves turning an industry's non-consumers into consumers means saying no to incumbent customers. "
-       * see [[Red Ocean Traps]], [[The-innovator's-dilemma]]
+       * see [[Red Ocean Traps]], [[The Innovator's Dilemma]]
 3. We can't
