@@ -57,11 +57,8 @@ _(Each section should max around 10 hours of material. if you want to add to an 
 ### Data 
 [[Data-Resources]]
 
-### Econ 
-* book - https://www.goodeconomicsforhardtimes.com/
-* long talk - After Poor Economics - Duflo & Banerjee https://www.youtube.com/watch?v=Nd4BQE3K0SQ&t=12s
-* Book - (Review and make notes) - Poor Economics
-* Book - Capital - Piketty
+### Economics
+[[Economics-Resources]]
 
 ### Business
 [[Business-Resources]]
