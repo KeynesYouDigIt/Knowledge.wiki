@@ -43,7 +43,7 @@ PAGES READ - 65 // HOURS LISTENED - 17
 
 ### Data theory
 
-### Biz/MGMT/Leadership
+### Business
 #### _current practice: Deep Dive
 #### _Q: [[How can we steer innovation in the private sector to benefit more people in need?]]
 * todo - incorporate Notes from Aquired Podcasts - [[notes dump Acquired]] and andreesen randos...
@@ -116,7 +116,7 @@ _(Each section should max around 10 hours of material. if you want to add to an 
 * Book - (Review and make notes) - Poor Economics
 * Book - Capital - Piketty
 
-### Biz/MGMT/Leadership
+### Business
 * andreesen on productivity - https://pmarchive.com/guide_to_personal_productivity.html
 * https://www.scientificamerican.com/article/other-people-dont-think-youre-a-mess/
 * [book - Leaders Eat Last - Simon Sinek](https://www.amazon.com/Leaders-Eat-Last-Together-Others/dp/1543614620)
