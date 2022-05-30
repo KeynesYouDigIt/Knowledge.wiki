@@ -31,6 +31,7 @@ Thiel's famous question - "What important truth do very few people agree with yo
         1. TAMs are bigger when we find a way to help people are harder to help
         1. "A strategy that involves turning an industry's non-consumers into consumers means saying no to incumbent customers. "
         1. see [[Red Ocean Traps]], [[The Innovator's Dilemma]]
+    1. This is the BEST way to win the "mission" issue if you can get everything else inline. Mission is important. (OR DOES IT? read arguments on both sides here....)
 3. We can't
     1. Value Capture will ~always~ sometimes/often mean a tax on those in need
         1. See general principle 2.2
