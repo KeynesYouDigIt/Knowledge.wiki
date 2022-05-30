@@ -36,14 +36,19 @@ Thiel's famous question - "What important truth do very few people agree with yo
     1. Value Capture will ~always~ sometimes/often mean a tax on those in need
         1. See general principle 2.2
         1. findhelp is a counter example
-4. Pivot (or leave and build) to make wealthy customers sponsor something that should be free
-    1. Purchasing power is low from most people in need
-        1. See general principle 2
-    1. People not getting something they need effects broader stakeholders
-        1. Insurance companies
-            1. [Past increases in the prevalence of chronic disease accounted for an estimated $211 billion of the $314 billion increase in healthcare spending in the United States between 1987 and 2000](https://www.ncbi.nlm.nih.gov/books/NBK53914/), and thats just one small example, and the same source states "A large proportion of the chronic diseases of concern are preventable... Taken together, the potential leverage of prevention in calibrating the morbidity and costs associated with chronic disease is substantial, potentially averting 70 percent of such cases" ((NOOM should be like... completely free at this point))
-        1. Gov'ts
-5. Build platforms that anyone can use to make what they want
+4. Pivot to (or leave and build) products that...
+    1. make wealthy customers sponsor something that should be free
+        1. Purchasing power is low from most people in need
+            1. See general principle 2
+        1. People not getting something they need effects broader stakeholders
+            1. Insurance companies
+                1. [Past increases in the prevalence of chronic disease accounted for an estimated $211 billion of the $314 billion increase in healthcare spending in the United States between 1987 and 2000](https://www.ncbi.nlm.nih.gov/books/NBK53914/), and thats just one small example, and the same source states "A large proportion of the chronic diseases of concern are preventable... Taken together, the potential leverage of prevention in calibrating the morbidity and costs associated with chronic disease is substantial, potentially averting 70 percent of such cases" ((NOOM should be like... completely free at this point))
+            1. Gov'ts
+    1. affordable products that increase income
+        1. [IDE](https://www.ideglobal.org/) is a pioneer here .... but how are ops going these days? 
+    1. make complex decisions easier, make managing risk easier,
+        1. see Barefoot Hedgefund Managers in [[Poor Economics]]
+5. Build platforms that anyone can use to make or do what they want
     1. Seems cool, but seems hard - theres already a ton of OSS out there that could be used for this, but poor people often lack resources to build the skills to take advantage of this
     1. Free code schools are awesome. More software developers from under-served backgrounds is monotonically good, will inform how technology develops (see ODK)
 
@@ -52,3 +57,5 @@ Theres a tension between "helping people in need in developed nations v abroad".
 > Splitting the world into "developed" and "undeveloped" implies that society has reached the end of the future
 - [[zero-to-one]]
 But we probably aren't there.
+
+Microinsurance driven by Mutual aid societies owned by the communities that pay a dividend when successful.
