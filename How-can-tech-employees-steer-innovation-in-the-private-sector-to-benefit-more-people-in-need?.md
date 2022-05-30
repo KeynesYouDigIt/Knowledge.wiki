@@ -7,5 +7,7 @@ Possible answers, not necc mutually exclusive
 1. Control the next step of innovation before we get there
 2. Prove that you can actually monetize better if your kinder to people in need
   2.a Prove the product is made better when more people use it 
+  2.b Present a wider use of a service as an alternative to "solutions looking for a problem"
+    - TAMs are bigger when we find a way to help people are harder to help
+    - 
 3. We can't
-4. 
