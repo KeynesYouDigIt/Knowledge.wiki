@@ -19,7 +19,7 @@
 
 ## Strategy
 * [[Coberly-Business-Manifesto]]
-* [[Innovation as it relates to Business]]
+* [[Innovation]]
 * [[Reorgs]]
 * [[Scaling]]
 * [[Platforms]]
