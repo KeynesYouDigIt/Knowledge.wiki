@@ -1,3 +1,5 @@
+## It's a good idea to remove or consume these before adding more ....
+
 ## Organize us
 * andreesen on productivity - https://pmarchive.com/guide_to_personal_productivity.html
 * https://www.scientificamerican.com/article/other-people-dont-think-youre-a-mess/
