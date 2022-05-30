@@ -9,9 +9,9 @@ It also includes a guiding document why I do this: [[raison d’agir]]
 
 --------
 
-#### [[The Hopper]] - content to review and add (if its interesting enough).
+#### [[The Hopper]] - Current questions I am researching and content to use to do so.
 
-#### [[Brain Dump]] - where I take notes that haven't been organized yet.
+#### [[Brain Dump]] - Where I take notes that haven't been organized yet.
 
 #### [The Main Trello](https://trello.com/b/tNJiqBEY/main) - keeping track of projects and ideas for projects.
 
