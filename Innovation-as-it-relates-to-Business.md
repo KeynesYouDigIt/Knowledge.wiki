@@ -1,3 +1,6 @@
+(via https://github.com/KeynesYouDigIt/Knowledge/wiki/Business#strategy)
+
+
 ## Innovation isn't over
 As long as there's Moore's law or something like Moore's law, it isn't over. New businesses and new ideas are going to be important and interesting. (paraphrase from Mark Andreessen)
 
