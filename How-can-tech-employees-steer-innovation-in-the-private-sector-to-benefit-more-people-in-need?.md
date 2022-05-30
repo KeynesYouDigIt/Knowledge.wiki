@@ -40,7 +40,7 @@ Thiel's famous question - "What important truth do very few people agree with yo
         1. See general principle 2
     1. People not getting something they need effects broader stakeholders
         1. Insurance companies
-            1. [Past increases in the prevalence of chronic disease accounted for an estimated $211 billion of the $314 billion increase in healthcare spending in the United States between 1987 and 2000](https://www.ncbi.nlm.nih.gov/books/NBK53914/)
+            1. [Past increases in the prevalence of chronic disease accounted for an estimated $211 billion of the $314 billion increase in healthcare spending in the United States between 1987 and 2000](https://www.ncbi.nlm.nih.gov/books/NBK53914/), and thats just one small example, and the same source states "A large proportion of the chronic diseases of concern are preventable" ((It'd be nice to have a solid number??))
         1. Gov'ts
 
 ### Brain Dump
