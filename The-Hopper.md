@@ -17,4 +17,3 @@ PAGES READ - 65 // HOURS LISTENED - 17
 * todo - incorporate Notes from Aquired Podcasts - [[notes dump Acquired]] and andreesen randos...
 * https://www.youtube.com/watch?v=RF5VIwDYIJk - end of the begining - long talk about business trends
 * https://github.com/KeynesYouDigIt/Knowledge/wiki/Zero-To-One
-* https://github.com/KeynesYouDigIt/Knowledge/wiki/Red-Ocean-Traps
