@@ -6,11 +6,18 @@ I use "people in need" primarily to refer to people without financial resources,
 
 Thiel's famous question - "What important truth do very few people agree with you on?" - **The answer to this question might be the same as the answer to this page's Title.**
 
+"The access story is finished, the use story is just starting to begin"
+- a16z lecture [[The End Of The Beginning]]
+
 
 ## General principles applying to all answers
 1. Beware bureaucracy!! 
     1. Assuming some kind of change is actually needed, be it attitude, tech, resource allocation, etc, bureaucracy and anything else that protects entrenched thinking may be your enemy!
         1. see [[zero-to-one]], [[The Innovator's Dilemma]], 
+2. The poor will pay for what they value (see [[Poor Economics]])
+    1. BUT people in need are not rational consumers: they wont always pay (see [[Poor Economics]]) - what other customers
+    1. By definition, the poor might not have the purchasing power they need to buy things the do or should value. 
+
 
 ## Possible answers, not necc mutually exclusive
 
@@ -25,7 +32,16 @@ Thiel's famous question - "What important truth do very few people agree with yo
         1. "A strategy that involves turning an industry's non-consumers into consumers means saying no to incumbent customers. "
         1. see [[Red Ocean Traps]], [[The Innovator's Dilemma]]
 3. We can't
-
+    1. Value Capture will ~always~ sometimes/often mean a tax on those in need
+        1. See general principle 2.2
+        1. findhelp is a counter example
+4. Pivot (or leave and build) to make wealthy customers sponsor something that should be free
+    1. Purchasing power is low from most people in need
+        1. See general principle 2
+    1. People not getting something they need effects broader stakeholders
+        1. Insurance companies
+            1. [Past increases in the prevalence of chronic disease accounted for an estimated $211 billion of the $314 billion increase in healthcare spending in the United States between 1987 and 2000](https://www.ncbi.nlm.nih.gov/books/NBK53914/)
+        1. Gov'ts
 
 ### Brain Dump
 Theres a tension between "helping people in need in developed nations v abroad". BUT is there also a SYNERGY? LOOK AT PDD. will solutions out of the """""Developing"""""" world better address the entire population in developed world, rather than having a wealth bias?
