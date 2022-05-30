@@ -7,6 +7,7 @@ Possible answers, not necc mutually exclusive
 1. Control the next step of innovation before we get there
     1. We can do this in existing, non-existing, and kinda-existing markets all around! but we should be clear which it is.
     1. What and _why_ is the next step?
+    1. Value Creation, not Tech Creation, is what matters here (see [[Red Ocean Traps]]
 2. Prove that you can actually monetize better if your kinder to people in need
     1. Prove the product is made better when more people use it 
     1. Present a wider use of a service as an alternative to "solutions looking for a problem"
