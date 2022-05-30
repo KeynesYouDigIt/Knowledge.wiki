@@ -1,7 +1,7 @@
 _[[why-do-I-care-about-business]]_
 
 ## Deep Dive Questions
-ACTIVE::[[How can tech employees steer innovation in the private sector to benefit more people in need?]]
+Theres an active question in the hopper. I should store it here when Im done.
 
 [[Business Resources]]
 
