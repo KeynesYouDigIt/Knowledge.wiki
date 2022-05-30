@@ -17,4 +17,6 @@ PAGES READ - 65 // HOURS LISTENED - 17
 * todo - incorporate Notes from Aquired Podcasts - [[notes dump Acquired]] and andreesen randos...
 * https://www.youtube.com/watch?v=RF5VIwDYIJk - [[end of the beginning]] - long talk about business trends
 * https://github.com/KeynesYouDigIt/Knowledge/wiki/Zero-To-One
-* devils advocate case for beurocracy? https://www.youtube.com/watch?v=zmKZoIHwCw4
+* devils advocate case for bureaucracy? https://www.youtube.com/watch?v=zmKZoIHwCw4
+* B Corp v PBC https://money.usnews.com/investing/articles/public-benefit-corporation-vs-b-corp-whats-the-difference
+* https://www.uschamber.com/co/start/strategy/b-corp-advantages-and-requirements
