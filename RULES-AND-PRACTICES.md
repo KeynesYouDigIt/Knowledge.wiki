@@ -1,3 +1,5 @@
+### These apply to [[The Hopper]]
+
 ## Rules:
 * _no more than 3 resources in progress per subject._
 * _resources should be relatable to each other._
