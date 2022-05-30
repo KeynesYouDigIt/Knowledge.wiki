@@ -17,7 +17,8 @@ Thiel's famous question - "What important truth do very few people agree with yo
 2. The poor will pay for what they value (see [[Poor Economics]])
     1. BUT people in need are not rational consumers: they wont always pay (see [[Poor Economics]]) - what other customers
     1. By definition, the poor might not have the purchasing power they need to buy things the do or should value. 
-
+3. Humility, creativity, and optimism are all required
+    1. https://github.com/KeynesYouDigIt/Knowledge/wiki/Zero-To-One#the-founders-paradox
 
 ## Possible answers, not necc mutually exclusive
 
