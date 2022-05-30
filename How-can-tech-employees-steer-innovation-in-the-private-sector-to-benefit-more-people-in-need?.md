@@ -41,7 +41,7 @@ Thiel's famous question - "What important truth do very few people agree with yo
         1. See general principle 2
     1. People not getting something they need effects broader stakeholders
         1. Insurance companies
-            1. [Past increases in the prevalence of chronic disease accounted for an estimated $211 billion of the $314 billion increase in healthcare spending in the United States between 1987 and 2000](https://www.ncbi.nlm.nih.gov/books/NBK53914/), and thats just one small example, and the same source states "A large proportion of the chronic diseases of concern are preventable... Taken together, the potential leverage of prevention in calibrating the morbidity and costs associated with chronic disease is substantial, potentially averting 70 percent of such cases"
+            1. [Past increases in the prevalence of chronic disease accounted for an estimated $211 billion of the $314 billion increase in healthcare spending in the United States between 1987 and 2000](https://www.ncbi.nlm.nih.gov/books/NBK53914/), and thats just one small example, and the same source states "A large proportion of the chronic diseases of concern are preventable... Taken together, the potential leverage of prevention in calibrating the morbidity and costs associated with chronic disease is substantial, potentially averting 70 percent of such cases" ((NOOM should be like... completely free at this point))
         1. Gov'ts
 5. Build platforms that anyone can use to make what they want
     1. Seems cool, but seems hard - theres already a ton of OSS out there that could be used for this, but poor people often lack resources to build the skills to take advantage of this
