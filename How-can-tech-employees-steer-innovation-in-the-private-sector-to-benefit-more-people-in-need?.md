@@ -6,12 +6,18 @@ I use "people in need" primarily to refer to people without financial resources,
 
 Thiel's famous question - "What important truth do very few people agree with you on?" - **The answer to this question might be the same as the answer to this page's Title.**
 
-Possible answers, not necc mutually exclusive
+
+## General principles applying to all answers
+1. Beware bureaucracy!! 
+    1. Assuming some kind of change is actually needed, be it attitude, tech, resource allocation, etc, bureaucracy and anything else that protects entrenched thinking may be your enemy!
+        1. see [[zero-to-one]], [[The Innovator's Dilemma]], 
+
+## Possible answers, not necc mutually exclusive
 
 1. Control the next step of innovation before we get there
     1. We can do this in existing, non-existing, and kinda-existing markets all around! but we should be clear which it is.
     1. What and _why_ is the next step?
-    1. Value Creation, not Tech Creation, is what matters here (see [[Red Ocean Traps]]
+    1. Value Creation, not Tech Creation, is what matters here (see [[Red Ocean Traps]])
 2. Prove that you can actually monetize better if your kinder to people in need
     1. Prove the product is made better when more people use it 
     1. Present a wider use of a service as an alternative to "solutions looking for a problem"
@@ -19,3 +25,10 @@ Possible answers, not necc mutually exclusive
         1. "A strategy that involves turning an industry's non-consumers into consumers means saying no to incumbent customers. "
         1. see [[Red Ocean Traps]], [[The Innovator's Dilemma]]
 3. We can't
+
+
+### Brain Dump
+Theres a tension between "helping people in need in developed nations v abroad". BUT is there also a SYNERGY? LOOK AT PDD. will solutions out of the """""Developing"""""" world better address the entire population in developed world, rather than having a wealth bias?
+> Splitting the world into "developed" and "undeveloped" implies that society has reached the end of the future
+- [[zero-to-one]]
+But we probably aren't there.
