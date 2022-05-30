@@ -1,3 +1,6 @@
+## It's a good idea to remove or consume these before adding more ....
+
+
 ### Career pragmatics
 * https://gekk.info/articles/adhd.html Long talk OR article on ADD and Software Dev
 * https://www.7pace.com/blog/focused-vs-diffuse-thinking short short article
