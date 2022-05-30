@@ -8,7 +8,7 @@
 * https://ardalis.com/profit-center-or-cost-center/
 * https://causeartist.com/changing-the-world-through-social-impact-investing/
 * book - [[how-to-win-friends-and-influence-people]]
-* TO WRITE - [[operating economic philosophy]], [[does the system change you]], [[[strategy for b4gs]]
+* TO WRITE or turn into quesitons or something?- [[operating economic philosophy]], [[does the system change you]], [[[strategy for b4gs]]
 * long talk https://www.consciouscapitalism.org/video/three-pillars-to-fair-trade-usas-theory-of-change-with-paul-rice-virtual-gathering-recap
 * long article https://en.wikipedia.org/wiki/Anna_Sorokin
 * book - [Debugging Teams](https://www.amazon.com/Debugging-Teams-Productivity-through-Collaboration/dp/1491932058)
