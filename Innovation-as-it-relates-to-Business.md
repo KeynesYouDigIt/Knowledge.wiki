@@ -4,6 +4,9 @@
 ## Innovation isn't over
 As long as there's Moore's law or something like Moore's law, it isn't over. New businesses and new ideas are going to be important and interesting. (paraphrase from Mark Andreessen)
 
+"The access story is finished, the use story is just starting to begin"
+- a16z lecture [[The End Of The Beginning]]
+
 
 
 ## Why big companies can't innovate
