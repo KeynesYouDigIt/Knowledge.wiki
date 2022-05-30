@@ -1,5 +1,5 @@
 _[[why-do-I-care-about-economics]]_
 
-## Deep Dive Economics
+## Deep Dive Questions
 
 [[Economics-Resources]]
