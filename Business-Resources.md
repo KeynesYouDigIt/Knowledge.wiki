@@ -3,6 +3,7 @@
 ## Organize us
 * andreesen on productivity - https://pmarchive.com/guide_to_personal_productivity.html
 * https://www.scientificamerican.com/article/other-people-dont-think-youre-a-mess/
+* "how to say" https://news.ycombinator.com/item?id=31224996
 * [book - Leaders Eat Last - Simon Sinek](https://www.amazon.com/Leaders-Eat-Last-Together-Others/dp/1543614620)
 * [in the begining was the command line](http://project.cyberpunk.ru/lib/in_the_beginning_was_the_command_line/)
 * https://ardalis.com/profit-center-or-cost-center/
