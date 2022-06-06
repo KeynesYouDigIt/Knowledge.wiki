@@ -20,3 +20,4 @@ PAGES READ - 65 // HOURS LISTENED - 17
 * devils advocate case for bureaucracy? https://www.youtube.com/watch?v=zmKZoIHwCw4
 * B Corp v PBC https://money.usnews.com/investing/articles/public-benefit-corporation-vs-b-corp-whats-the-difference
 * https://www.uschamber.com/co/start/strategy/b-corp-advantages-and-requirements
+* Vitalkik on stuff https://twitter.com/VitalikButerin/status/1532151196021968896
