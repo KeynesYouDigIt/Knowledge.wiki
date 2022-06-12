@@ -53,6 +53,9 @@ Thiel's famous question - "What important truth do very few people agree with yo
     1. Seems cool, but seems hard - theres already a ton of OSS out there that could be used for this, but poor people often lack resources to build the skills to take advantage of this
     1. Free code schools are awesome. More software developers from under-served backgrounds is monotonically good, will inform how technology develops (see ODK)
 
+6. Bust the BS jobs by opening up risk taking
+    1. fear of waste produces waste - leading to the BS jobs that are not focused on risk taking and innovation, but rather reporting data that was barely useful before and not useful now.
+
 ### Brain Dump
 Theres a tension between "helping people in need in developed nations v abroad". BUT is there also a SYNERGY? LOOK AT PDD. will solutions out of the """""Developing"""""" world better address the entire population in developed world, rather than having a wealth bias?
 > Splitting the world into "developed" and "undeveloped" implies that society has reached the end of the future
