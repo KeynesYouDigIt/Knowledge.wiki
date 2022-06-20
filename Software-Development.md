@@ -1,6 +1,12 @@
 _[[why-do-I-care-about-software]]_
 
-## Interesting Questions
-Theres an active question in the hopper. I should store it here when I am done.
+
+### Answered
+((pick us back up and answer us again every so often!))
+
+There's an active question in the hopper. I should store it here when Im done.
+
+### To Ask
+
 
 [[Software-Development-Resources]]
