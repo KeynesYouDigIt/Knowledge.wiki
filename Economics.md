@@ -1,8 +1,6 @@
 _[[why-do-I-care-about-economics]]_
 
-## Deep Dive Questions
-
-
+## Interesting Questions
 ### Answered
 ((pick us back up and answer us again every so often!))
 
