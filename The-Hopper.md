@@ -6,12 +6,12 @@ PAGES READ - 65 // HOURS LISTENED - 17
 
 
 ## In Progress
-### Software Engineering
+### [[Software Engineering]]
 ##### _current practice: The Daily
 ##### _Q: [[Why does react work the way it does?]]
 * [[React complete guide]]
 
-### Business
+### [[Business]]
 ##### _current practice: Deep Dive
 ##### _Q: [[How can tech employees steer innovation in the private sector to benefit more people in need?]]
 * todo - incorporate Notes from Aquired Podcasts - [[notes dump Acquired]] and andreesen randos...
