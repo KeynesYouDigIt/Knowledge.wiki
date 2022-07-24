@@ -20,6 +20,7 @@ Thiel's famous question - "What important truth do very few people agree with yo
     1. By definition, the poor might not have the purchasing power they need to buy things the do or should value. 
 3. Humility, creativity, and optimism are all required
     1. https://github.com/KeynesYouDigIt/Knowledge/wiki/Zero-To-One#the-founders-paradox
+    1. Zijek and Hegel's [[beautiful soul]] - kinda like a cocky SJW.
 
 ## Possible answers, not necc mutually exclusive
 
