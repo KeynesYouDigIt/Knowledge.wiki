@@ -1,4 +1,6 @@
 https://www.youtube.com/watch?v=nQgQjqG8KQ8 -- good summary
+
+
 https://www.youtube.com/watch?v=gIeZZ3vNsvM -- simpler but less comprehensive
 Zijek & Hegels beautiful soul
 
