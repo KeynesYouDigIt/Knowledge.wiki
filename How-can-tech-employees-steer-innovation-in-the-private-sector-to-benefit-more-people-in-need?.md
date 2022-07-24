@@ -37,6 +37,7 @@ Thiel's famous question - "What important truth do very few people agree with yo
         1. Being the first in the market to increase cohesion creates new markets
         1. Show what could be
     1. While quantitative measures look nice, they are still an abstraction - see Zijek on commodity analysis being like dream analysis. Can we manipulate this in a positive way? Numbers are abstractions!
+    1. EMPLOYEE RETENTION. read anything about burnout - meaning is key. WHY is key. (sinek et al)
 
 3. We can't
     1. Value Capture will ~always~ sometimes/often mean a tax on those in need
