@@ -14,6 +14,7 @@ Thiel's famous question - "What important truth do very few people agree with yo
 1. Beware bureaucracy!! 
     1. Assuming some kind of change is actually needed, be it attitude, tech, resource allocation, etc, bureaucracy and anything else that protects entrenched thinking may be your enemy!
         1. see [[zero-to-one]], [[The Innovator's Dilemma]], 
+    1. ((Nepotism is not absent in the private sector - shared meaning can fight it and make you a better company.)) ([examples](https://www.bbc.com/worklife/article/20130821-six-tales-of-top-level-nepotism))
 2. The poor will pay for what they value (see [[Poor Economics]])
     1. BUT people in need are not rational consumers: they wont always pay (see [[Poor Economics]]) - what other customers
     1. By definition, the poor might not have the purchasing power they need to buy things the do or should value. 
