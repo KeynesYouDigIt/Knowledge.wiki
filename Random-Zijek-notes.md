@@ -17,3 +17,11 @@ Humans struggle to communicate reality.
 
 We dont need to "just learn other stories" to learn to trust people. We don't understand ourselves, why would we demand others understand us? and would it really help if they did? we need to allow for some "non-understanding".
 
+
+
+
+The SUblime object of ideology
+
+Like feud analyzing dreams, Marx's analysis of commodities, looking for labor expressed as value obscured by commerce, this was super interesting to all of social science ((and perhaps what disturbed the right about social science)).
+
+Quantitative abstractions to measure natural things started with commerce, not science,  acc to Alfred sohn rethel.
