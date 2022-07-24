@@ -33,7 +33,7 @@ Thiel's famous question - "What important truth do very few people agree with yo
         1. "A strategy that involves turning an industry's non-consumers into consumers means saying no to incumbent customers. "
         1. see [[Red Ocean Traps]], [[The Innovator's Dilemma]]
     1. This is the BEST way to win the "mission" issue if you can get everything else inline. Mission is important. (OR DOES IT? read arguments on both sides here....)
-    1. While quantitative measures look nice, they are still an abstraction - see Zijek on commodity analysis being like dream analysis. Can we manipulate this in a positive way?
+    1. While quantitative measures look nice, they are still an abstraction - see Zijek on commodity analysis being like dream analysis. Can we manipulate this in a positive way? Numbers are abstractions!
 
 3. We can't
     1. Value Capture will ~always~ sometimes/often mean a tax on those in need
