@@ -17,6 +17,7 @@ PAGES READ - 65 // HOURS LISTENED - 17
 * todo 
   - incorporate Notes from Aquired Podcasts - [[notes dump Acquired]] and andreesen randos...
   - incorporate Notes from Tim Ferris - [[notes-dump-TF-june-22]]
+* negotiation at Stanford https://www.youtube.com/watch?v=rCmvMDrCWjs
 * https://www.youtube.com/watch?v=RF5VIwDYIJk - [[end of the beginning]] - long talk about business trends
 * https://github.com/KeynesYouDigIt/Knowledge/wiki/Zero-To-One
 * https://hackernoon.com/disagree-and-commit-the-importance-of-disagreement-in-decision-making-b31d1b5f1bdc
