@@ -15,7 +15,6 @@ PAGES READ - 65 // HOURS LISTENED - 17
 ##### _current practice: Deep Dive
 ##### _Q: [[How can tech employees steer innovation in the private sector to benefit more people in need?]]
 * todo 
-  - incorporate Notes from email
   - incorporate Notes from Aquired Podcasts - [[notes dump Acquired]] and andreesen randos...
   - incorporate Notes from Tim Ferris - [[notes-dump-TF-june-22]]
 * https://www.youtube.com/watch?v=RF5VIwDYIJk - [[end of the beginning]] - long talk about business trends
