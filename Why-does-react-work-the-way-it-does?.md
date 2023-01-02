@@ -7,3 +7,6 @@ React is a functionally inspired framework that is friendly with but not driven 
 > Data Binding is the process of connecting the view element or user interface, with the data which populates it. 
 
 You can understand React. one is allowed to let concerns live in the lifecycle at the point in time (run time) when the concern is relevant. https://reactjs.org/docs/hooks-reference.html 
+
+
+You have to drink the cool aid of how each concept works and how it's used to pass data. Vue can be simpler here, while Angular appears to be a heavier bet on abstractions and looks more OOPy I think.
