@@ -2,6 +2,9 @@
 
 James 2:15-16
 > Suppose a brother or a sister is without clothes and daily food If one of you says to them, “Go in peace; keep warm and well fed,” but does nothing about their physical needs, what good is it?
+
+
+
 See also: Matt 7:12, Luke 6:13, Isaiah 10:2, chap 58
 
 This wiki is guided by my "raison d’agir" - my reason to act. A "raison d'etre" would imply that my existence and self worth come from my actions, and they do not. What is in this wiki is what I _do_, not why I _am_. 
