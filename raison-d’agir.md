@@ -28,6 +28,8 @@ This wiki is about my specific interests as they relate to the above. I believe 
 
 This is why I am focused on developing the skills of Data Engineering, Software Engineering, and Data Analysis. I believe this is the nexus of my skills and the worlds needs: making platforms and opportunities for the world's poor and disadvantaged and the people serving them.
 
+<hr />
+
 If you are interested in how my faith effects all this, or a more detailed document on the morality of all of this, checkout [[RDA longer version]]
 
 Not public, but if your interested in career and project steps checkout 
