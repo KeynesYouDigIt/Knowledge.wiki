@@ -8,8 +8,12 @@ PAGES READ - 65 // HOURS LISTENED - 17
 ## In Progress
 ### [[Software Engineering]]
 ##### _current practice: The Daily
-##### _Q: [[Why does react work the way it does?]]
-* [[React complete guide]]
+##### _Q: [[What are the strengths and weaknesses of the microservice architecture?]]
+* Tao of microservices
+* https://www.youtube.com/watch?v=j6ow-UemzBc - Design Microservice Architectures the Right Way 
+* https://www.youtube.com/watch?v=CZ3wIuvmHeM&t=1331s -  Mastering Chaos - A Netflix Guide to Microservices
+* https://www.youtube.com/watch?v=zzMLg3Ys5vI - The Problem With Microservices 
+* https://www.youtube.com/watch?v=F32peAwCPlM - "Resillient Microservices without the Chaos" by Christopher Meiklejohn (Strange Loop 2022) 
 
 ### [[Business]]
 ##### _current practice: Deep Dive
@@ -26,3 +30,9 @@ PAGES READ - 65 // HOURS LISTENED - 17
 * https://www.uschamber.com/co/start/strategy/b-corp-advantages-and-requirements
 * Vitalkik on stuff https://twitter.com/VitalikButerin/status/1532151196021968896
 * [[The Design of Everyday Things]]
+
+
+## DONE
+
+*_Q: [[Why does react work the way it does?]]
+
