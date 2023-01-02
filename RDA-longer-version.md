@@ -26,6 +26,8 @@ and find creative ways to do that better.
 Everything in this wiki describes ways to do this (even if very indirectly). It is not comprehensive by any means, its gathered from what interests me in particular.
 
 Scripture of interest
+Matt 7:12, Luke 6:13,
+Isaiah 10:2, chap 58, lots of Isaiah
 https://www.worldvision.org/christian-faith-news-stories/what-does-bible-say-about-poverty
 https://blog.mohiafrica.org/bible-verses-helping-poor
 https://bible.knowing-jesus.com/topics/Helping-The-Poor
