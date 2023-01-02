@@ -3,7 +3,7 @@
 James 2:15-16
 > Suppose a brother or a sister is without clothes and daily food If one of you says to them, “Go in peace; keep warm and well fed,” but does nothing about their physical needs, what good is it?
 
-Isaiah Chapter 58:6
+Isaiah 58:6
 > Is not this the kind of fasting I have chosen: to loose the chains of injustice and untie the cords of the yoke, to set the oppressed free and break every yoke?
 
 See also: Matt 7:12, Luke 6:13, Isaiah 10:2, chap 58, more.
