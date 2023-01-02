@@ -31,6 +31,7 @@ Isaiah 10:2, chap 58, lots of Isaiah
 https://www.worldvision.org/christian-faith-news-stories/what-does-bible-say-about-poverty
 https://blog.mohiafrica.org/bible-verses-helping-poor
 https://bible.knowing-jesus.com/topics/Helping-The-Poor
+On understanding being good https://www.openbible.info/topics/understanding
 
 
 Writings on how data can help people
