@@ -29,3 +29,8 @@ This is why I am focused on developing the skills of Data Engineering, Software 
 
 If you are interested in how my faith effects all this, or a more detailed document on the morality of all of this, checkout [[RDA longer version]]
 
+Not public, but if your interested in career and project steps checkout 
+https://lucid.app/lucidspark/cfa0b378-542a-452a-8c6e-6d338c4aa3bb/edit?beaconFlowId=88F76F07F8C02EA9&invitationId=inv_e13231b8-3838-42f4-9c38-79e23730adb0#
+
+https://trello.com/b/tNJiqBEY/main
+
