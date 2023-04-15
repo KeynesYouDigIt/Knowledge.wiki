@@ -22,6 +22,7 @@ https://feedly.com/i/board/content/user/a18a7873-530f-45dc-8ba0-573a3937bbe5/tag
 
 
 ## DONE
-
+_for now_
 *_Q: [[Why does react work the way it does?]]
+*_Q: [[How can tech employees steer innovation in the private sector to benefit more people in need?]] (VERY disorganized but some good thoughts)
 
