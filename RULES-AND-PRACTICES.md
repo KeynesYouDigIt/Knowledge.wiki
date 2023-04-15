@@ -17,7 +17,6 @@
 * before moving the practice to a new question and pausing on the currently active question, which should happen frequently, you should write a longer wrap up -
   * place all artifacts (notes, projects, recordings) on a relevant or new page or place
   * CAREFULLY CONSIDER making public facing content, if relevant
-* When asking a new question, light preference should be given to a question on a new subject, but always ask the most interesting question at hand! even if it means staying on the same subject.
 
 ## Practices:
 * The Daily - For each weekday that is not Friday, for one hour, consume a resource.
