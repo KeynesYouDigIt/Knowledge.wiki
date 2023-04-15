@@ -18,11 +18,11 @@ https://feedly.com/i/board/content/user/a18a7873-530f-45dc-8ba0-573a3937bbe5/tag
 * todo 
   - incorporate Notes from Aquired Podcasts - [[notes dump Acquired]] and andreesen randos...
   - incorporate Notes from Tim Ferris - [[notes-dump-TF-june-22]]
+  - WRAP IT UP (maybe chop me in to other questions?)
 https://feedly.com/i/board/content/user/a18a7873-530f-45dc-8ba0-573a3937bbe5/tag/3b15a550-3871-421c-bfc9-d57c8320793c
 
 
 ## DONE
 _for now_
-*_Q: [[Why does react work the way it does?]]
-*_Q: [[How can tech employees steer innovation in the private sector to benefit more people in need?]] (VERY disorganized but some good thoughts)
+- _Q: [[Why does react work the way it does?]]
 
