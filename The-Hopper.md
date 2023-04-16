@@ -15,7 +15,7 @@ https://feedly.com/i/board/content/user/a18a7873-530f-45dc-8ba0-573a3937bbe5/tag
 ### [[Data]]
 ##### _current practice: Deep Dive
 
-##### - _Q: [[What are the fundamental concepts that can explain how AI works?]]
+##### - _Q: [[What are the fundamental concepts that can explain how AI models work?]]
 
 ### [[Business]]
 _no available practice_
