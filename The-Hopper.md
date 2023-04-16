@@ -15,7 +15,7 @@ https://feedly.com/i/board/content/user/a18a7873-530f-45dc-8ba0-573a3937bbe5/tag
 ### [[Data]]
 ##### _current practice: Deep Dive
 
-##### _Q: [[Whats the right question to ask abotu machine learning and AI given my goals, if any?
+##### _Q: [[Whats the right question to ask about machine learning and AI given my goals, if any?
 
 ### [[Business]]
 
@@ -28,7 +28,15 @@ https://feedly.com/i/board/content/user/a18a7873-530f-45dc-8ba0-573a3937bbe5/tag
 https://feedly.com/i/board/content/user/a18a7873-530f-45dc-8ba0-573a3937bbe5/tag/3b15a550-3871-421c-bfc9-d57c8320793c
 
 
-## DONE
-_for now_
+## Question stack
+_Some of these have been active and have thoughts. some don't._
+
+#### [[Software Engineering]]
 - _Q: [[Why does react work the way it does?]]
 
+
+### [[Business]]
+- _Q:
+
+### [[Data]]
+- _Q:
