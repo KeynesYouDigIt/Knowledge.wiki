@@ -1,0 +1,1 @@
+https://www.reforge.com/blog/managing-tech-debt
