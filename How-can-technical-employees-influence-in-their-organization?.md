@@ -9,3 +9,5 @@ https://open.spotify.com/episode/2RRsbFuxqHeYqloW37dD0E
 https://blog.ceejbot.com/posts/reduce-friction/
 
 https://livebook.manning.com/book/the-tao-of-microservices/chapter-8/
+
+https://www.youtube.com/watch?v=gGTOPoxVFsE
