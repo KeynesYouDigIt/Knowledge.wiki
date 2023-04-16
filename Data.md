@@ -8,8 +8,8 @@ _[[why-do-I-care-about-data]]_
 There's an active question in the hopper. I should store it here when Im done.
 
 ### To Ask
-What is the role of greed in helping the world as a organization (for OR non profit)?
-What is the role of greed in helping the world as a altruism (for OR non profit)?
+- _Q: [[What are the fundamental concepts that can explain how AI works?]]
+- _Q: [[What should be the first project I work on, and when should I implement it?]]
 
 ---
 [[Data-Resources]]
