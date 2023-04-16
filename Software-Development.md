@@ -1,12 +1,12 @@
 _[[why-do-I-care-about-software]]_
 
 ## Interesting Questions
-### Answered
+### Some answers
 ((pick us back up and answer us again every so often!))
+- _Q: [[Why does react work the way it does?]]
 
-There's an active question in the hopper. I should store it here when Im done.
+### Brand new
 
-### To Ask
 
 
 [[Software-Development-Resources]]
