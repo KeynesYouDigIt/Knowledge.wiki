@@ -7,9 +7,8 @@ _[[why-do-I-care-about-economics]]_
 _there's nothing here yet_
 
 ### To Ask
-- What is the role of societal greed in helping the world?
-- What is the role of societal altruism in helping the world?
-
+- _Q: [[Should people prefer to work for 'for good' businesses?]]
+- _Q: [[Can 'for good' businesses can compete with 'traditional' for profits?]]
 
 --
 
