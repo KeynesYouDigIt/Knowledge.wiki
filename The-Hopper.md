@@ -29,15 +29,6 @@ _no available practice_
 ## Question stack
 _Some of these have been active and have thoughts. some don't._
 
-#### [[Software Engineering]]
-- _Q: [[Why does react work the way it does?]]
-
-### [[Data]]
-- _Q:
-
-### [[Business]]
-- _Q:
-
 #### [[Economics]]
 - _Q: [[Should people prefer to work for 'for good' businesses?]]
 - _Q: [[Can 'for good' businesses can compete with 'traditional' for profits?]]
