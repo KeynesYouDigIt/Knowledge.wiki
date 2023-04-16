@@ -18,15 +18,13 @@ https://feedly.com/i/board/content/user/a18a7873-530f-45dc-8ba0-573a3937bbe5/tag
 ##### _Q: [[Whats the right question to ask about machine learning and AI given my goals, if any?
 
 ### [[Business]]
+_no available practice_
 
-#### Wrap me up!
-##### _Q: [[How can tech employees steer innovation in the private sector to benefit more people in need?]]
-* todo 
-  - incorporate Notes from Aquired Podcasts - [[notes dump Acquired]] and andreesen randos...
-  - incorporate Notes from Tim Ferris - [[notes-dump-TF-june-22]]
-  - WRAP IT UP (maybe chop me in to other questions?)
-https://feedly.com/i/board/content/user/a18a7873-530f-45dc-8ba0-573a3937bbe5/tag/3b15a550-3871-421c-bfc9-d57c8320793c
+### [[Economics]]
+_no available practice_
 
+------------------
+------------------
 
 ## Question stack
 _Some of these have been active and have thoughts. some don't._
@@ -34,9 +32,12 @@ _Some of these have been active and have thoughts. some don't._
 #### [[Software Engineering]]
 - _Q: [[Why does react work the way it does?]]
 
+### [[Data]]
+- _Q:
 
 ### [[Business]]
 - _Q:
 
-### [[Data]]
-- _Q:
+#### [[Economics]]
+- _Q: [[Should people prefer to work for 'for good' businesses?]]
+- _Q: [[Can 'for good' businesses can compete with 'traditional' for profits?]]
