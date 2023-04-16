@@ -11,3 +11,7 @@ Similar to functions, any service that is difficult to describe or replace is po
 ^^ _need to write the same but with clearer business relevance..._
 
 
+### Closely related
+_Q: [[How can you create and maintain the separation of concerns in code?]]
+
+
