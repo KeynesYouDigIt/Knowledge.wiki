@@ -1,6 +1,6 @@
 shorter version - [[raison d'agir]]
 
-# helping people get what they need.
+# helping people get what they need, physically.
 In English, we use “raison d'etre” as a “the most important reason or purpose for someone or something's existence.” I don’t like this term - a person’s "reason for being" or "raison d'etre" is just that they are born. But that's why everyone exists. I am a christian too, so my real "reason for continuing to exist" is to glorify God. We believe as christians that this is true of everyone. What this wiki is really interested in is my raison d'agir - reason to _act_. To do _anything_.
 
 Whatever I invest my time in must help God’s Kingdom. 
